@@ -39,10 +39,13 @@ class WatchlistConfig:
 class GeminiConfig:
     model: str = "gemini-4-hydrogen"
     fallback_model: str = "gemini-3.5-flash-lite"
+    fallback_models: list[str] = field(default_factory=list)
     enable_search_grounding: bool = True
     max_candidates_for_llm: int = 90
-    max_retries: int = 3
+    max_retries: int = 2
     retry_base_delay_seconds: int = 5
+    fallback_rounds: int = 2
+    round_cooldown_seconds: int = 25
 
 
 @dataclass(frozen=True)

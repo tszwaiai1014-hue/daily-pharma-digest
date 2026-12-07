@@ -103,58 +103,82 @@ class GeminiDigestService:
         allow_fallback: bool = True,
         **kwargs: Any,
     ) -> tuple[Any, str]:
-        """Execute client.interactions.create with fast failover on quota or high-demand errors."""
+        """Execute client.interactions.create with multi-model failover and cooldown on 503 spikes."""
         models_to_try = [primary_model]
-        if (
-            allow_fallback
-            and self.config.gemini.fallback_model
-            and self.config.gemini.fallback_model != primary_model
-        ):
-            models_to_try.append(self.config.gemini.fallback_model)
+        if allow_fallback:
+            for candidate_model in [
+                self.config.gemini.fallback_model,
+                *self.config.gemini.fallback_models,
+            ]:
+                if candidate_model and candidate_model not in models_to_try:
+                    models_to_try.append(candidate_model)
 
+        total_rounds = self.config.gemini.fallback_rounds if allow_fallback else 1
+        hard_quota_models: set[str] = set()
         last_exc: Exception | None = None
-        for model_name in models_to_try:
-            for attempt in range(1, self.config.gemini.max_retries + 1):
-                try:
-                    interaction = self.client.interactions.create(
-                        model=model_name,
-                        store=False,
-                        **kwargs,
-                    )
-                    return interaction, model_name
-                except Exception as exc:
-                    last_exc = exc
-                    if _is_hard_quota_error(exc):
-                        logger.warning(
-                            "Gemini hard quota reached on %s (failing fast): %s",
-                            model_name,
-                            exc,
+
+        for round_idx in range(1, total_rounds + 1):
+            active_models = [m for m in models_to_try if m not in hard_quota_models]
+            if not active_models:
+                break
+
+            if round_idx > 1:
+                cooldown = self.config.gemini.round_cooldown_seconds
+                logger.warning(
+                    "All models hit transient errors in round %d/%d; waiting %ds before round %d...",
+                    round_idx - 1,
+                    total_rounds,
+                    cooldown,
+                    round_idx,
+                )
+                time.sleep(cooldown)
+
+            for model_name in active_models:
+                for attempt in range(1, self.config.gemini.max_retries + 1):
+                    try:
+                        interaction = self.client.interactions.create(
+                            model=model_name,
+                            store=False,
+                            **kwargs,
                         )
-                        break
-                    if _is_retryable_error(exc) and attempt < self.config.gemini.max_retries:
-                        delay = self.config.gemini.retry_base_delay_seconds * (2 ** (attempt - 1))
+                        return interaction, model_name
+                    except Exception as exc:
+                        last_exc = exc
+                        if _is_hard_quota_error(exc):
+                            hard_quota_models.add(model_name)
+                            logger.warning(
+                                "Gemini hard quota reached on %s (failing fast): %s",
+                                model_name,
+                                exc,
+                            )
+                            break
+                        if _is_retryable_error(exc) and attempt < self.config.gemini.max_retries:
+                            delay = self.config.gemini.retry_base_delay_seconds * (2 ** (attempt - 1))
+                            logger.warning(
+                                "Gemini transient error on %s (round %d/%d, attempt %d/%d): %s. Retrying in %ds...",
+                                model_name,
+                                round_idx,
+                                total_rounds,
+                                attempt,
+                                self.config.gemini.max_retries,
+                                exc,
+                                delay,
+                            )
+                            time.sleep(delay)
+                            continue
                         logger.warning(
-                            "Gemini transient error on %s (attempt %d/%d): %s. Retrying in %ds...",
+                            "Gemini call failed on %s (round %d/%d, attempt %d/%d): %s.",
                             model_name,
+                            round_idx,
+                            total_rounds,
                             attempt,
                             self.config.gemini.max_retries,
                             exc,
-                            delay,
                         )
-                        time.sleep(delay)
-                        continue
-                    logger.warning(
-                        "Gemini call failed on %s (attempt %d/%d): %s.",
-                        model_name,
-                        attempt,
-                        self.config.gemini.max_retries,
-                        exc,
-                    )
-                    break
+                        break
 
         assert last_exc is not None
         raise last_exc
-
     def supplement_with_google_search(
         self,
         rss_candidates: list[CandidateArticle],

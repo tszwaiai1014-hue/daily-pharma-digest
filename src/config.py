@@ -114,10 +114,13 @@ def _parse_config_dict(raw: dict[str, Any]) -> AppConfig:
         gemini=GeminiConfig(
             model=gemini_raw.get("model", "gemini-4-hydrogen"),
             fallback_model=gemini_raw.get("fallback_model", "gemini-3.5-flash-lite"),
+            fallback_models=list(gemini_raw.get("fallback_models", [])),
             enable_search_grounding=bool(gemini_raw.get("enable_search_grounding", True)),
             max_candidates_for_llm=int(gemini_raw.get("max_candidates_for_llm", 90)),
-            max_retries=int(gemini_raw.get("max_retries", 3)),
+            max_retries=int(gemini_raw.get("max_retries", 2)),
             retry_base_delay_seconds=int(gemini_raw.get("retry_base_delay_seconds", 5)),
+            fallback_rounds=int(gemini_raw.get("fallback_rounds", 2)),
+            round_cooldown_seconds=int(gemini_raw.get("round_cooldown_seconds", 25)),
         ),
         email=email_settings,
         regions=[

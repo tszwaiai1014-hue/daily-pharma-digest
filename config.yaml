@@ -1,0 +1,232 @@
+# ==============================================================================
+# Daily Global Pharma News Digest — Configuration
+# Edit this file anytime to customize regions, feeds, watchlist, or limits.
+# ==============================================================================
+
+digest:
+  title: "Daily Global Pharma News Digest"
+  timezone: "Asia/Hong_Kong"
+  lookback_hours: 24
+  # Slightly wider lookback for lower-volume regions/queries (dedup prevents repeats)
+  extended_lookback_hours: 36
+  max_executive_highlights: 5
+  min_items_per_region: 0
+  max_items_per_region: 5
+  history_retention_days: 14
+  history_file: "data/sent_history.json"
+
+gemini:
+  # Primary model (current Gemini 4 fast balanced model, supports Google Search & Structured Output)
+  model: "gemini-4-hydrogen"
+  # Fallback model if primary hits rate limits or temporary quota issues
+  fallback_model: "gemini-3.5-flash-lite"
+  # Free-tier protection: enable 1 single batched Google Search grounding call to fill gaps
+  enable_search_grounding: true
+  # Max candidates sent to the final synthesis call (controls token usage on Free Tier)
+  max_candidates_for_llm: 90
+  # Fast retries for transient HTTP 503 errors (hard quota 429 fails fast immediately)
+  max_retries: 2
+  retry_base_delay_seconds: 4
+
+email:
+  recipient_default: "chris@otsuka.com.hk"
+  sender_name_default: "Daily Pharma News Digest"
+  send_error_alerts: true
+
+# Regions displayed in exact order in the digest
+regions:
+  - code: "US"
+    name: "United States"
+    flag: "🇺🇸"
+  - code: "JP"
+    name: "Japan"
+    flag: "🇯🇵"
+  - code: "CN"
+    name: "China"
+    flag: "🇨🇳"
+  - code: "EU"
+    name: "Europe"
+    flag: "🇪🇺"
+  - code: "HK"
+    name: "Hong Kong"
+    flag: "🇭🇰"
+
+# Core topic filters (included & excluded)
+topics:
+  included:
+    - "Regulatory & Approvals (FDA, EMA, PMDA, NMPA, Hong Kong DoH / 1+ mechanism)"
+    - "Clinical Trials (Phase 2/3 pivotal readouts, major label/indication expansions)"
+    - "Corporate, M&A, BD & Press Releases (acquisitions, licensing deals, official company announcements, strategic updates)"
+    - "Market Access, Pricing & Policy (China NRDL/VBP, US IRA/drug pricing, Japan NHI price revisions, HK Hospital Authority Drug Formulary)"
+  excluded:
+    - "Pre-clinical or Phase 1 early-stage discovery news"
+    - "Small-cap / penny-stock biotech financing, stock alerts, or investor class-action lawsuits"
+    - "Routine conference attendance notices without material clinical or business news"
+    - "Consumer wellness, supplements, or retail pharmacy promotions"
+
+# Watchlist — articles matching these get highlighted with priority badges
+watchlist:
+  primary_company:
+    - "Otsuka"
+    - "Otsuka Pharmaceutical"
+    - "Otsuka Holdings"
+    - "大塚製藥"
+    - "大塚製薬"
+    - "大塚ホールディングス"
+    - "Taiho"
+    - "大鵬薬品"
+    - "sibeprenlimab"
+    - "brexpiprazole"
+    - "Rexulti"
+    - "tolvaptan"
+    - "Jynarque"
+    - "Abilify"
+  japanese_pharma:
+    - "Takeda"
+    - "武田薬品"
+    - "Daiichi Sankyo"
+    - "第一三共"
+    - "Astellas"
+    - "アステラス"
+    - "Eisai"
+    - "エーザイ"
+    - "Chugai"
+    - "中外製薬"
+    - "Shionogi"
+    - "塩野義"
+    - "Ono Pharmaceutical"
+    - "小野薬品"
+    - "Sumitomo Pharma"
+    - "Kyowa Kirin"
+  global_big_pharma:
+    - "Pfizer"
+    - "Roche"
+    - "Novartis"
+    - "AstraZeneca"
+    - "Eli Lilly"
+    - "Novo Nordisk"
+    - "Johnson & Johnson"
+    - "Janssen"
+    - "Merck"
+    - "MSD"
+    - "Sanofi"
+    - "GSK"
+    - "AbbVie"
+    - "Bristol Myers Squibb"
+    - "Amgen"
+    - "Gilead"
+    - "Boehringer Ingelheim"
+    - "Bayer"
+    - "BeiGene"
+    - "BeOne"
+    - "Hengrui"
+    - "恒瑞"
+    - "Innovent"
+    - "信達"
+  therapeutic_areas:
+    - "CNS"
+    - "psychiatry"
+    - "schizophrenia"
+    - "depression"
+    - "Alzheimer"
+    - "agitation"
+    - "neurology"
+    - "nephrology"
+    - "kidney"
+    - "ADPKD"
+    - "IgA nephropathy"
+    - "IgAN"
+    - "oncology"
+    - "cancer"
+    - "hematology"
+    - "ADC"
+    - "cardiovascular"
+    - "metabolic"
+    - "GLP-1"
+    - "obesity"
+    - "diabetes"
+
+# Curated RSS & News Feeds (100% free, no paid API keys required)
+feeds:
+  # --- US & Global Authoritative Pharma Media & Press Release Wires ---
+  - name: "Fierce Pharma & Biotech (via Google News)"
+    url: "https://news.google.com/rss/search?q=(site:fiercepharma.com+OR+site:fiercebiotech.com)+when:1d&hl=en-US&gl=US&ceid=US:en"
+    region: "US"
+    category: "media"
+  - name: "STAT Pharma"
+    url: "https://www.statnews.com/category/pharma/feed/"
+    region: "US"
+    category: "media"
+  - name: "Endpoints News"
+    url: "https://endpts.com/feed/"
+    region: "US"
+    category: "media"
+  - name: "FDA Press Releases"
+    url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+    region: "US"
+    category: "regulatory"
+  - name: "PR Newswire Pharmaceuticals"
+    url: "https://www.prnewswire.com/rss/health-latest-news/pharmaceuticals-list.rss"
+    region: "US"
+    category: "press_release"
+  - name: "GlobeNewswire & BusinessWire Pharma"
+    url: "https://news.google.com/rss/search?q=(site:globenewswire.com+OR+site:businesswire.com)+(pharmaceutical+OR+FDA+OR+%22Phase+3%22+OR+approval)+when:1d&hl=en-US&gl=US&ceid=US:en"
+    region: "US"
+    category: "press_release"
+  - name: "Google News - US Pharma"
+    url: "https://news.google.com/rss/search?q=(FDA+OR+pharmaceutical+OR+pharma)+(%22press+release%22+OR+approval+OR+%22Phase+3%22+OR+acquisition)+when:1d&hl=en-US&gl=US&ceid=US:en"
+    region: "US"
+    category: "aggregator"
+
+  # --- Otsuka Dedicated Watch Feed ---
+  - name: "Google News - Otsuka Watch"
+    url: "https://news.google.com/rss/search?q=(%22Otsuka+Pharmaceutical%22+OR+%22Otsuka+Holdings%22+OR+%E5%A4%A7%E5%A1%9A%E8%A3%BD%E8%96%AC+OR+%E5%A4%A7%E5%A1%9A%E8%A3%BD%E8%97%A5)+when:2d&hl=en-US&gl=US&ceid=US:en"
+    region: "JP"
+    category: "watchlist"
+    extended_window: true
+
+  # --- Japan Pharma & PMDA ---
+  - name: "Google News - Japan Pharma (JP)"
+    url: "https://news.google.com/rss/search?q=(%E8%A3%BD%E8%96%AC+OR+%E6%96%B0%E8%96%AC+OR+PMDA+OR+%E5%A4%A7%E5%A1%9A%E8%A3%BD%E8%96%AC+OR+%E6%AD%A6%E7%94%B0%E8%96%AC%E5%93%81+OR+%E7%AC%AC%E4%B8%80%E4%B8%89%E5%85%B1+OR+%E3%82%A2%E3%82%B9%E3%83%86%E3%83%A9%E3%82%B9+OR+%E3%82%A8%E3%83%BC%E3%82%B6%E3%82%A4+OR+%E4%B8%AD%E5%A4%96%E8%A3%BD%E8%96%AC)+when:1d&hl=ja&gl=JP&ceid=JP:ja"
+    region: "JP"
+    category: "aggregator"
+  - name: "Google News - Japan Pharma (EN)"
+    url: "https://news.google.com/rss/search?q=(Japan+OR+PMDA+OR+Otsuka+OR+Takeda+OR+%22Daiichi+Sankyo%22+OR+Astellas+OR+Eisai+OR+Chugai)+(pharma+OR+drug+OR+approval+OR+%22Phase+3%22+OR+licensing)+when:1d&hl=en-US&gl=US&ceid=US:en"
+    region: "JP"
+    category: "aggregator"
+
+  # --- China Pharma & NMPA ---
+  - name: "Google News - China Pharma (CN)"
+    url: "https://news.google.com/rss/search?q=(%E8%8D%AF%E4%BC%81+OR+%E5%8C%BB%E8%8D%AF+OR+NMPA+OR+%E5%9B%BD%E5%AE%B6%E8%8D%AF%E7%9B%91%E5%B1%80+OR+%E5%88%9B%E6%96%B0%E8%8D%AF+OR+%E5%8C%BB%E4%BF%9D%E8%B0%88%E5%88%A4+OR+%E6%81%92%E7%91%9E+OR+%E7%99%BE%E6%B5%8E%E7%A5%9E%E5%B7%9E)+when:1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    region: "CN"
+    category: "aggregator"
+  - name: "Google News - China Pharma (EN)"
+    url: "https://news.google.com/rss/search?q=(China+OR+NMPA+OR+BeiGene+OR+BeOne+OR+Hengrui+OR+Innovent)+(pharma+OR+drug+OR+approval+OR+licensing+OR+biotech)+when:1d&hl=en-US&gl=US&ceid=US:en"
+    region: "CN"
+    category: "aggregator"
+
+  # --- Europe Pharma & EMA ---
+  - name: "EMA News"
+    url: "https://www.ema.europa.eu/en/news.xml"
+    region: "EU"
+    category: "regulatory"
+  - name: "Pharmaphorum"
+    url: "https://pharmaphorum.com/feed/"
+    region: "EU"
+    category: "media"
+  - name: "Google News - Europe Pharma"
+    url: "https://news.google.com/rss/search?q=(EMA+OR+European+OR+Novartis+OR+Roche+OR+AstraZeneca+OR+Sanofi+OR+GSK+OR+%22Novo+Nordisk%22)+(pharma+OR+drug+approval+OR+%22Phase+3%22+OR+%22press+release%22)+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+    region: "EU"
+    category: "aggregator"
+
+  # --- Hong Kong Pharma, Dept of Health & Hospital Authority ---
+  - name: "Google News - Hong Kong Pharma (ZH)"
+    url: "https://news.google.com/rss/search?q=(%E8%97%A5%E5%BB%A0+OR+%E8%A3%BD%E8%97%A5+OR+%E6%96%B0%E8%97%A5+OR+%E8%A1%9B%E7%94%9F%E7%BD%B2+%E8%97%A5%E7%89%A9+OR+%E9%86%AB%E7%AE%A1%E5%B1%80+%E8%97%A5%E7%89%A9%E5%90%8D%E5%86%8A+OR+%221%2B%E6%A9%9F%E5%88%B6%22)+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+    region: "HK"
+    category: "aggregator"
+    extended_window: true
+  - name: "Google News - Hong Kong Pharma (EN)"
+    url: "https://news.google.com/rss/search?q=%22Hong+Kong%22+(pharmaceutical+OR+pharma+OR+%22drug+approval%22+OR+%22Hospital+Authority%22+drug+OR+%22Department+of+Health%22+drug+OR+%221%2B+mechanism%22)+when:2d&hl=en-HK&gl=HK&ceid=HK:en"
+    region: "HK"
+    category: "aggregator"
+    extended_window: true

@@ -1,0 +1,88 @@
+name: Daily Global Pharma News Digest
+
+on:
+  schedule:
+    # 23:45 UTC = 07:45 HKT (accounts for GitHub Actions cron queue jitter so email arrives ~08:00 HKT)
+    - cron: "45 23 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview only (do not send email or update sent_history.json)"
+        required: false
+        default: false
+        type: boolean
+      skip_search:
+        description: "Skip Gemini Google Search Grounding supplement (RSS only)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-pharma-digest
+  cancel-in-progress: false
+
+jobs:
+  run-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: python -m pytest -q
+
+      - name: Generate and send daily pharma digest
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          SENDER_NAME: ${{ secrets.SENDER_NAME }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run --output-html output/digest_preview.html"
+          fi
+          if [ "${{ inputs.skip_search }}" = "true" ]; then
+            ARGS="$ARGS --skip-search"
+          fi
+          python -m src.main $ARGS
+
+      - name: Upload dry-run HTML preview artifact
+        if: inputs.dry_run == true
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-preview-html
+          path: output/digest_preview.html
+          retention-days: 7
+
+      - name: Commit updated deduplication history
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/sent_history.json; then
+            git add data/sent_history.json
+            git commit -m "chore: update sent_history.json [skip ci]"
+            git push
+          else
+            echo "No history changes to commit."
+          fi

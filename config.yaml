@@ -16,23 +16,24 @@ digest:
   history_file: "data/sent_history.json"
 
 gemini:
-  # Primary model (current Gemini 4 fast balanced model, supports Google Search & Structured Output)
+  # Primary model (current Gemini 4 fast balanced model)
   model: "gemini-4-hydrogen"
-  # Multi-model fallback chain if primary hits temporary 503 high demand or quota limits
+  # Multi-model fallback chain (separate capacity pools)
   fallback_model: "gemini-3.5-flash-lite"
   fallback_models:
     - "gemini-3.5-flash-lite"
     - "gemini-3.1-flash-lite"
-    - "gemini-4-argon"
+    - "gemini-4-neon"
+    - "gemini-4-carbon"
   # Free-tier protection: enable 1 single batched Google Search grounding call to fill gaps
   enable_search_grounding: true
   # Max candidates sent to the final synthesis call (controls token usage on Free Tier)
   max_candidates_for_llm: 90
-  # Fast retries per model + multi-round cooldown for temporary 503 high-demand spikes
+  # Retries per model + multi-round cooldown for temporary Free-Tier 503 spikes
   max_retries: 2
   retry_base_delay_seconds: 5
-  fallback_rounds: 2
-  round_cooldown_seconds: 25
+  fallback_rounds: 3
+  round_cooldown_seconds: 30
 
 email:
   recipient_default: "chris@otsuka.com.hk"

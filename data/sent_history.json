@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:46:36.327761+00:00",
+  "updated_at": "2026-12-12T00:38:55.225903+00:00",
   "sent_items": [
     {
       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTy1vSThPbXJXMFUxMHdad3BMTHJCekpyYkhZNG1lWmQ2STltSXBISUswS0s1YkdRNnNuLS1tbFJaSlB2a3FQaWlobW5Sa3hmM29LOFFoM0MyQ0RpdExJLVduNEdvcmdzbWZTeG11VTMtOFZTZlBOeUNGWjVPMGdXUmFXSGlzeDRMUWVzUjIyUFl0R2hQQ3hvZHBKQ04zX1lrLVM3OWZ1R0lGbnBaSm5GT2FPWmx6bks5cDFzVVhtTE5GeVA0anlJRDZyU0F4TFZTWXZQVDFpYVEzNkRFTkI1TmxJQ01oMy1sbi1RSEhZQmszUGFFczdvc0lwOVJlVmxtZlRyRlFuS1lXTk5DNlluU3pUSEtpWW5lNFNSR3gzQnFUVldNbm1NSy1XdnJsU3JZZ01Pc3kxMlNGUEpjLV9MSzJORmh1am9jbUJmRlR2UHFaRVQ1cWVqTWx3dG1LcDZWVEJmXzFDOWxzcFg5Qm1v?oc=5",
@@ -749,6 +749,160 @@
       "title": "Bao Pharma Outlicenses IgG Disease Drug Rights to Fosun Pharma Unit",
       "region": "HK",
       "sent_at": "2026-12-11T00:46:36.327533+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5",
+      "title": "Otsuka's Ulotaront Suffers Another Late-Stage Clinical Failure in Schizophrenia",
+      "region": "JP",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN3NPcnc3cEU3UlpUNXdiLWdxdWFIYVNYMUpyb3dqZS0weXl5NHU5Sm95dFRQQ3A3OFQtYlZNYklnUEQ5cmQydHB4b0t3djBTWmRtSjMwejYxVVpVZVhkdmllNXEycHlTbllYUXpCZy05Z29lOEdtSFVCSmJfQkoxVVFyWVlpTEl2QlpHSnhvWGQ3UWs?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN3NPcnc3cEU3UlpUNXdiLWdxdWFIYVNYMUpyb3dqZS0weXl5NHU5Sm95dFRQQ3A3OFQtYlZNYklnUEQ5cmQydHB4b0t3djBTWmRtSjMwejYxVVpVZVhkdmllNXEycHlTbllYUXpCZy05Z29lOEdtSFVCSmJfQkoxVVFyWVlpTEl2QlpHSnhvWGQ3UWs?oc=5",
+      "title": "Otsuka Posts Positive Phase 3 Ulefnersen Data in FUS-ALS With 72% Risk Reduction",
+      "region": "JP",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+      "title": "FDA Approves Eli Lilly's Once-Daily Oral GLP-1 Pill Foundayo for Type 2 Diabetes",
+      "region": "US",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+      "normalized_url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+      "title": "EMA CHMP Recommends 10 New Medicines for Approval at December 2026 Meeting",
+      "region": "EU",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDhwVElHZkI5akJ2RFhrMlVFbDhZcFAtUnhYc0xsTXgyczN3TmI4SHpNb1k2MDZzWTZrbjVCUzdLQi04ckcwODFsOWRrQkFXaVVUWG1BUmIyLUpuajFDTmlrai1MZWN4X21oRlY1dk0yQkFxYWo0TG92REhXY1plRnVjZWZ2cHNXd0lpZ0JoU2FycUlFNm0yYnlVQi1QaEg4VXNkV0RnYw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDhwVElHZkI5akJ2RFhrMlVFbDhZcFAtUnhYc0xsTXgyczN3TmI4SHpNb1k2MDZzWTZrbjVCUzdLQi04ckcwODFsOWRrQkFXaVVUWG1BUmIyLUpuajFDTmlrai1MZWN4X21oRlY1dk0yQkFxYWo0TG92REhXY1plRnVjZWZ2cHNXd0lpZ0JoU2FycUlFNm0yYnlVQi1QaEg4VXNkV0RnYw?oc=5",
+      "title": "China Expands Approval of Gilead's Lenacapavir to Include HIV Prevention",
+      "region": "CN",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
+      "normalized_url": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space",
+      "title": "Takeda Outlines Strategy to Defend Leadership in Orexin Narcolepsy Space",
+      "region": "US",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "normalized_url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment",
+      "title": "NIH to Evaluate Novo Nordisk's Semaglutide as Long Covid Therapy",
+      "region": "US",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
+      "normalized_url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer",
+      "title": "FDA Delays Corcept Review by 90 Days as AstraZeneca Details Breast Cancer Trial Miss",
+      "region": "US",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair/",
+      "normalized_url": "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair",
+      "title": "Novo Nordisk Foundation Names New CEO as Krogsgaard Thomsen Moves to Chair",
+      "region": "US",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0aXR1aGFrMTgyTWkxQ3JjRWNnSldyX2dEYm90UFFFbW8zTjhvZlE1U0RKTUh2N3k4UnFlcVF2Wkx3OGp4NkpuSGpQNmhtQVFUaTN4eDZfQ2dTdW1NUlpRVA?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0aXR1aGFrMTgyTWkxQ3JjRWNnSldyX2dEYm90UFFFbW8zTjhvZlE1U0RKTUh2N3k4UnFlcVF2Wkx3OGp4NkpuSGpQNmhtQVFUaTN4eDZfQ2dTdW1NUlpRVA?oc=5",
+      "title": "Welby and Otsuka Launch Psychiatric Treatment Support App 'My Carte mh'",
+      "region": "JP",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVC1Za1g0NXpIODhhYUloSXo1TThVUWV1cWpoQWNVVnc3STc0aUVHTjJMNUd0aVF1SG1ZNXpzM2dZSlIxcEtlQU9fU3hCQjhKRWwzVTVKS2RLaml5VXMtcUU1NDdxaDBTLTgtQ1NVQXpFZE0tMVg0d3duNzg1Zlo2dGttdGJIOUlCZUNPMHEtVmhRZ2hiWHRSYmVSNEtmWjg1Tm0wRHJVVTZTU1JLb2RfYTVORDNYVU12Nl9VR012SUlVS0FNekNQMER4UmxrVVYzWnl6UGNsZ1BZcFJBZ01aUDI3NElNRjJT?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVC1Za1g0NXpIODhhYUloSXo1TThVUWV1cWpoQWNVVnc3STc0aUVHTjJMNUd0aVF1SG1ZNXpzM2dZSlIxcEtlQU9fU3hCQjhKRWwzVTVKS2RLaml5VXMtcUU1NDdxaDBTLTgtQ1NVQXpFZE0tMVg0d3duNzg1Zlo2dGttdGJIOUlCZUNPMHEtVmhRZ2hiWHRSYmVSNEtmWjg1Tm0wRHJVVTZTU1JLb2RfYTVORDNYVU12Nl9VR012SUlVS0FNekNQMER4UmxrVVYzWnl6UGNsZ1BZcFJBZ01aUDI3NElNRjJT?oc=5",
+      "title": "Takeda CEO Maps Strategic Pivot Around Orexin Pipeline and Deeper IBD Franchise",
+      "region": "JP",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaXNkeHNHc3RXOEU4a3VqX2FwLWFBSmdoWlU1RVlHb2Y5U1JUTmhQSzVVdzc5Wkt0YmFZVFZYbTRWMHVIQlZMOWJnUzBUUEE1cTR5VFBfLVRJRlNlMnhSeTA3RlhKRFEwOWxlamMzblEwd0Y5RkdLVG03dXNPbE16dlBsOS00TTZSTXF0OFNfRmFXd0VTWmpxSmMwOHlRQ3daUHFRUHc1QV9wQklhaHNkcUNrMktqZ9IBvAFBVV95cUxNMUEwVFpscG5vQURnMUtkVXN1c2ROeWFRRzB5Y0p3WEpHNDIxMVlHd0ZOMk1lVE44OUJ0cGJCdGUyMjdiMXI4ZVhhSWR5aHdfZ1BkQVRIMUZlMnVZcUIyVWl5WDBTdWlmZUZLM0p4RVp1Znd1cDNzQmlVcS1JMVF0NS1XWVV4bzVEUUR0NktmN0liOEJzcE5KdC1YSFJzZU5DWE00ZVNCcG04NUxhby02ZmdUTlVKSUk4RUV3UQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaXNkeHNHc3RXOEU4a3VqX2FwLWFBSmdoWlU1RVlHb2Y5U1JUTmhQSzVVdzc5Wkt0YmFZVFZYbTRWMHVIQlZMOWJnUzBUUEE1cTR5VFBfLVRJRlNlMnhSeTA3RlhKRFEwOWxlamMzblEwd0Y5RkdLVG03dXNPbE16dlBsOS00TTZSTXF0OFNfRmFXd0VTWmpxSmMwOHlRQ3daUHFRUHc1QV9wQklhaHNkcUNrMktqZ9IBvAFBVV95cUxNMUEwVFpscG5vQURnMUtkVXN1c2ROeWFRRzB5Y0p3WEpHNDIxMVlHd0ZOMk1lVE44OUJ0cGJCdGUyMjdiMXI4ZVhhSWR5aHdfZ1BkQVRIMUZlMnVZcUIyVWl5WDBTdWlmZUZLM0p4RVp1Znd1cDNzQmlVcS1JMVF0NS1XWVV4bzVEUUR0NktmN0liOEJzcE5KdC1YSFJzZU5DWE00ZVNCcG04NUxhby02ZmdUTlVKSUk4RUV3UQ?oc=5",
+      "title": "Sanofi Submits Application in Japan for Kevzara in Polymyalgia Rheumatica",
+      "region": "JP",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNclhFNzVRNTd3VndYTnlOdGNnQVhkclVCNDRlYVFtM3VuZmt6ZUh5OTJpTGZSUF9td2FxaXczamVWNWRwOV8ya2tJdzRLRHpoWUJHSVV2Z3FHRHYtSFctQ1RHc2pHOG9KSUhaMmZHSEdPdmlwVzY4aWY4NkpsdXlEM2dWQl9hVE5qV2MzX1FrY2RLdkkxS05hZnhmS1NaeXFPSFBqX0sxVzR2Y2QwZEJYb3B5anNVa29lcVVBNld0QjRESUhvcUlvcmZ5SXlPdGQyeU43aXpRcl9oUkh0Z29vSUlrSElRcUQwZ0plN1VycmlXcFk5NDhTWEEyLTJlcVZyQlFmdkZuTnhpLU9CR3M5b3JiZEZ4M3E4MnhZTTVqS2lWajh1WWI5bWF5M204VWs?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNclhFNzVRNTd3VndYTnlOdGNnQVhkclVCNDRlYVFtM3VuZmt6ZUh5OTJpTGZSUF9td2FxaXczamVWNWRwOV8ya2tJdzRLRHpoWUJHSVV2Z3FHRHYtSFctQ1RHc2pHOG9KSUhaMmZHSEdPdmlwVzY4aWY4NkpsdXlEM2dWQl9hVE5qV2MzX1FrY2RLdkkxS05hZnhmS1NaeXFPSFBqX0sxVzR2Y2QwZEJYb3B5anNVa29lcVVBNld0QjRESUhvcUlvcmZ5SXlPdGQyeU43aXpRcl9oUkh0Z29vSUlrSElRcUQwZ0plN1VycmlXcFk5NDhTWEEyLTJlcVZyQlFmdkZuTnhpLU9CR3M5b3JiZEZ4M3E4MnhZTTVqS2lWajh1WWI5bWF5M204VWs?oc=5",
+      "title": "Innovent Partners With Rani Therapeutics on Oral RaniPill Delivery for Picankibart",
+      "region": "CN",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1naXRJTW9DOE4wNEtiU2pzbmo5WHotQmViZ0pMdHBKUG9qT3hQREx0MVdFVk9oYTN4MkZqWjh5X2NrVnhFZHBvWmU1c1VfV1A0XzNrSHQzMXRGV1ZMRkN1c2Rkc3U1amZxWElXZXNIQXFTTnFmNVE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1naXRJTW9DOE4wNEtiU2pzbmo5WHotQmViZ0pMdHBKUG9qT3hQREx0MVdFVk9oYTN4MkZqWjh5X2NrVnhFZHBvWmU1c1VfV1A0XzNrSHQzMXRGV1ZMRkN1c2Rkc3U1amZxWElXZXNIQXFTTnFmNVE?oc=5",
+      "title": "Xuanzhu Bio's Pirocidib Extends Median PFS by Roughly 13 Months in Phase 3 Breast Cancer Trial",
+      "region": "CN",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSnJqVmFaeENzaHlCWFlfU0tFZGRvLVc1dlJOTkFuN0FSRldFY0lHdDRHbUJsVEZxLWdWOUZ0VVAxaEExTmRHc280a3Z0MzRhczRDZ0owODVjRUxHNFNKaWpleFRWcnExTUhOTkk3cnd3X2xzdjRyWXU4UDZlNXlYeGw3X3dwRjRsTGNZNA?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSnJqVmFaeENzaHlCWFlfU0tFZGRvLVc1dlJOTkFuN0FSRldFY0lHdDRHbUJsVEZxLWdWOUZ0VVAxaEExTmRHc280a3Z0MzRhczRDZ0owODVjRUxHNFNKaWpleFRWcnExTUhOTkk3cnd3X2xzdjRyWXU4UDZlNXlYeGw3X3dwRjRsTGNZNA?oc=5",
+      "title": "Hengrui Pharma Subsidiary Wins Clinical Trial Approval for SHR-4506 Injection",
+      "region": "CN",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQei0yQkh6OXhHVWNsVmoyM0N4NFpVNHE0N1VmLXZDSW1YS0RRa240Q0RrY0M1cV9tdGdKaTB3SkhqbjJjbnRMaUNXRjNqRDdsdGlWYzdDUnExa0hsdXRTX1h0T3VXUWdEUklwOUNhMS1OaGptQzhPT3lvNUNfaTRWc0ZJUGQxS2xoVUFZb3pYT1puUQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQei0yQkh6OXhHVWNsVmoyM0N4NFpVNHE0N1VmLXZDSW1YS0RRa240Q0RrY0M1cV9tdGdKaTB3SkhqbjJjbnRMaUNXRjNqRDdsdGlWYzdDUnExa0hsdXRTX1h0T3VXUWdEUklwOUNhMS1OaGptQzhPT3lvNUNfaTRWc0ZJUGQxS2xoVUFZb3pYT1puUQ?oc=5",
+      "title": "Biocytogen Inks Multi-Antibody Binder License Agreement With Sanofi",
+      "region": "CN",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting",
+      "normalized_url": "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting",
+      "title": "EMA Management Board Welcomes Publication of Landmark EU Pharma Legislation",
+      "region": "EU",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLXd2eWt3MDNEMHhPUnJnSTZaUFpINHo2Q2N1MXNGRzllR2g5X3hnbTJlaDNqZldKN2ZhQkN4OVo1ZGZYY1RWZEx4cUlEOGtfblhiY29SeXNMLUN6Zm1rUnJxSk1XYUhwdjdkTFY4UjBmQnl4Z24zeUxZcTNZQURuTWVUVTZkdGxvWm5qa3JvWE15ZG53MWptMGI5SWdNNXlnbEdKUEo5Sm9zRzRvRE8yWFFJdDhnV0V4eWZCVTZSV2p2N0E3NC1ocWl2SGw5ZXZxU0dCbmJTbldwU282SW5QMzRRNm4wa0U0X24tWXl6VXpVQ1l2V015LXlpV3ZnSWdDVU9mX2ZjZXZvd1gxcWR1NkFGOUVjRmdtUHc?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLXd2eWt3MDNEMHhPUnJnSTZaUFpINHo2Q2N1MXNGRzllR2g5X3hnbTJlaDNqZldKN2ZhQkN4OVo1ZGZYY1RWZEx4cUlEOGtfblhiY29SeXNMLUN6Zm1rUnJxSk1XYUhwdjdkTFY4UjBmQnl4Z24zeUxZcTNZQURuTWVUVTZkdGxvWm5qa3JvWE15ZG53MWptMGI5SWdNNXlnbEdKUEo5Sm9zRzRvRE8yWFFJdDhnV0V4eWZCVTZSV2p2N0E3NC1ocWl2SGw5ZXZxU0dCbmJTbldwU282SW5QMzRRNm4wa0U0X24tWXl6VXpVQ1l2V015LXlpV3ZnSWdDVU9mX2ZjZXZvd1gxcWR1NkFGOUVjRmdtUHc?oc=5",
+      "title": "Regeneron's Pasatru Gains EMA Backing While Merck KGaA's Pimjetmi Hits Orphan Exclusivity Hurdle",
+      "region": "EU",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNmM0eDBMMTJvZEl6QmhJUExuU21rSFhkODgzOW5YS25RVkZIZ1dOX1hVa2dHcmNyX3Qzb1llZmU2MWM4RHluRzEyRFU2Q2c4ekI2ZXJWLXVyZFVuTnB5N3ZmdjY1T2VrbWNSWWdiOTVaeU5Mb0t5LS1BWVVIWW91SWpMb1Rrc0hvOXVIWVlrdmN6a1RYSmw5YjZhRmJQZFlfYUVjbFNzN1lNM1FBMEZpTk5BQjBsQXRQZ3I1ZExxVQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNmM0eDBMMTJvZEl6QmhJUExuU21rSFhkODgzOW5YS25RVkZIZ1dOX1hVa2dHcmNyX3Qzb1llZmU2MWM4RHluRzEyRFU2Q2c4ekI2ZXJWLXVyZFVuTnB5N3ZmdjY1T2VrbWNSWWdiOTVaeU5Mb0t5LS1BWVVIWW91SWpMb1Rrc0hvOXVIWVlrdmN6a1RYSmw5YjZhRmJQZFlfYUVjbFNzN1lNM1FBMEZpTk5BQjBsQXRQZ3I1ZExxVQ?oc=5",
+      "title": "Roche's Gazyvaro Wins EU Recommendation for Primary Membranous Nephropathy",
+      "region": "EU",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5SktFTDNRZlhNd01takgwbXdreHFIRW8tRUdSekp4cXQycUNpNW1MX21fdW45SlJhYjZyUDBGWHI3LXRHR0lVaG81MTlHVWJlT3FwRUg1eUJVNEh5aUhvRTNCY2FhVUpObU9nVkhsZw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5SktFTDNRZlhNd01takgwbXdreHFIRW8tRUdSekp4cXQycUNpNW1MX21fdW45SlJhYjZyUDBGWHI3LXRHR0lVaG81MTlHVWJlT3FwRUg1eUJVNEh5aUhvRTNCY2FhVUpObU9nVkhsZw?oc=5",
+      "title": "Novo Nordisk Commits Over GBP 200 Million to UK Obesity and Diabetes Trials",
+      "region": "EU",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlc2SmltbklEREFEc3BHZUxkbFFlQ3BzM29uQi1aQjlvZzJVNEd5TUgxbFNuVTdEWXdwc2tjdjVqODFmUFRQLXlSZS16WHMwblFzWHdJRFlfaVJ2cjJUcDQ4UW1QVkVhQnBPQk1pLWIzcnVBM0FCS0JuRVp2b3pyMDBrbzQtTzdNMEE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlc2SmltbklEREFEc3BHZUxkbFFlQ3BzM29uQi1aQjlvZzJVNEd5TUgxbFNuVTdEWXdwc2tjdjVqODFmUFRQLXlSZS16WHMwblFzWHdJRFlfaVJ2cjJUcDQ4UW1QVkVhQnBPQk1pLWIzcnVBM0FCS0JuRVp2b3pyMDBrbzQtTzdNMEE?oc=5",
+      "title": "Oncoinvent Licenses Radspherin Greater China Rights to Guangzhou Pharmaceutical",
+      "region": "HK",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY3hBbGhQV0RBYUxCOS1RWk9ENlk4VVcxRVluZ0dPcEh0bzhxX2pteERqcGRIU05uTlFZckc2OEdBcW5LWFdTaWpUeFNySDgxUDdEemJUUXRtTGlWYnktRDNwQlRhTjZIR1ZNa0tYbGY4VExHUy10NmhNa1c3Mzg5dGFpTkJFandNel9NUFJORGZNcDRRemlNNTZDeUV3Z0RLUmxvblpLYzk1akJvYThHOGxSbUtBZFJjbE00eTJUR2Rpc1VzdG9mMUhUUWZpNDBBbkxVUjVKd1hPT0VfbXg5bFFaTTdVbDRMcVI5N3NZVQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY3hBbGhQV0RBYUxCOS1RWk9ENlk4VVcxRVluZ0dPcEh0bzhxX2pteERqcGRIU05uTlFZckc2OEdBcW5LWFdTaWpUeFNySDgxUDdEemJUUXRtTGlWYnktRDNwQlRhTjZIR1ZNa0tYbGY4VExHUy10NmhNa1c3Mzg5dGFpTkJFandNel9NUFJORGZNcDRRemlNNTZDeUV3Z0RLUmxvblpLYzk1akJvYThHOGxSbUtBZFJjbE00eTJUR2Rpc1VzdG9mMUhUUWZpNDBBbkxVUjVKd1hPT0VfbXg5bFFaTTdVbDRMcVI5N3NZVQ?oc=5",
+      "title": "Hong Kong Authorities Seize Over 250 Unregistered Pharmaceuticals in Clinic Raid",
+      "region": "HK",
+      "sent_at": "2026-12-12T00:38:55.225577+00:00"
     }
   ]
 }

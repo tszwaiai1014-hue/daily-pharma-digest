@@ -3,7 +3,7 @@ name: Daily Global Pharma News Digest
 on:
   schedule:
     # 23:45 UTC = 07:45 HKT (accounts for GitHub Actions cron queue jitter so email arrives ~08:00 HKT)
-    - cron: "45 23 * * *"
+    - cron: "13 23 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

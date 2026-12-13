@@ -36,6 +36,9 @@ gemini:
   round_cooldown_seconds: 30
 
 email:
+  recipients:
+    - "chris@otsuka.com.hk"
+    - "wesley@otsuka.com.hk"
   recipient_default: "chris@otsuka.com.hk"
   sender_name_default: "Daily Pharma News Digest"
   send_error_alerts: true

@@ -80,3 +80,52 @@ def test_brevo_mailer_builds_valid_payload():
     assert payload["subject"] == "Test Digest"
     assert payload["htmlContent"] == "<p>Hello</p>"
     assert payload["textContent"] == "Hello"
+
+
+def test_brevo_mailer_supports_multiple_recipients_from_config(monkeypatch):
+    monkeypatch.setenv("RECIPIENT_EMAIL", "chris@otsuka.com.hk")
+    cfg = load_config("config.yaml")
+    mailer = BrevoMailer(cfg)
+    payload = mailer.build_payload(
+        subject="Test Digest",
+        html_content="<p>Hello</p>",
+        text_content="Hello",
+    )
+    assert payload["to"] == [
+        {"email": "chris@otsuka.com.hk"},
+        {"email": "wesley@otsuka.com.hk"},
+    ]
+
+
+def test_brevo_mailer_parses_comma_separated_recipients():
+    cfg = load_config("config.yaml")
+    mailer = BrevoMailer(cfg)
+    payload = mailer.build_payload(
+        subject="Test Digest",
+        html_content="<p>Hello</p>",
+        text_content="Hello",
+        recipient_email="chris@otsuka.com.hk, wesley@otsuka.com.hk; CHRIS@otsuka.com.hk",
+    )
+    assert payload["to"] == [
+        {"email": "chris@otsuka.com.hk"},
+        {"email": "wesley@otsuka.com.hk"},
+    ]
+
+
+def test_error_alert_only_notifies_primary_recipient(monkeypatch):
+    monkeypatch.setenv("RECIPIENT_EMAIL", "chris@otsuka.com.hk")
+    monkeypatch.setenv("BREVO_API_KEY", "test-key")
+    monkeypatch.setenv("SENDER_EMAIL", "sender@example.com")
+    cfg = load_config("config.yaml")
+    mailer = BrevoMailer(cfg)
+    captured: list[dict] = []
+
+    def fake_send_email(**kwargs):
+        captured.append(kwargs)
+        return {"messageId": "mock-id"}
+
+    monkeypatch.setattr(mailer, "send_email", fake_send_email)
+    mailer.send_error_alert("Something failed")
+
+    assert len(captured) == 1
+    assert captured[0]["recipient_email"] == "chris@otsuka.com.hk"

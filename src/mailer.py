@@ -9,7 +9,7 @@ from typing import Any
 
 import requests
 
-from src.config import AppConfig
+from src.config import AppConfig, parse_email_list
 
 logger = logging.getLogger(__name__)
 
@@ -23,6 +23,15 @@ class BrevoMailer:
         self.config = config
         self.session = session or requests.Session()
 
+    def _get_target_recipients(
+        self, recipient_email: str | list[str] | None = None
+    ) -> list[str]:
+        if recipient_email is not None:
+            return parse_email_list(recipient_email)
+        if self.config.recipient_emails:
+            return list(self.config.recipient_emails)
+        return parse_email_list(self.config.recipient_email)
+
     def _validate_credentials(self) -> None:
         if not self.config.brevo_api_key:
             raise ValueError(
@@ -32,7 +41,7 @@ class BrevoMailer:
             raise ValueError(
                 "SENDER_EMAIL is missing. Set a verified sender email from your Brevo account."
             )
-        if not self.config.recipient_email:
+        if not self._get_target_recipients():
             raise ValueError("RECIPIENT_EMAIL is missing.")
 
     def build_payload(
@@ -41,15 +50,17 @@ class BrevoMailer:
         subject: str,
         html_content: str,
         text_content: str,
-        recipient_email: str | None = None,
+        recipient_email: str | list[str] | None = None,
     ) -> dict[str, Any]:
-        target = recipient_email or self.config.recipient_email
+        targets = self._get_target_recipients(recipient_email)
+        if not targets:
+            raise ValueError("At least one valid recipient email is required.")
         return {
             "sender": {
                 "name": self.config.sender_name,
                 "email": self.config.sender_email,
             },
-            "to": [{"email": target}],
+            "to": [{"email": addr} for addr in targets],
             "subject": subject,
             "htmlContent": html_content,
             "textContent": text_content,
@@ -61,7 +72,7 @@ class BrevoMailer:
         subject: str,
         html_content: str,
         text_content: str,
-        recipient_email: str | None = None,
+        recipient_email: str | list[str] | None = None,
         max_retries: int = 3,
     ) -> dict[str, Any]:
         """Send an email via Brevo API with retry on transient 5xx / 429 failures."""
@@ -91,7 +102,7 @@ class BrevoMailer:
                     data = resp.json() if resp.content else {}
                     logger.info(
                         "Email sent via Brevo to %s (messageId=%s).",
-                        payload["to"][0]["email"],
+                        ", ".join(item["email"] for item in payload["to"]),
                         data.get("messageId", "unknown"),
                     )
                     return data
@@ -134,7 +145,8 @@ class BrevoMailer:
         """Best-effort failure notification email so broken runs are never silent."""
         if not self.config.email.send_error_alerts:
             return
-        if not (self.config.brevo_api_key and self.config.sender_email and self.config.recipient_email):
+        targets = self._get_target_recipients()
+        if not (self.config.brevo_api_key and self.config.sender_email and targets):
             logger.warning("Skipping error alert email because Brevo credentials are incomplete.")
             return
 
@@ -154,6 +166,12 @@ class BrevoMailer:
             f"</body></html>"
         )
         try:
-            self.send_email(subject=subject, html_content=html_body, text_content=text_body, max_retries=2)
+            self.send_email(
+                subject=subject,
+                html_content=html_body,
+                text_content=text_body,
+                recipient_email=targets[0],
+                max_retries=2,
+            )
         except Exception as exc:
             logger.error("Failed to send error alert email: %s", exc)

@@ -3,12 +3,34 @@
 from __future__ import annotations
 
 import os
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
 import yaml
 from dotenv import load_dotenv
+
+EMAIL_SPLIT_RE = re.compile(r"[,;\n]+")
+
+
+def parse_email_list(value: str | list[str] | tuple[str, ...] | None) -> list[str]:
+    """Parse one or more email addresses from a list or comma/semicolon-separated string."""
+    if not value:
+        return []
+    raw_items = [value] if isinstance(value, str) else list(value)
+    parsed: list[str] = []
+    seen: set[str] = set()
+    for item in raw_items:
+        for part in EMAIL_SPLIT_RE.split(str(item)):
+            addr = part.strip()
+            if not addr:
+                continue
+            key = addr.lower()
+            if key not in seen:
+                seen.add(key)
+                parsed.append(addr)
+    return parsed
 
 
 @dataclass(frozen=True)
@@ -64,6 +86,7 @@ class DigestSettings:
 @dataclass(frozen=True)
 class EmailSettings:
     recipient_default: str = "chris@otsuka.com.hk"
+    recipients: list[str] = field(default_factory=list)
     sender_name_default: str = "Daily Pharma News Digest"
     send_error_alerts: bool = True
 
@@ -84,6 +107,7 @@ class AppConfig:
     sender_email: str
     sender_name: str
     recipient_email: str
+    recipient_emails: list[str] = field(default_factory=list)
 
 
 def _parse_config_dict(raw: dict[str, Any]) -> AppConfig:
@@ -93,11 +117,17 @@ def _parse_config_dict(raw: dict[str, Any]) -> AppConfig:
     topics_raw = raw.get("topics", {})
     watchlist_raw = raw.get("watchlist", {})
 
+    config_recipients = parse_email_list(email_raw.get("recipients"))
     email_settings = EmailSettings(
         recipient_default=email_raw.get("recipient_default", "chris@otsuka.com.hk"),
+        recipients=config_recipients,
         sender_name_default=email_raw.get("sender_name_default", "Daily Pharma News Digest"),
         send_error_alerts=bool(email_raw.get("send_error_alerts", True)),
     )
+    env_recipients = parse_email_list(os.getenv("RECIPIENT_EMAIL", ""))
+    resolved_recipients = parse_email_list([*env_recipients, *config_recipients])
+    if not resolved_recipients:
+        resolved_recipients = parse_email_list(email_settings.recipient_default)
 
     return AppConfig(
         digest=DigestSettings(
@@ -154,8 +184,8 @@ def _parse_config_dict(raw: dict[str, Any]) -> AppConfig:
         sender_email=os.getenv("SENDER_EMAIL", "").strip(),
         sender_name=os.getenv("SENDER_NAME", email_settings.sender_name_default).strip()
         or email_settings.sender_name_default,
-        recipient_email=os.getenv("RECIPIENT_EMAIL", email_settings.recipient_default).strip()
-        or email_settings.recipient_default,
+        recipient_email=", ".join(resolved_recipients),
+        recipient_emails=resolved_recipients,
     )
 
 

@@ -52,7 +52,7 @@
 | `GEMINI_API_KEY` | 必填 | 你從 AI Studio 取得的 Gemini API Key |
 | `BREVO_API_KEY` | 必填 | 你從 Brevo 取得的 `xkeysib-...` API Key |
 | `SENDER_EMAIL` | 必填 | 你在 Brevo 驗證過的個人發件電郵（例如 `yourname@gmail.com`） |
-| `RECIPIENT_EMAIL` | 選填 | `chris@otsuka.com.hk`（如不填會自動使用此預設值） |
+| `RECIPIENT_EMAIL` | 選填 | `chris@otsuka.com.hk`（支援逗號分隔多個電郵，並會自動與 `config.yaml` 的 `email.recipients` 合併去重） |
 | `SENDER_NAME` | 選填 | `Daily Pharma News Digest`（如不填會自動使用此預設值） |
 
 > 同時請到 **Settings** → **Actions** → **General** → **Workflow permissions**，確認已勾選 **Read and write permissions**，讓排程執行後可以自動更新 `data/sent_history.json` 跨日去重紀錄。

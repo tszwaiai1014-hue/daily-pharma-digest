@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:38:55.225903+00:00",
+  "updated_at": "2026-12-13T00:48:25.718087+00:00",
   "sent_items": [
     {
       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTy1vSThPbXJXMFUxMHdad3BMTHJCekpyYkhZNG1lWmQ2STltSXBISUswS0s1YkdRNnNuLS1tbFJaSlB2a3FQaWlobW5Sa3hmM29LOFFoM0MyQ0RpdExJLVduNEdvcmdzbWZTeG11VTMtOFZTZlBOeUNGWjVPMGdXUmFXSGlzeDRMUWVzUjIyUFl0R2hQQ3hvZHBKQ04zX1lrLVM3OWZ1R0lGbnBaSm5GT2FPWmx6bks5cDFzVVhtTE5GeVA0anlJRDZyU0F4TFZTWXZQVDFpYVEzNkRFTkI1TmxJQ01oMy1sbi1RSEhZQmszUGFFczdvc0lwOVJlVmxtZlRyRlFuS1lXTk5DNlluU3pUSEtpWW5lNFNSR3gzQnFUVldNbm1NSy1XdnJsU3JZZ01Pc3kxMlNGUEpjLV9MSzJORmh1am9jbUJmRlR2UHFaRVQ1cWVqTWx3dG1LcDZWVEJmXzFDOWxzcFg5Qm1v?oc=5",
@@ -903,6 +903,83 @@
       "title": "Hong Kong Authorities Seize Over 250 Unregistered Pharmaceuticals in Clinic Raid",
       "region": "HK",
       "sent_at": "2026-12-12T00:38:55.225577+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5",
+      "title": "Otsuka's Phase III Trial for Ulotaront in Schizophrenia Disappoints",
+      "region": "JP",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/la-fda-aprueba-foundayo-orforglipron-de-lilly-una-pastilla-glp-1-de-una-vez-al-dia-para-adultos-con-diabetes-tipo-2-811490084.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/la-fda-aprueba-foundayo-orforglipron-de-lilly-una-pastilla-glp-1-de-una-vez-al-dia-para-adultos-con-diabetes-tipo-2-811490084.html",
+      "title": "FDA Approves Eli Lilly's Foundayo Oral GLP-1 for Type 2 Diabetes",
+      "region": "US",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-tecvayli-teclistamab-cqyv-plus-talvey-talquetamab-tgvs-versus-standard-of-care-302966038.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-tecvayli-teclistamab-cqyv-plus-talvey-talquetamab-tgvs-versus-standard-of-care-302966038.html",
+      "title": "J&J Reports Unprecedented Survival Benefit with Tecvayli Plus Talvey in Myeloma",
+      "region": "US",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVU9TS3J0MHJoZlpJNHl1Z1V2QW9WaXBZNXhvcGV3X1BSeEJRNk10VXF0bVJoaGg5dUJHSGszWlVac0tjdmRfamIxcDQ5X09aVExpeW1jMHJIMXVxMzJ6R3BVeXZLUE1xcDVhdGd6bUdBV1lITzR4c1hZaGhxZEdIUEc4cjdmalhXZnpncUx5QV9iSmZzdUt2dWUxMWJqSVp1Z252dmVSQTdrT0FaeU1WenljQXpSalU5SFRxR3pseThsUXdxSmdTVENrcE1ETnRNc3lmZFRha1lKa25pTnlCN3BUNEF1WGxTNlo3WXhzX3hLRTJEb29oUTJ5NlF5UlVydWFoTFlvS0JuS0hPNlR6SjdB?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVU9TS3J0MHJoZlpJNHl1Z1V2QW9WaXBZNXhvcGV3X1BSeEJRNk10VXF0bVJoaGg5dUJHSGszWlVac0tjdmRfamIxcDQ5X09aVExpeW1jMHJIMXVxMzJ6R3BVeXZLUE1xcDVhdGd6bUdBV1lITzR4c1hZaGhxZEdIUEc4cjdmalhXZnpncUx5QV9iSmZzdUt2dWUxMWJqSVp1Z252dmVSQTdrT0FaeU1WenljQXpSalU5SFRxR3pseThsUXdxSmdTVENrcE1ETnRNc3lmZFRha1lKa25pTnlCN3BUNEF1WGxTNlo3WXhzX3hLRTJEb29oUTJ5NlF5UlVydWFoTFlvS0JuS0hPNlR6SjdB?oc=5",
+      "title": "BeOne Reports Phase 3 Brukinsa Win in Treatment-Naïve Mantle Cell Lymphoma",
+      "region": "US",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuakZUdFd2OTZjeG9tamE4Ti12Z1RDUEE5a0NPYmVyX3VjVWtjTzRnQ0lPSHBiREJCNU9zT1M2eTd5cjcxdFlTYkNPeGt0ckUtTkdsSFRhNmxGcV9MdnVHMk5NbmNyTjJzQmJV?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuakZUdFd2OTZjeG9tamE4Ti12Z1RDUEE5a0NPYmVyX3VjVWtjTzRnQ0lPSHBiREJCNU9zT1M2eTd5cjcxdFlTYkNPeGt0ckUtTkdsSFRhNmxGcV9MdnVHMk5NbmNyTjJzQmJV?oc=5",
+      "title": "Shionogi Adopts Digital Engagement Tool for Quality and Compliance Events",
+      "region": "JP",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHlLbmZxMDdFV1FwbnJBbVhvVURHTkFXYWUxRzFvTW9HQTJVUzNTTnRuQlVLNURLbXdDcmxPQWpWS0xKMGFCUE9SZHpSS3hIdDF2NU1VMXNGWk1leFlwN0pER1VONm4wOUZ4YjJtMmNpRDFzd1d3emZUanBaSU5nOA?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHlLbmZxMDdFV1FwbnJBbVhvVURHTkFXYWUxRzFvTW9HQTJVUzNTTnRuQlVLNURLbXdDcmxPQWpWS0xKMGFCUE9SZHpSS3hIdDF2NU1VMXNGWk1leFlwN0pER1VONm4wOUZ4YjJtMmNpRDFzd1d3emZUanBaSU5nOA?oc=5",
+      "title": "Eisai's Oral Anticancer Agent Taletrectinib Receives UK Authorization for ROS1-Positive Lung Cancer",
+      "region": "JP",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGbGZHOGNNN25wS1ozam9qckdPOWVmYkxQdm1OVm0xS2NFRkRXeWJfNXM5LVpzb2dOWWVxcjNWY3AxNk9sWWtPLVJqeGhJUGFVVUNUV1o5eERMV210aFhKRTVB?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGbGZHOGNNN25wS1ozam9qckdPOWVmYkxQdm1OVm0xS2NFRkRXeWJfNXM5LVpzb2dOWWVxcjNWY3AxNk9sWWtPLVJqeGhJUGFVVUNUV1o5eERMV210aFhKRTVB?oc=5",
+      "title": "Hengrui Presents Phase III Data for HER2-ADC Rencaltuzumab in Breast Cancer at SABCS",
+      "region": "CN",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iS0d1VVJuaGZ1Uk0xVXk5OXNPSVFKQ2FFdTBrbURoX2NDSmdfWXpvUnRVZ21oMlNUa1A5a2FMcDdQVVR1WEI3RTlKY2R5MGZZWnVoc2l4bk5JRWJ4VEV1N2tIdlpUYkpraEV5WnhfTjN0YkFVUEN5NW4xNXdhQQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iS0d1VVJuaGZ1Uk0xVXk5OXNPSVFKQ2FFdTBrbURoX2NDSmdfWXpvUnRVZ21oMlNUa1A5a2FMcDdQVVR1WEI3RTlKY2R5MGZZWnVoc2l4bk5JRWJ4VEV1N2tIdlpUYkpraEV5WnhfTjN0YkFVUEN5NW4xNXdhQQ?oc=5",
+      "title": "Bayer Commits 500 Million Euros to Expand Pharmaceutical Manufacturing Plant in Beijing",
+      "region": "CN",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWGh5RmNTc1BZRHI3T1FLRkVFSE1TM2xDcjFFeTRlbkpSSVhOckd2OExLVFlfUWo3TUd1bUxNUDR4VnBrUmRFekxTS1c4ekZwV1RJU0k1VW5yWF9wOW5MeEduUVVxZEhSMnVocTRXTkJpUHlVSzA4MmtYTTRIamFiQjhLQUFWakhaV0pTRG9iM252Q3hkLVFWVXY1U3IxUjJXcDNjU2JyUmNSY21heXVlbUVaMVNGTTg?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWGh5RmNTc1BZRHI3T1FLRkVFSE1TM2xDcjFFeTRlbkpSSVhOckd2OExLVFlfUWo3TUd1bUxNUDR4VnBrUmRFekxTS1c4ekZwV1RJU0k1VW5yWF9wOW5MeEduUVVxZEhSMnVocTRXTkJpUHlVSzA4MmtYTTRIamFiQjhLQUFWakhaV0pTRG9iM252Q3hkLVFWVXY1U3IxUjJXcDNjU2JyUmNSY21heXVlbUVaMVNGTTg?oc=5",
+      "title": "EMA's CHMP Recommends Approval for Bayer's Gadoquatrane Imaging Agent",
+      "region": "EU",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBybGQ5OXA5dmpXWTRRbzZCdE5ZOFVWN3NNUkppT3MxTVpqbV9VVHoxd1M3UFRzM0YxU1R5S3BZTVZXMHVST09IVGxhYnl1VVNoN1ZZ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBybGQ5OXA5dmpXWTRRbzZCdE5ZOFVWN3NNUkppT3MxTVpqbV9VVHoxd1M3UFRzM0YxU1R5S3BZTVZXMHVST09IVGxhYnl1VVNoN1ZZ?oc=5",
+      "title": "CHMP Delivers Mixed Verdicts on New Drug Recommendations in December Batch",
+      "region": "EU",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWjJYNUNNamt6djZGNkxudEgwb2NEV01QVGhteHRRNG1XV3phRVZWVEtzbS1SRENDMmNXQS1EMWtYVjFDcEVPWVY2aUotanJjczRhYUlsdDlZSVN2UE1peHc2ZzktaXhBLUwwM1QyNkh2X29jNU82Tlp1UXNxbGxhMFpFSWxOTHZ6U25Sei16MUlXNkRveWE5LUhTd0ZKRGxpcWZyYmpkMDU0NVl0cXlVdUJMU1R3YlRTY3c5MUNWT3A5bW9KSHZIYnVOSUI4ZzhWTkhTTS1lZjVfSDY1VXVvX1VVOUdxak5E?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWjJYNUNNamt6djZGNkxudEgwb2NEV01QVGhteHRRNG1XV3phRVZWVEtzbS1SRENDMmNXQS1EMWtYVjFDcEVPWVY2aUotanJjczRhYUlsdDlZSVN2UE1peHc2ZzktaXhBLUwwM1QyNkh2X29jNU82Tlp1UXNxbGxhMFpFSWxOTHZ6U25Sei16MUlXNkRveWE5LUhTd0ZKRGxpcWZyYmpkMDU0NVl0cXlVdUJMU1R3YlRTY3c5MUNWT3A5bW9KSHZIYnVOSUI4ZzhWTkhTTS1lZjVfSDY1VXVvX1VVOUdxak5E?oc=5",
+      "title": "Hong Kong Advances New Drug Approval System to Accelerate Innovative Therapy Access",
+      "region": "HK",
+      "sent_at": "2026-12-13T00:48:25.717867+00:00"
     }
   ]
 }

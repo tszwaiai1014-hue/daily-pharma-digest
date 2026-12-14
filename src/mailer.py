@@ -55,16 +55,19 @@ class BrevoMailer:
         targets = self._get_target_recipients(recipient_email)
         if not targets:
             raise ValueError("At least one valid recipient email is required.")
-        return {
+        payload: dict[str, Any] = {
             "sender": {
                 "name": self.config.sender_name,
                 "email": self.config.sender_email,
             },
-            "to": [{"email": addr} for addr in targets],
+            "to": [{"email": targets[0]}],
             "subject": subject,
             "htmlContent": html_content,
             "textContent": text_content,
         }
+        if len(targets) > 1:
+            payload["bcc"] = [{"email": addr} for addr in targets[1:]]
+        return payload
 
     def send_email(
         self,
@@ -100,11 +103,21 @@ class BrevoMailer:
                 )
                 if resp.status_code in (200, 201, 202):
                     data = resp.json() if resp.content else {}
-                    logger.info(
-                        "Email sent via Brevo to %s (messageId=%s).",
-                        ", ".join(item["email"] for item in payload["to"]),
-                        data.get("messageId", "unknown"),
-                    )
+                    to_list = ", ".join(item["email"] for item in payload["to"])
+                    bcc_list = ", ".join(item["email"] for item in payload.get("bcc", []))
+                    if bcc_list:
+                        logger.info(
+                            "Email sent via Brevo to %s (bcc: %s, messageId=%s).",
+                            to_list,
+                            bcc_list,
+                            data.get("messageId", "unknown"),
+                        )
+                    else:
+                        logger.info(
+                            "Email sent via Brevo to %s (messageId=%s).",
+                            to_list,
+                            data.get("messageId", "unknown"),
+                        )
                     return data
 
                 if resp.status_code in (429, 500, 502, 503, 504) and attempt < max_retries:

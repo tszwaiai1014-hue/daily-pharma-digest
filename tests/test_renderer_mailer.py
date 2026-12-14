@@ -77,23 +77,34 @@ def test_brevo_mailer_builds_valid_payload():
         recipient_email="chris@otsuka.com.hk",
     )
     assert payload["to"] == [{"email": "chris@otsuka.com.hk"}]
+    assert "bcc" not in payload
     assert payload["subject"] == "Test Digest"
     assert payload["htmlContent"] == "<p>Hello</p>"
     assert payload["textContent"] == "Hello"
 
 
-def test_brevo_mailer_supports_multiple_recipients_from_config(monkeypatch):
+def test_brevo_mailer_supports_multiple_recipients_from_config(monkeypatch, tmp_path):
+    cfg_file = tmp_path / "config.yaml"
+    cfg_file.write_text(
+        "email:\n"
+        "  recipients:\n"
+        '    - "chris@otsuka.com.hk"\n'
+        '    - "wesley@otsuka.com.hk"\n'
+        '    - "sara@otsuka.com.hk"\n',
+        encoding="utf-8",
+    )
     monkeypatch.setenv("RECIPIENT_EMAIL", "chris@otsuka.com.hk")
-    cfg = load_config("config.yaml")
+    cfg = load_config(cfg_file)
     mailer = BrevoMailer(cfg)
     payload = mailer.build_payload(
         subject="Test Digest",
         html_content="<p>Hello</p>",
         text_content="Hello",
     )
-    assert payload["to"] == [
-        {"email": "chris@otsuka.com.hk"},
+    assert payload["to"] == [{"email": "chris@otsuka.com.hk"}]
+    assert payload["bcc"] == [
         {"email": "wesley@otsuka.com.hk"},
+        {"email": "sara@otsuka.com.hk"},
     ]
 
 
@@ -104,11 +115,12 @@ def test_brevo_mailer_parses_comma_separated_recipients():
         subject="Test Digest",
         html_content="<p>Hello</p>",
         text_content="Hello",
-        recipient_email="chris@otsuka.com.hk, wesley@otsuka.com.hk; CHRIS@otsuka.com.hk",
+        recipient_email="chris@otsuka.com.hk, wesley@otsuka.com.hk; alice@otsuka.com.hk, CHRIS@otsuka.com.hk",
     )
-    assert payload["to"] == [
-        {"email": "chris@otsuka.com.hk"},
+    assert payload["to"] == [{"email": "chris@otsuka.com.hk"}]
+    assert payload["bcc"] == [
         {"email": "wesley@otsuka.com.hk"},
+        {"email": "alice@otsuka.com.hk"},
     ]
 
 

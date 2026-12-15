@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:07:27.457799+00:00",
+  "updated_at": "2026-12-15T00:19:18.487308+00:00",
   "sent_items": [
     {
       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTy1vSThPbXJXMFUxMHdad3BMTHJCekpyYkhZNG1lWmQ2STltSXBISUswS0s1YkdRNnNuLS1tbFJaSlB2a3FQaWlobW5Sa3hmM29LOFFoM0MyQ0RpdExJLVduNEdvcmdzbWZTeG11VTMtOFZTZlBOeUNGWjVPMGdXUmFXSGlzeDRMUWVzUjIyUFl0R2hQQ3hvZHBKQ04zX1lrLVM3OWZ1R0lGbnBaSm5GT2FPWmx6bks5cDFzVVhtTE5GeVA0anlJRDZyU0F4TFZTWXZQVDFpYVEzNkRFTkI1TmxJQ01oMy1sbi1RSEhZQmszUGFFczdvc0lwOVJlVmxtZlRyRlFuS1lXTk5DNlluU3pUSEtpWW5lNFNSR3gzQnFUVldNbm1NSy1XdnJsU3JZZ01Pc3kxMlNGUEpjLV9MSzJORmh1am9jbUJmRlR2UHFaRVQ1cWVqTWx3dG1LcDZWVEJmXzFDOWxzcFg5Qm1v?oc=5",
@@ -1120,6 +1120,83 @@
       "title": "Ascentage Pharma Reports 62.5% Objective Response Rate With APG-5918 in 600 mg Cohort",
       "region": "HK",
       "sent_at": "2026-12-14T03:07:27.457345+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmtpQW9ub3FxckJPQTgxckVIdWFCaU5zb0NLLVhSYjhjTWlWdk5nQ1ZFVzR2R1llRkFkQWNtQUlfSHNjRXZxWTVUdDZJNTFKeGlkZmdpWmhXNm1PMUtXMHVKUC02Zl9UelRDaTQ1ZGpjM3VJYnktS1p0RWhHckFkUEpISVlxRW1acGdJUC1FdV9GQXJEYXNabk1ZNVJfSHd0Rmc2SjJ0STlJQXQ4YTZ1STB1U1IwUHR2Y0pOS3lFZjQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmtpQW9ub3FxckJPQTgxckVIdWFCaU5zb0NLLVhSYjhjTWlWdk5nQ1ZFVzR2R1llRkFkQWNtQUlfSHNjRXZxWTVUdDZJNTFKeGlkZmdpWmhXNm1PMUtXMHVKUC02Zl9UelRDaTQ1ZGpjM3VJYnktS1p0RWhHckFkUEpISVlxRW1acGdJUC1FdV9GQXJEYXNabk1ZNVJfSHd0Rmc2SjJ0STlJQXQ4YTZ1STB1U1IwUHR2Y0pOS3lFZjQ?oc=5",
+      "title": "Otsuka Secures FDA Breakthrough Therapy Designation for Ulefnersen in FUS-ALS",
+      "region": "JP",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHhMOXlYLWVBUkdrYjJ5aVdWQlk1c2M4ZGV3NHBTQTFZYVNJbmJ3azc3eUFzWEFHLWVLNlJhdEhzVkljWUNzcWJWTGcwSm1pR3lUYkd1OVphdXRFck9RU1RIVlJuODk1aWhLSGljOUtTU2UzQ05Jb1lCUktvc2piODdR?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHhMOXlYLWVBUkdrYjJ5aVdWQlk1c2M4ZGV3NHBTQTFZYVNJbmJ3azc3eUFzWEFHLWVLNlJhdEhzVkljWUNzcWJWTGcwSm1pR3lUYkd1OVphdXRFck9RU1RIVlJuODk1aWhLSGljOUtTU2UzQ05Jb1lCUktvc2piODdR?oc=5",
+      "title": "AstraZeneca Nears $10.5 Billion Acquisition of Rhythm Pharmaceuticals",
+      "region": "EU",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
+      "normalized_url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval",
+      "title": "FDA Approves Eli Lilly’s GLP-1 Pill Foundayo for Type 2 Diabetes",
+      "region": "US",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXZROF9va0EtMjVXOVNHeGttbm5MeHIxeVQ0bUwzZVV0ZE5CV2NYWnI0cGstUGVpaGNQYU1qVlViR0VEOU40bHJrOXZ6U0cyZUV1cFB5VXEyQ2RPamJtTGtwNnpQR0lVMXVnTXA2QThnZnlpLUdDMDEwckJqeThudFNFenVwOEZyUGttZmh1cUx2bnpKN0Rob1ZTN19DQzJaTUY3TDRwc21jY2I2OWFMLW5JdzBzcTlvMzNVdzZHM2JINmExWWpYTVNNeUwtTExDX21QRUpoaHM3M2V4amZpM2ltZEYwX2hV?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXZROF9va0EtMjVXOVNHeGttbm5MeHIxeVQ0bUwzZVV0ZE5CV2NYWnI0cGstUGVpaGNQYU1qVlViR0VEOU40bHJrOXZ6U0cyZUV1cFB5VXEyQ2RPamJtTGtwNnpQR0lVMXVnTXA2QThnZnlpLUdDMDEwckJqeThudFNFenVwOEZyUGttZmh1cUx2bnpKN0Rob1ZTN19DQzJaTUY3TDRwc21jY2I2OWFMLW5JdzBzcTlvMzNVdzZHM2JINmExWWpYTVNNeUwtTExDX21QRUpoaHM3M2V4amZpM2ltZEYwX2hV?oc=5",
+      "title": "Chugai Pharma and Frontier Medicines Ink $1B+ Covalent Oncology Deal",
+      "region": "JP",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+      "title": "AbbVie's Rinvoq Achieves Primary Endpoint in Phase 3 Hidradenitis Suppurativa Study",
+      "region": "US",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-promising-first-data-for-novel-investigational-calrmutOcd3-t-cell-engaging-antibody-in-essential-thrombocythemia-302966988.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-promising-first-data-for-novel-investigational-calrmutOcd3-t-cell-engaging-antibody-in-essential-thrombocythemia-302966988.html",
+      "title": "Johnson & Johnson Unveils Phase 1 Data for CALRmut×CD3 T-Cell Engager in ET",
+      "region": "US",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyellFWVhnckNvUF9Qa0lvWFZWU3RXY1VjVDhyNkdBMTJnSXotQzFFSml1S0dENDFYOVpiTUI0Z1kwQl9KR1NtNTl2REtLejFvUzVGcEV3MENzU2JHSHF6RmRWRjBHdw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyellFWVhnckNvUF9Qa0lvWFZWU3RXY1VjVDhyNkdBMTJnSXotQzFFSml1S0dENDFYOVpiTUI0Z1kwQl9KR1NtNTl2REtLejFvUzVGcEV3MENzU2JHSHF6RmRWRjBHdw?oc=5",
+      "title": "Takeda Highlights Horizon2 Pipeline Progress at Investor Strategy Briefing",
+      "region": "JP",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFV4VUhNSXVQelNmcXBYXzlfOUJXLXJGcjJ2NFhDdU00MEdrN0dDemEzVFNNSnVYekFYVGYyVGpCR2lpNDZxMm82NHFETnlpRUMydUtlcTJtLWV5Z0dpMHZGazVTQ3d5d0tVb1ZfV2ZHNzd2bTFjUGZKTF9PczBOd0RnbWt3NURYYWJKOVZNSE1BWmJSOUE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFV4VUhNSXVQelNmcXBYXzlfOUJXLXJGcjJ2NFhDdU00MEdrN0dDemEzVFNNSnVYekFYVGYyVGpCR2lpNDZxMm82NHFETnlpRUMydUtlcTJtLWV5Z0dpMHZGazVTQ3d5d0tVb1ZfV2ZHNzd2bTFjUGZKTF9PczBOd0RnbWt3NURYYWJKOVZNSE1BWmJSOUE?oc=5",
+      "title": "Bayer Invests €500 Million to Expand Pharmaceutical Manufacturing Plant in Beijing",
+      "region": "CN",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuVWpTQXdKS3NMMWdVUkt0OHgxWnA4TGV2REpUWDBTdGtKOF9xNVRhZTVJb2lOOVRuT29GaklHaWpJMVprb09TYmVGN0N0ZjAydTUzMlhhdzh2ZXE3anIxTm5kVnlnU0V5QlFMdk1zWFJNODB2Q1B0a09B?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuVWpTQXdKS3NMMWdVUkt0OHgxWnA4TGV2REpUWDBTdGtKOF9xNVRhZTVJb2lOOVRuT29GaklHaWpJMVprb09TYmVGN0N0ZjAydTUzMlhhdzh2ZXE3anIxTm5kVnlnU0V5QlFMdk1zWFJNODB2Q1B0a09B?oc=5",
+      "title": "Hengrui Pharma Initiates First Overseas Phase III Clinical Trial for Heavyweight ADC",
+      "region": "CN",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFYdFRSaGNkREpoTjZ1LUxHaTJkYmR3OHM1WlZ2dXhXWU5zaFduU1pLSVdLanpqWWwwNXJlZG5DZWsyMmY1NkZ0WWJ0akNnaml3WER0c1NGY3lxQzROUHdadGlwWjhXVl9FeDlCcFBGRDUwMUp5Tm83SXg0NVFtNWJxc2Zia01EaU93elJaNmJLbmRiUFBnUmhFc0dYYjZ4?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFYdFRSaGNkREpoTjZ1LUxHaTJkYmR3OHM1WlZ2dXhXWU5zaFduU1pLSVdLanpqWWwwNXJlZG5DZWsyMmY1NkZ0WWJ0akNnaml3WER0c1NGY3lxQzROUHdadGlwWjhXVl9FeDlCcFBGRDUwMUp5Tm83SXg0NVFtNWJxc2Zia01EaU93elJaNmJLbmRiUFBnUmhFc0dYYjZ4?oc=5",
+      "title": "Merck Wins Positive CHMP Opinion in Europe for Cholesterol Drug Lipfendra",
+      "region": "EU",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN2k0b0JveG1DZ2FBaGNfMHZRU0VSTExkZTFJTXMxVkEyc21lU0xaQ1pHdmVURm5yTEN1WTBqcWVvcWtxdUVGQnhDNVJ6ZmdpX3RhLTV0ellrWjl2TE4tSlJJc21EWDBHaFp6Q0pvUmlDRkcyOEN6RjJ2eGkxVmNQSTlkdExKa19IbmctREcyYmtkMEgxQXpwZ0xvaWtfUEk4NnFWeW5FcTVmZy1jSm95bTRIcEhVLU0yRWp2aU1RelRsUWJYVXNkS0tiRm9XMWNGckZ1RUFzcFNDQi0taW9qYlBIVDdiUQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN2k0b0JveG1DZ2FBaGNfMHZRU0VSTExkZTFJTXMxVkEyc21lU0xaQ1pHdmVURm5yTEN1WTBqcWVvcWtxdUVGQnhDNVJ6ZmdpX3RhLTV0ellrWjl2TE4tSlJJc21EWDBHaFp6Q0pvUmlDRkcyOEN6RjJ2eGkxVmNQSTlkdExKa19IbmctREcyYmtkMEgxQXpwZ0xvaWtfUEk4NnFWeW5FcTVmZy1jSm95bTRIcEhVLU0yRWp2aU1RelRsUWJYVXNkS0tiRm9XMWNGckZ1RUFzcFNDQi0taW9qYlBIVDdiUQ?oc=5",
+      "title": "Novartis Highlights Phase 3 Clinical Benefits for Pelabresib in Myelofibrosis",
+      "region": "EU",
+      "sent_at": "2026-12-15T00:19:18.486965+00:00"
     }
   ]
 }

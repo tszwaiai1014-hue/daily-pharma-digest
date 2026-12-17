@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:41:18.532492+00:00",
+  "updated_at": "2026-12-17T23:44:42.770560+00:00",
   "sent_items": [
     {
       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTy1vSThPbXJXMFUxMHdad3BMTHJCekpyYkhZNG1lWmQ2STltSXBISUswS0s1YkdRNnNuLS1tbFJaSlB2a3FQaWlobW5Sa3hmM29LOFFoM0MyQ0RpdExJLVduNEdvcmdzbWZTeG11VTMtOFZTZlBOeUNGWjVPMGdXUmFXSGlzeDRMUWVzUjIyUFl0R2hQQ3hvZHBKQ04zX1lrLVM3OWZ1R0lGbnBaSm5GT2FPWmx6bks5cDFzVVhtTE5GeVA0anlJRDZyU0F4TFZTWXZQVDFpYVEzNkRFTkI1TmxJQ01oMy1sbi1RSEhZQmszUGFFczdvc0lwOVJlVmxtZlRyRlFuS1lXTk5DNlluU3pUSEtpWW5lNFNSR3gzQnFUVldNbm1NSy1XdnJsU3JZZ01Pc3kxMlNGUEpjLV9MSzJORmh1am9jbUJmRlR2UHFaRVQ1cWVqTWx3dG1LcDZWVEJmXzFDOWxzcFg5Qm1v?oc=5",
@@ -1463,6 +1463,97 @@
       "title": "Ascentage Pharma Reports Rapid and Durable Responses for Olverembatinib Regimen at ASH 2026",
       "region": "HK",
       "sent_at": "2026-12-16T23:41:18.532135+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOdmRIR0JMMWdZU2N4eDZVUzlUa01xZm53a1lRWmZwWTVGLVdwUHQ3OTdkVV9MZmFZV0gySnlKbklvUTUzQjlvTW90Y0hiN194Q2V2VWUyZndrY0pWVzgzQ0JPY1o5Q1FWVTlJcUNUemRyLU10azdZcXFGcGk1Z2pBUUd5aF9ZaWxsbi1KZmg1bDZiZDZOOFhiNl9PM1ZnZE41N3pJLUdldFVrQlZpM24yb0o0ZW1TeFhPaGd3TWZha2tDVG1mUXZNcDNPOEVnSXI2Y0hQMnBvMmJDRWdGNW5feGhBNnFnRFhOdkNHZ2l1X21GS09MTXpqYWtiUm5VN3dYWVFXbk5TZlRxTmRxWmR2U19FREp3WWlEemh6Nzh2U3MyRFZfVUh6b0hPV18xT09oS3R4dVJqOGtnYjBaWVhjSWpYV0plNFpZdHpQSWFEMmdCc1NpbDV0WF8xZw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOdmRIR0JMMWdZU2N4eDZVUzlUa01xZm53a1lRWmZwWTVGLVdwUHQ3OTdkVV9MZmFZV0gySnlKbklvUTUzQjlvTW90Y0hiN194Q2V2VWUyZndrY0pWVzgzQ0JPY1o5Q1FWVTlJcUNUemRyLU10azdZcXFGcGk1Z2pBUUd5aF9ZaWxsbi1KZmg1bDZiZDZOOFhiNl9PM1ZnZE41N3pJLUdldFVrQlZpM24yb0o0ZW1TeFhPaGd3TWZha2tDVG1mUXZNcDNPOEVnSXI2Y0hQMnBvMmJDRWdGNW5feGhBNnFnRFhOdkNHZ2l1X21GS09MTXpqYWtiUm5VN3dYWVFXbk5TZlRxTmRxWmR2U19FREp3WWlEemh6Nzh2U3MyRFZfVUh6b0hPV18xT09oS3R4dVJqOGtnYjBaWVhjSWpYV0plNFpZdHpQSWFEMmdCc1NpbDV0WF8xZw?oc=5",
+      "title": "FDA Grants Breakthrough Therapy Designation to Otsuka's FUS-ALS Drug Ulefnersen",
+      "region": "JP",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+      "title": "FDA Approves Novo Nordisk's Glemway as First GLP-1/Amylin Obesity Combo",
+      "region": "US",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
+      "normalized_url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules",
+      "title": "GSK Expands Respiratory Pipeline with Acquisition of Clement Therapeutics",
+      "region": "US",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5odWRBclJIeTExcFdGVnlMMll3ekQxakM0dDg2TjVqZlpHanFkUDdWazJwbG43U2ZlVzdQd21nOGRjTFZGLTl1TVk5Rk5fdldYY3hF?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5odWRBclJIeTExcFdGVnlMMll3ekQxakM0dDg2TjVqZlpHanFkUDdWazJwbG43U2ZlVzdQd21nOGRjTFZGLTl1TVk5Rk5fdldYY3hF?oc=5",
+      "title": "Eisai Appoints Keisuke Naito as New CEO in First Leadership Change in 39 Years",
+      "region": "JP",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/eilean-therapeutics-showcases-five-clinical-stage-hematology-programs-from-its-venture-studio-model-at-ash-2026-302970971.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/eilean-therapeutics-showcases-five-clinical-stage-hematology-programs-from-its-venture-studio-model-at-ash-2026-302970971.html",
+      "title": "Eilean Therapeutics Highlights Clinical Progress Across Five Hematology Programs at ASH 2026",
+      "region": "US",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2VXZjdvaVpQbEJobUp6MTBoTnJfdHZNZXMwZzVzRGRQWmFJOUZXc0VLbi1JNHVSa1ZPX2dWT1RVa2wxSVZXTXA0OEFfeE1WRHZvTFR6M0dueHNNN0YxZ1ZuR3F4U2ZNS1VDRkllNmhVZml2T2o3X05Va1RNME9xckF3?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2VXZjdvaVpQbEJobUp6MTBoTnJfdHZNZXMwZzVzRGRQWmFJOUZXc0VLbi1JNHVSa1ZPX2dWT1RVa2wxSVZXTXA0OEFfeE1WRHZvTFR6M0dueHNNN0YxZ1ZuR3F4U2ZNS1VDRkllNmhVZml2T2o3X05Va1RNME9xckF3?oc=5",
+      "title": "GHIT Fund Backs Pediatric Development of Otsuka's DprE1 Inhibitor for Drug-Resistant TB",
+      "region": "JP",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGVnSDFQRmxXR1BydExJUXA5LXJVaFYwVFVrYTRoYWhqX2ctMVZiUjZNOEtwSnFUZW9TZFhWdkRMRGI3UUZHRUYtU3lqY292WUQ2ZmMzR0hKSm9jX2w4Z1pzLUM4eG8tY1U3RU92MHVzUmRYOHdYTG9sMk4tMFVOZVVzRjBGaWJrZjhTdG1WWVRKLVhhaTRNODU0bzJ2ZVRGQ3U0Wkgxckw3eW1xSHNRc3J3cVQzNmxBVElwNXd3?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGVnSDFQRmxXR1BydExJUXA5LXJVaFYwVFVrYTRoYWhqX2ctMVZiUjZNOEtwSnFUZW9TZFhWdkRMRGI3UUZHRUYtU3lqY292WUQ2ZmMzR0hKSm9jX2w4Z1pzLUM4eG8tY1U3RU92MHVzUmRYOHdYTG9sMk4tMFVOZVVzRjBGaWJrZjhTdG1WWVRKLVhhaTRNODU0bzJ2ZVRGQ3U0Wkgxckw3eW1xSHNRc3J3cVQzNmxBVElwNXd3?oc=5",
+      "title": "Iambic Therapeutics Triggers Takeda Milestone Following IND Filing",
+      "region": "JP",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lR3FzNzROVnZPVmlWUDRhWmtycVBndFdnSHJrekpKcVY5ODh0cTN1RTY0U2piSDlsM0d0ZjZjTTJrTFd2RTNhRV8zMnlkUXJyeHVWMTBnN3BnRkI3V2wtYkdWbGlNZw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lR3FzNzROVnZPVmlWUDRhWmtycVBndFdnSHJrekpKcVY5ODh0cTN1RTY0U2piSDlsM0d0ZjZjTTJrTFd2RTNhRV8zMnlkUXJyeHVWMTBnN3BnRkI3V2wtYkdWbGlNZw?oc=5",
+      "title": "Hengrui Pharma's SHR-4461 Injection Receives Clinical Trial Approval",
+      "region": "CN",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42SUozUkFzOU9xZ3JDcjNKSDRfdGY1Z0hSY28ya0ZUX0lSUWpMR2h1b3hoejJaVFBVV3lHckJ4d0tIYzUzSnhXaQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42SUozUkFzOU9xZ3JDcjNKSDRfdGY1Z0hSY28ya0ZUX0lSUWpMR2h1b3hoejJaVFBVV3lHckJ4d0tIYzUzSnhXaQ?oc=5",
+      "title": "China Releases 15th Five-Year Plan for Pharmaceutical Industry Development",
+      "region": "CN",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0NwOENCMXU2a2RFVVR3Y2w2MmpQRHlnQ2RVZ3RKek11TUsyY0RIbGFDWU1iZkR5ZTVVUl9ZcmNnanRsaDJHSkkxQnE5QXVlY0pBSW1CUy01ajc4bko0UW9rUlRsYTcwTUN1enNibzFYMVoyMlBsQUtFRTZwSnpDR3pwbVdjVTVSMk53VVF4WkVJbmFJd2g0bU03NXg?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0NwOENCMXU2a2RFVVR3Y2w2MmpQRHlnQ2RVZ3RKek11TUsyY0RIbGFDWU1iZkR5ZTVVUl9ZcmNnanRsaDJHSkkxQnE5QXVlY0pBSW1CUy01ajc4bko0UW9rUlRsYTcwTUN1enNibzFYMVoyMlBsQUtFRTZwSnpDR3pwbVdjVTVSMk53VVF4WkVJbmFJd2g0bU03NXg?oc=5",
+      "title": "China Approves First Targeted Therapy for Hepatitis B Fibrosis",
+      "region": "CN",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkkxNFlZUUl5eUVlbl9EaGI5Mm91ODRrNnVWVFlPZWR3b211eC1fWUNGaXptTEJDMDQ0cDBFMmh3NkMtcDJwclRTbHNRRVB3OGsyYnRsek80eXliaktlYTVzQWdRQk95OHVPQ1dKbHZOOHcyOURob2hoVWlmakxJZUw5MElzSFA1VlZrdU1JM2NEeVB4RTB0ZEE1bGRCbk1LWGdDam0yWkVnR2FpMlJNM0EwTzJCMS1CRW5kSkdZLU9zODdvV1ln0gHDAUFVX3lxTE1UY2pZV3NqLXl0OFQ5SnJEYUxCT1E3Tld6blhnUGRXUWJJWjl1YVNYWGdYTGxxbFJsS2hhZGFDUXdid0VUUk1LZzIwQTZ2UW94cGlNb0NOZWRVNldzX1JtejlXZUxMMmIwWmp1ZkRsbXRZdWRibFBlQ3FSZ2Q0dEd2VXhNckZoNGdNb041N2pnUjBadWxBdko4MDIxLTFWbmg0MGNxczYxdFI1bkRLdjB6LVZEeVQ3OV92empYTndTZE5XUQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkkxNFlZUUl5eUVlbl9EaGI5Mm91ODRrNnVWVFlPZWR3b211eC1fWUNGaXptTEJDMDQ0cDBFMmh3NkMtcDJwclRTbHNRRVB3OGsyYnRsek80eXliaktlYTVzQWdRQk95OHVPQ1dKbHZOOHcyOURob2hoVWlmakxJZUw5MElzSFA1VlZrdU1JM2NEeVB4RTB0ZEE1bGRCbk1LWGdDam0yWkVnR2FpMlJNM0EwTzJCMS1CRW5kSkdZLU9zODdvV1ln0gHDAUFVX3lxTE1UY2pZV3NqLXl0OFQ5SnJEYUxCT1E3Tld6blhnUGRXUWJJWjl1YVNYWGdYTGxxbFJsS2hhZGFDUXdid0VUUk1LZzIwQTZ2UW94cGlNb0NOZWRVNldzX1JtejlXZUxMMmIwWmp1ZkRsbXRZdWRibFBlQ3FSZ2Q0dEd2VXhNckZoNGdNb041N2pnUjBadWxBdko4MDIxLTFWbmg0MGNxczYxdFI1bkRLdjB6LVZEeVQ3OV92empYTndTZE5XUQ?oc=5",
+      "title": "European Commission Approves Pfizer's Talzenna Plus Xtandi for Prostate Cancer",
+      "region": "EU",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR0RDVXdsNlZwV2pBVE1xQnJNUjA1N09YV3h0X09OVWZPT3hjWXVQSjJsUXNmNHQyVWYybzk2aVhXN1JUaDZfUDFrRUxVbUJvQnQ0c19paTJQbU8xRnNiY29EbkdCMS1KMDVTQzNTRHVrMXh1NGxnOG9QLUpyUXlfcmxqMWtZVlZscHlGUi00RjBaNC1jeEtvLWVxUmdaTFR5UTI5cHBhZGxkSWhzLVNvQ21xMWw2NkoxUS1hTw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR0RDVXdsNlZwV2pBVE1xQnJNUjA1N09YV3h0X09OVWZPT3hjWXVQSjJsUXNmNHQyVWYybzk2aVhXN1JUaDZfUDFrRUxVbUJvQnQ0c19paTJQbU8xRnNiY29EbkdCMS1KMDVTQzNTRHVrMXh1NGxnOG9QLUpyUXlfcmxqMWtZVlZscHlGUi00RjBaNC1jeEtvLWVxUmdaTFR5UTI5cHBhZGxkSWhzLVNvQ21xMWw2NkoxUS1hTw?oc=5",
+      "title": "Novartis Secures EU Approval for Cosentyx in Adolescent Hidradenitis Suppurativa",
+      "region": "EU",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbDdzZUhKMjYtaXk4WWVwWi0yRWJocjVjVVdXNEVNSTRRN3BiOF93U2RYeGZNbE9DdzdTVnF2elRwZjNtT0h1czBVNHQ5ZXlLVXZNLWdjQnR2UkZXNWdQRUVCTkllNDM3bFNSTi1ubEJpdkM1ZGtNd3VZRU45eUhhTHNrVUVMZHBjTTZMdnNROXFwQ0RSY1pwQjlQdFJCRGw1Z1JqYXc2VFRGcExBV0tQMy00c2luX0VRRkQyYUhJdzBwYm95akIzWWd1dVZWQ2R4b0c4bDAzM2gyWVnSAeIBQVVfeXFMT2h4RUVQbUlxd1pHX2Q3M1BsX29aMG9reklmakpZVWZCTnRCdnZPeXRaU3BreWZBUlRFcHdYeVZScVlwbHNwemxKUWl4UmNxX2NHT05jd01hWFRPNWxjY0FFOEd3UkoySUdYeS0yT055M1E2Mzk2dnZFdU9XOEtnTUFWMXp5UUJLVEJuZTFsNXFxdTlRWTNJM2pXYWhnSXZUeWRWaGRSbGdMTkpOTVJPVkdDVkZZaUV6cXBjUksxYWRiZk9JNzd1OW1FdGVWN3g0RTlodEcyb1JDZUo3dkt2T3hXQQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbDdzZUhKMjYtaXk4WWVwWi0yRWJocjVjVVdXNEVNSTRRN3BiOF93U2RYeGZNbE9DdzdTVnF2elRwZjNtT0h1czBVNHQ5ZXlLVXZNLWdjQnR2UkZXNWdQRUVCTkllNDM3bFNSTi1ubEJpdkM1ZGtNd3VZRU45eUhhTHNrVUVMZHBjTTZMdnNROXFwQ0RSY1pwQjlQdFJCRGw1Z1JqYXc2VFRGcExBV0tQMy00c2luX0VRRkQyYUhJdzBwYm95akIzWWd1dVZWQ2R4b0c4bDAzM2gyWVnSAeIBQVVfeXFMT2h4RUVQbUlxd1pHX2Q3M1BsX29aMG9reklmakpZVWZCTnRCdnZPeXRaU3BreWZBUlRFcHdYeVZScVlwbHNwemxKUWl4UmNxX2NHT05jd01hWFRPNWxjY0FFOEd3UkoySUdYeS0yT055M1E2Mzk2dnZFdU9XOEtnTUFWMXp5UUJLVEJuZTFsNXFxdTlRWTNJM2pXYWhnSXZUeWRWaGRSbGdMTkpOTVJPVkdDVkZZaUV6cXBjUksxYWRiZk9JNzd1OW1FdGVWN3g0RTlodEcyb1JDZUo3dkt2T3hXQQ?oc=5",
+      "title": "Merck Wins EU Approval Expanding ENFLONSIA RSV Indication to High-Risk Children",
+      "region": "EU",
+      "sent_at": "2026-12-17T23:44:42.770301+00:00"
     }
   ]
 }

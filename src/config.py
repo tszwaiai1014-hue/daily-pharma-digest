@@ -81,6 +81,9 @@ class DigestSettings:
     max_items_per_region: int = 5
     history_retention_days: int = 14
     history_file: str = "data/sent_history.json"
+    # Cross-day semantic dedup: compare against stories sent within this window
+    dedup_lookback_hours: int = 48
+    dedup_prompt_max_items: int = 40
 
 
 @dataclass(frozen=True)
@@ -140,6 +143,8 @@ def _parse_config_dict(raw: dict[str, Any]) -> AppConfig:
             max_items_per_region=int(digest_raw.get("max_items_per_region", 5)),
             history_retention_days=int(digest_raw.get("history_retention_days", 14)),
             history_file=digest_raw.get("history_file", "data/sent_history.json"),
+            dedup_lookback_hours=int(digest_raw.get("dedup_lookback_hours", 48)),
+            dedup_prompt_max_items=int(digest_raw.get("dedup_prompt_max_items", 40)),
         ),
         gemini=GeminiConfig(
             model=gemini_raw.get("model", "gemini-4-hydrogen"),

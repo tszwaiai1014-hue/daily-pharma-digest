@@ -44,3 +44,37 @@ def test_history_store_save_load_and_prune(tmp_path):
     assert reloaded.is_duplicate("https://example.com/b?utm_source=email", "Different title") is True
     assert reloaded.is_duplicate("https://other.com/c", "Otsuka announces Phase 3 kidney disease data - Reuters") is True
     assert reloaded.is_duplicate("https://example.com/a", "FDA approves new CNS drug for schizophrenia") is False
+
+
+def test_history_rich_records_recent_window_and_merged_urls(tmp_path):
+    now = datetime(2026, 12, 19, 0, 0, tzinfo=timezone.utc)
+    hist_path = tmp_path / "sent_history.json"
+    store = HistoryStore(hist_path, retention_days=14)
+    store.record_sent([("https://legacy.com/x", "Legacy tuple record", "EU")], now=now - timedelta(hours=60))
+    store.record_sent(
+        [{
+            "url": "https://a.com/1",
+            "title": "Otsuka Receives FDA Priority Review for Sibeprenlimab",
+            "region": "US",
+            "original_title": "大塚製薬、シベプレンリマブがFDA優先審査に指定",
+            "summary": "FDA granted priority review.",
+            "story_key": "Otsuka | sibeprenlimab | FDA priority review",
+            "merged_urls": ["https://b.com/2?utm_source=rss"],
+        }],
+        now=now - timedelta(hours=10),
+    )
+    store.save(now=now)
+
+    reloaded = HistoryStore(hist_path, retention_days=14)
+    reloaded.load(now=now)
+    assert len(reloaded.sent_items) == 2
+
+    recent = reloaded.get_recent_items(hours=48, now=now)
+    assert [r["url"] for r in recent] == ["https://a.com/1"]
+    assert recent[0]["story_key"] == "Otsuka | sibeprenlimab | FDA priority review"
+    assert reloaded.recent_story_keys(hours=48, now=now) == {"otsuka | sibeprenlimab | fda priority review"}
+
+    # Merged (other-source) URL is now caught by URL dedup
+    assert reloaded.is_duplicate("https://b.com/2", "Unrelated wording") is True
+    # Original (non-English) title is also compared
+    assert reloaded.is_duplicate("https://c.jp/3", "大塚製薬、シベプレンリマブがFDA優先審査に指定") is True

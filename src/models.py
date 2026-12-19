@@ -61,6 +61,21 @@ class ExecutiveHighlightDraft(BaseModel):
         default=False,
         description="True if directly related to Otsuka Pharmaceutical, Otsuka Holdings, or Taiho.",
     )
+    story_key: str = Field(
+        default="",
+        description=(
+            "Normalized English event key in the form 'Company | Drug/Asset | Event' "
+            "(e.g., 'Otsuka | sibeprenlimab | FDA priority review'). Same real-world event = same key."
+        ),
+    )
+    merged_article_ids: list[int] = Field(
+        default_factory=list,
+        description="IDs of OTHER candidates covering the exact same event (different source/language) that were merged into this item.",
+    )
+    is_follow_up: bool = Field(
+        default=False,
+        description="True ONLY if this story was in PREVIOUSLY REPORTED but today brings a material new development.",
+    )
 
 
 class RegionalStoryDraft(BaseModel):
@@ -83,6 +98,21 @@ class RegionalStoryDraft(BaseModel):
     is_otsuka_priority: bool = Field(
         default=False,
         description="True if directly related to Otsuka Pharmaceutical, Otsuka Holdings, or Taiho.",
+    )
+    story_key: str = Field(
+        default="",
+        description=(
+            "Normalized English event key in the form 'Company | Drug/Asset | Event' "
+            "(e.g., 'Otsuka | sibeprenlimab | FDA priority review'). Same real-world event = same key."
+        ),
+    )
+    merged_article_ids: list[int] = Field(
+        default_factory=list,
+        description="IDs of OTHER candidates covering the exact same event (different source/language) that were merged into this item.",
+    )
+    is_follow_up: bool = Field(
+        default=False,
+        description="True ONLY if this story was in PREVIOUSLY REPORTED but today brings a material new development.",
     )
 
 
@@ -138,6 +168,10 @@ class VerifiedHighlight(BaseModel):
     source_name: str
     source_url: str
     published_at: str
+    story_key: str = ""
+    original_title: str = ""
+    merged_urls: list[str] = Field(default_factory=list)
+    is_follow_up: bool = False
 
 
 class VerifiedStory(BaseModel):
@@ -151,6 +185,10 @@ class VerifiedStory(BaseModel):
     source_name: str
     source_url: str
     published_at: str
+    story_key: str = ""
+    original_title: str = ""
+    merged_urls: list[str] = Field(default_factory=list)
+    is_follow_up: bool = False
 
 
 class VerifiedDigest(BaseModel):

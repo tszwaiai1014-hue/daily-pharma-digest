@@ -98,12 +98,28 @@ def run_pipeline(args: argparse.Namespace) -> int:
 
         # 6. Persist sent stories into rolling dedup history
         if not args.no_history_update:
-            sent_records: list[tuple[str, str, str]] = []
+            sent_records: list[dict[str, object]] = []
             for h in digest.executive_highlights:
-                sent_records.append((h.source_url, h.headline, h.region))
+                sent_records.append({
+                    "url": h.source_url,
+                    "title": h.headline,
+                    "region": h.region,
+                    "original_title": h.original_title,
+                    "summary": h.takeaway,
+                    "story_key": h.story_key,
+                    "merged_urls": h.merged_urls,
+                })
             for region_code, stories in digest.regions.items():
                 for st in stories:
-                    sent_records.append((st.source_url, st.headline, region_code))
+                    sent_records.append({
+                        "url": st.source_url,
+                        "title": st.headline,
+                        "region": region_code,
+                        "original_title": st.original_title,
+                        "summary": st.summary,
+                        "story_key": st.story_key,
+                        "merged_urls": st.merged_urls,
+                    })
             added = history.record_sent(sent_records)
             history.save()
             logger.info("History updated with %d newly sent stories.", added)

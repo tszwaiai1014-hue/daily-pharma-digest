@@ -14,6 +14,10 @@ digest:
   max_items_per_region: 5
   history_retention_days: 14
   history_file: "data/sent_history.json"
+  # Same-story dedup: Gemini reviews stories sent in the last N hours and skips
+  # repeats (even from different sources) unless there is a material new development
+  dedup_lookback_hours: 48
+  dedup_prompt_max_items: 40
 
 gemini:
   # Primary model (current Gemini 4 fast balanced model)

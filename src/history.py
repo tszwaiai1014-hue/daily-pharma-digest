@@ -14,6 +14,7 @@ logger = logging.getLogger(__name__)
 
 TRACKING_PARAM_PREFIXES = ("utm_", "fbclid", "gclid", "mc_", "ocid", "ref", "src")
 TOKEN_RE = re.compile(r"[a-z0-9\u4e00-\u9fff\u3040-\u30ff]+")
+WS_RE = re.compile(r"\s+")
 
 
 def normalize_url(url: str) -> str:
@@ -64,6 +65,14 @@ def titles_are_similar(title_a: str, title_b: str, threshold: float = 0.72) -> b
     return (intersection / union) >= threshold
 
 
+def normalize_story_key(key: str) -> str:
+    """Normalize a 'Company | Asset | Event' story key for exact comparison."""
+    if not key:
+        return ""
+    parts = [WS_RE.sub(" ", p).strip().lower() for p in key.split("|")]
+    return " | ".join(p for p in parts if p)
+
+
 class HistoryStore:
     """Manages rolling sent-article history to prevent consecutive-day duplicates."""
 
@@ -110,10 +119,56 @@ class HistoryStore:
         logger.info("Loaded %d recent history items (retention=%d days).", len(self.sent_items), self.retention_days)
 
     def _rebuild_indexes(self) -> None:
-        self._normalized_urls = {
-            item["normalized_url"] for item in self.sent_items if item.get("normalized_url")
+        self._normalized_urls = set()
+        self._titles = []
+        for item in self.sent_items:
+            self._index_item(item)
+
+    def _index_item(self, item: dict[str, Any]) -> None:
+        if item.get("normalized_url"):
+            self._normalized_urls.add(item["normalized_url"])
+        for merged in item.get("merged_urls") or []:
+            norm = normalize_url(merged)
+            if norm:
+                self._normalized_urls.add(norm)
+        for key in ("title", "original_title"):
+            val = item.get(key)
+            if val and val not in self._titles:
+                self._titles.append(val)
+
+    @staticmethod
+    def _parse_sent_at(item: dict[str, Any]) -> datetime | None:
+        try:
+            dt = datetime.fromisoformat(str(item.get("sent_at", "")).replace("Z", "+00:00"))
+        except Exception:
+            return None
+        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+
+    def get_recent_items(
+        self,
+        hours: int = 48,
+        now: datetime | None = None,
+        max_items: int | None = None,
+    ) -> list[dict[str, Any]]:
+        """Return stories sent within the last `hours`, newest first (for same-story review)."""
+        now_utc = now or datetime.now(timezone.utc)
+        cutoff = now_utc - timedelta(hours=hours)
+        recent: list[tuple[datetime, dict[str, Any]]] = []
+        for item in self.sent_items:
+            sent_dt = self._parse_sent_at(item)
+            if sent_dt and sent_dt >= cutoff:
+                recent.append((sent_dt, item))
+        recent.sort(key=lambda pair: pair[0], reverse=True)
+        items = [item for _, item in recent]
+        return items[:max_items] if max_items else items
+
+    def recent_story_keys(self, hours: int = 48, now: datetime | None = None) -> set[str]:
+        """Normalized story_keys of stories sent within the last `hours`."""
+        return {
+            normalize_story_key(item.get("story_key", ""))
+            for item in self.get_recent_items(hours=hours, now=now)
+            if item.get("story_key")
         }
-        self._titles = [item["title"] for item in self.sent_items if item.get("title")]
 
     def is_duplicate(self, url: str, title: str) -> bool:
         """Return True if an article URL or near-identical title was already sent recently."""
@@ -125,27 +180,44 @@ class HistoryStore:
                 return True
         return False
 
-    def record_sent(self, items: list[tuple[str, str, str]], now: datetime | None = None) -> int:
-        """Add newly sent (url, title, region) tuples into history. Returns count added."""
+    def record_sent(
+        self,
+        items: list[tuple[str, str, str] | dict[str, Any]],
+        now: datetime | None = None,
+    ) -> int:
+        """Add newly sent stories into history. Returns count added.
+
+        Each item is either a legacy (url, title, region) tuple or a dict with keys
+        url, title, region and optional original_title, summary, story_key, merged_urls.
+        """
         now_utc = now or datetime.now(timezone.utc)
         now_iso = now_utc.isoformat()
         added = 0
-        for url, title, region in items:
+        for raw in items:
+            if isinstance(raw, dict):
+                data = dict(raw)
+            else:
+                url_t, title_t, region_t = raw
+                data = {"url": url_t, "title": title_t, "region": region_t}
+            url = data.get("url", "")
             norm_url = normalize_url(url)
             if norm_url and norm_url in self._normalized_urls:
                 continue
-            entry = {
+            entry: dict[str, Any] = {
                 "url": url,
                 "normalized_url": norm_url,
-                "title": title,
-                "region": region,
+                "title": data.get("title", ""),
+                "region": data.get("region", ""),
                 "sent_at": now_iso,
             }
+            for opt_key in ("original_title", "summary", "story_key"):
+                if data.get(opt_key):
+                    entry[opt_key] = data[opt_key]
+            merged = [u for u in (data.get("merged_urls") or []) if u and normalize_url(u) != norm_url]
+            if merged:
+                entry["merged_urls"] = merged
             self.sent_items.append(entry)
-            if norm_url:
-                self._normalized_urls.add(norm_url)
-            if title:
-                self._titles.append(title)
+            self._index_item(entry)
             added += 1
         return added
 

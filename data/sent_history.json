@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:39:15.356837+00:00",
+  "updated_at": "2026-12-20T23:48:50.108564+00:00",
   "sent_items": [
     {
       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTy1vSThPbXJXMFUxMHdad3BMTHJCekpyYkhZNG1lWmQ2STltSXBISUswS0s1YkdRNnNuLS1tbFJaSlB2a3FQaWlobW5Sa3hmM29LOFFoM0MyQ0RpdExJLVduNEdvcmdzbWZTeG11VTMtOFZTZlBOeUNGWjVPMGdXUmFXSGlzeDRMUWVzUjIyUFl0R2hQQ3hvZHBKQ04zX1lrLVM3OWZ1R0lGbnBaSm5GT2FPWmx6bks5cDFzVVhtTE5GeVA0anlJRDZyU0F4TFZTWXZQVDFpYVEzNkRFTkI1TmxJQ01oMy1sbi1RSEhZQmszUGFFczdvc0lwOVJlVmxtZlRyRlFuS1lXTk5DNlluU3pUSEtpWW5lNFNSR3gzQnFUVldNbm1NSy1XdnJsU3JZZ01Pc3kxMlNGUEpjLV9MSzJORmh1am9jbUJmRlR2UHFaRVQ1cWVqTWx3dG1LcDZWVEJmXzFDOWxzcFg5Qm1v?oc=5",
@@ -1778,6 +1778,172 @@
       "title": "Novo Nordisk Sets Aggressive European Pricing Strategy for Glemway",
       "region": "EU",
       "sent_at": "2026-12-19T23:39:15.356527+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KNU9XUHBDR19uRlotTW9kWk5ub2dQc1lMUEVCSVhjZUt0ZjRmU3FKZXhoRDBpSjlDTDdLUFJZbzNvNmprNkVmV1NSVmNoTWMyVXRpbGZUMktxN25QZ0ZMTnB0NENLZVJHcXMw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KNU9XUHBDR19uRlotTW9kWk5ub2dQc1lMUEVCSVhjZUt0ZjRmU3FKZXhoRDBpSjlDTDdLUFJZbzNvNmprNkVmV1NSVmNoTWMyVXRpbGZUMktxN25QZ0ZMTnB0NENLZVJHcXMw?oc=5",
+      "title": "Otsuka Pharmaceutical Recognized by Ministry of the Environment for Heat Stroke Initiatives",
+      "region": "JP",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "大塚製薬、気候変動アクション環境大臣表彰 熱中症対策普及が評価",
+      "summary": "Otsuka Pharmaceutical received the Climate Change Action Environment Minister's Award for its widespread public education and prevention initiatives against heat stroke.",
+      "story_key": "Otsuka | Public Health Initiatives | Environmental Award"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UOFMxUzc5azIxWjhQYktfd2FaOG1oR3plVlBOelB6d2FSb1dVTW9GU0VpOGFCcmY1enlSYmRMN2RUV0twcXNGU3V0bGJhSFhhUS1j?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UOFMxUzc5azIxWjhQYktfd2FaOG1oR3plVlBOelB6d2FSb1dVTW9GU0VpOGFCcmY1enlSYmRMN2RUV0twcXNGU3V0bGJhSFhhUS1j?oc=5",
+      "title": "FDA Blocks Hansa's Imlifidase Approval Due to Third-Party Manufacturing Deficits",
+      "region": "US",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Third-party manufacturing issues block FDA approval of Hansa's imlifidase",
+      "summary": "Hansa Biopharma faced a regulatory setback after the FDA withheld approval for imlifidase, citing unresolved manufacturing issues at a third-party facility.",
+      "story_key": "Hansa | imlifidase | FDA CRL Manufacturing"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qX0FTU0dUeUZTR3V2UzlGaUI0TFUxaXh0QXNtYkk1bHp6T1hYQW8tWGxVbEVDX3BBYXQ3TXdtSS10N1NVYkhiZkloX3MzbjNzaFFadnV4RndCN0dhLWVCLUhPLTFMQWFqcjlScTZYZ3JwTU92RXQxZg?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qX0FTU0dUeUZTR3V2UzlGaUI0TFUxaXh0QXNtYkk1bHp6T1hYQW8tWGxVbEVDX3BBYXQ3TXdtSS10N1NVYkhiZkloX3MzbjNzaFFadnV4RndCN0dhLWVCLUhPLTFMQWFqcjlScTZYZ3JwTU92RXQxZg?oc=5",
+      "title": "Merck’s Oral Pill Lipfendra Successfully Hits Primary Endpoint in Phase 3 Trial",
+      "region": "US",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Merck’s Oral Pill Lipfendra Hits Phase 3 Cholesterol Goals",
+      "summary": "Merck announced positive topline results for its oral cholesterol-lowering candidate Lipfendra, which successfully met its primary efficacy goals in a pivotal Phase 3 study.",
+      "story_key": "Merck | Lipfendra | Phase 3 Positive Readout",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EdkstanNKUEhqSDVsa3JUSzA4bUN3eTZxWk0wVGdLSjdCQ0V5M1ZaaVlwa1JPZkJDUklBRm9mbTlVNm5OZ1UwdjlXaUxSZEFnM0ZRODJSU0hEcnhyS0oxZ2tCdjZVc2YtNEE?oc=5"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGt2ZXJmb0xFM3QxMTJZSGdEc1B3ZDd1TWI4YnhGVnpOWUZwelZCVGEzNzU2cnhfdUVpanhUOW9mZDMxd0hKSGZTcjRXSnMxb01qbWFueTNRWlN2Mk9EQWhnVi1BemlwdlZzQWtqRXRHbVI0Q1BDMjZPcVl4VXY0S1ktWU9vdnJDWjdsakpVQ1I?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGt2ZXJmb0xFM3QxMTJZSGdEc1B3ZDd1TWI4YnhGVnpOWUZwelZCVGEzNzU2cnhfdUVpanhUOW9mZDMxd0hKSGZTcjRXSnMxb01qbWFueTNRWlN2Mk9EQWhnVi1BemlwdlZzQWtqRXRHbVI0Q1BDMjZPcVl4VXY0S1ktWU9vdnJDWjdsakpVQ1I?oc=5",
+      "title": "AimedBio Wins U.S. FDA IND Clearance for ROR1-Targeting ADC AMB303",
+      "region": "US",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Korean biotech AimedBio wins U.S. trial clearance for ROR1 ADC AMB303",
+      "summary": "Korean biotech AimedBio secured U.S. regulatory clearance to advance its proprietary ROR1-targeted antibody-drug conjugate AMB303 into clinical testing.",
+      "story_key": "AimedBio | AMB303 | US IND Clearance",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1ozX002cjIxclY2blRDSTVWZWRHYnl2NWx6UGdOSGJiNUZycjBpRVgtVUtpNGNJRnFkSUp1MzhqYTVSUGdfcXFYaUlUb05JeWxDd0x4TGFCeTl3UFRuQUZvZ2E1ZFcwNXBncmpiR3ZxMVg5QXhHVVlCdEQ3OEVJVlBNY1Utb25WTjdMR2E4TUY?oc=5"
+      ]
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/historic-victory-for-pharmacists-and-seniors-congress-passes-landmark-medicare-coverage-for-pharmacist-provided-care-302972324.html",
+      "normalized_url": "https://www.prnewswire.com/news-releases/historic-victory-for-pharmacists-and-seniors-congress-passes-landmark-medicare-coverage-for-pharmacist-provided-care-302972324.html",
+      "title": "U.S. Congress Passes Landmark Medicare Coverage Legislation for Pharmacist Services",
+      "region": "US",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Historic victory for pharmacists and seniors! Congress passes landmark Medicare coverage for pharmacist-provided care",
+      "summary": "Congress passed historic bipartisan legislation recognizing and establishing Medicare payment pathways for pharmacist-provided patient care services. Organizations such as APhA and CVS Health praised the reform for expanding senior healthcare access.",
+      "story_key": "US Congress | Pharmacist Services | Medicare Coverage",
+      "merged_urls": [
+        "https://www.prnewswire.com/news-releases/apha-and-nebraska-pharmacists-association-npa-applaud-rep-adrian-smith-as-the-main-street-pharmacy-access-act-heads-to-the-presidents-desk-302972325.html",
+        "https://www.prnewswire.com/news-releases/cvs-health-celebrates-passage-of-legislation-expanding-access-to-pharmacist-provided-care-302972315.html"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5",
+      "title": "BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win Ahead of 2027 Filing",
+      "region": "US",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win, Eyes 2027 FDA Filing",
+      "summary": "BeOne Medicines showcased strong clinical data from a chemo-free lymphoma trial, highlighting a potential paradigm shift in standard of care. The company remains on track to submit its dossier for FDA approval in 2027.",
+      "story_key": "BeOne Medicines | Lymphoma Asset | Clinical Trial Readout",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PdWdNTzhQaWZVUi1CYVQ1cThhOWh0dHdkekk0bmJiT2o4M2FWTHFRcV9kNzQtSWJtajMxejZPNTlGbVBYMkk4a2d1MW9TNW1hbFJQTERMOA?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PdWdNTzhQaWZVUi1CYVQ1cThhOWh0dHdkekk0bmJiT2o4M2FWTHFRcV9kNzQtSWJtajMxejZPNTlGbVBYMkk4a2d1MW9TNW1hbFJQTERMOA?oc=5",
+      "title": "Astellas Reports Progress in AI-Driven Drug Discovery, PROTACs, and ADCs",
+      "region": "JP",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "アステラス、AI創薬で成果…PROTACやADCでも手応え、細胞・遺伝子にも展開",
+      "summary": "Astellas Pharma highlighted strategic advancements in its proprietary artificial intelligence drug discovery platforms, alongside promising pre-clinical and clinical progression in PROTAC and antibody-drug conjugate (ADC) pipelines.",
+      "story_key": "Astellas | Pipeline / AI Platforms | Corporate Update"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeUNQdkpSUEllNndzQmoyc1p2YndmOXpGYlNzN0M1TXI2eTVlODNmRHk2UGpXMEJWX25vdUVtUDhIUFAtV19LczYzWDBSeng5QkhMTVlNMUNoaUFFeVpkNEx3NHZ5Nm42V2puSHRWMTZrT3lTZHNoWkVGbHVqdGFqempMSFRHZ2xpOGpsaDNVY3BqVHFtUEdXN3NmLUF4WldKM2M5aVMtTXBqUS00cXJocHpVVzBkd19ldmdHLVcxZjQ0emdIRVNTZ2hhdDRyWmRlV1ZtSGpObnFsb1AtT253bFJSUm1MR29XSDA2TmpwdVlibUh0dl8yd3QxVGFKMHB4c3A5eVk0NWxEUDZrSVRwczlwanUtdjgySHVZT2xIaGNTelhuVVlxY194dGphci0zZExSajU0ZXBSUU9sVTdmVjZGaXlXbHJXT0xxbWs5ZDNySGRDbV9jekxsVQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeUNQdkpSUEllNndzQmoyc1p2YndmOXpGYlNzN0M1TXI2eTVlODNmRHk2UGpXMEJWX25vdUVtUDhIUFAtV19LczYzWDBSeng5QkhMTVlNMUNoaUFFeVpkNEx3NHZ5Nm42V2puSHRWMTZrT3lTZHNoWkVGbHVqdGFqempMSFRHZ2xpOGpsaDNVY3BqVHFtUEdXN3NmLUF4WldKM2M5aVMtTXBqUS00cXJocHpVVzBkd19ldmdHLVcxZjQ0emdIRVNTZ2hhdDRyWmRlV1ZtSGpObnFsb1AtT253bFJSUm1MR29XSDA2TmpwdVlibUh0dl8yd3QxVGFKMHB4c3A5eVk0NWxEUDZrSVRwczlwanUtdjgySHVZT2xIaGNTelhuVVlxY194dGphci0zZExSajU0ZXBSUU9sVTdmVjZGaXlXbHJXT0xxbWs5ZDNySGRDbV9jekxsVQ?oc=5",
+      "title": "Takeda's Medicinal Plant Garden Receives Agency Commissioner Award for Heritage Preservation",
+      "region": "JP",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "京都薬用植物園が「令和8年度文化庁長官表彰受賞」 HP国内ストーリーで同園の文化財保存技術への貢献を紹介 武田薬品",
+      "summary": "Takeda Pharmaceutical announced that its Kyoto Medicinal Plant Garden was honored with the Agency for Cultural Affairs Commissioner's Award. The recognition highlights the garden's vital contribution to preserving traditional pharmaceutical heritage.",
+      "story_key": "Takeda | Kyoto Medicinal Plant Garden | Cultural Award"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJOElaSXZqN09jNjJScTRiYTVpTEh1NzNKc1UtLXNMQ2RSZmcyYnpUVVFtNm0xdGRFUFVVSlFYTGw1YTR2VTZzb1E3Y1phVkRWWkRB?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJOElaSXZqN09jNjJScTRiYTVpTEh1NzNKc1UtLXNMQ2RSZmcyYnpUVVFtNm0xdGRFUFVVSlFYTGw1YTR2VTZzb1E3Y1phVkRWWkRB?oc=5",
+      "title": "Johnson & Johnson MedTech Launches VARIPULSE Pro Platform for Atrial Fibrillation",
+      "region": "JP",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "【J&Jメドテック】「VARIPULSE Pro Platform」の販売開始‐心房細動向けPFAポートフォリオを強化",
+      "summary": "J&J MedTech expanded its Japanese electrophysiology portfolio with the commercial launch of the VARIPULSE Pro Platform. The system is designed to advance pulsed field ablation (PFA) procedures for atrial fibrillation.",
+      "story_key": "Johnson & Johnson | VARIPULSE Pro Platform | Japan Launch"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXlLRTZnZlhpUFF5eGFTZDFOeWtFUUppdHB3M1BIRC1mNmhFTzZxczBIUGNwSUJkMkhUOUZBc3VmeFk5NU9waUZlVzRrYllwVl82clFWa0FWUzEzUEJINVAybXhmdXdJYUpzRkk1YzBJbGdaM2RZb1pmT1h4WkxCV1c4OUVMQUVDaU80Qg?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXlLRTZnZlhpUFF5eGFTZDFOeWtFUUppdHB3M1BIRC1mNmhFTzZxczBIUGNwSUJkMkhUOUZBc3VmeFk5NU9waUZlVzRrYllwVl82clFWa0FWUzEzUEJINVAybXhmdXdJYUpzRkk1YzBJbGdaM2RZb1pmT1h4WkxCV1c4OUVMQUVDaU80Qg?oc=5",
+      "title": "Fosun Pharma Secures FDA Breakthrough Therapy Designation for HLX43 in Thymic Cancer",
+      "region": "CN",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "股市必读：复星医药新发布《复星医药关于控股子公司药品获美国FDA突破性疗法认定的提示性公告》",
+      "summary": "Fosun Pharma announced that the U.S. FDA granted Breakthrough Therapy Designation to its controlled subsidiary's candidate HLX43. The company is preparing marketing applications for thymic cancer indications next year.",
+      "story_key": "Fosun Pharma | HLX43 | FDA Breakthrough Therapy Designation",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWEt3Ui1JTWliYjE0anktVERVdFBkOHF5aU1tSDJoZ3gwNlkweU5kMGFCaUFPbjEtWS1LLW9JM0t0VFBmbTdJQlRRSlIxc2tYODFYTHFhaHZxZHc4a3U0OExfQkRSVmtKemZIeG02MXdkUFk1X2c?oc=5"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXZUQ1MzVGZaUzdEaEVuWUdZWGo0TEtlazNsRzhEb0JXeHY0Y0xRWmlQSEhpekY2azJESlhoZy1lYkF3ZVBYa0JDRGk3b2EyYmFwRlVwN0FrOG9XZm45dFBqTUxzVU1iUl96NWR5OTI4MDV4cWZ1WkR2NGtlMFB5UkRKTGF5Wll0UUpmckMzWGJvRGxHQUZ6UWpLTjAtT1l5YmVjTW9TR01KRl82Y19fZ2czdWRHdER6QWZyQ0NaRzhKRlJ2bEVGbUN4M0pWWGJiUlJvRHNaU3JCTkk?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXZUQ1MzVGZaUzdEaEVuWUdZWGo0TEtlazNsRzhEb0JXeHY0Y0xRWmlQSEhpekY2azJESlhoZy1lYkF3ZVBYa0JDRGk3b2EyYmFwRlVwN0FrOG9XZm45dFBqTUxzVU1iUl96NWR5OTI4MDV4cWZ1WkR2NGtlMFB5UkRKTGF5Wll0UUpmckMzWGJvRGxHQUZ6UWpLTjAtT1l5YmVjTW9TR01KRl82Y19fZ2czdWRHdER6QWZyQ0NaRzhKRlJ2bEVGbUN4M0pWWGJiUlJvRHNaU3JCTkk?oc=5",
+      "title": "Ascentage Pharma Reports 62.5% Overall Response Rate in Early Lymphoma Study",
+      "region": "CN",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Ascentage Pharma Group International Reports 62.5% Response in Early Lymphoma Study",
+      "summary": "Ascentage Pharma published clinical data from an early-stage trial demonstrating a 62.5% response rate in patients with refractory lymphoma. The results underscore the potential of its pipeline in difficult-to-treat hematologic malignancies.",
+      "story_key": "Ascentage Pharma | Lymphoma Pipeline | Early Trial Readout"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRFRLWGlXMWd4ZDB4V01GOTBtTlUyNUtqc1gzRXd2Q1NDdHl0eGx3ajFVY3liemdEZHRJNkJ2R2RmUGVBeTFla3pVcjhKbVhYQml4N003dzFueUJJVkdrdWNjczdjblBEQ0NMaHBDVzEtT0ctV1U5RkRuajZGMnBObUxR?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRFRLWGlXMWd4ZDB4V01GOTBtTlUyNUtqc1gzRXd2Q1NDdHl0eGx3ajFVY3liemdEZHRJNkJ2R2RmUGVBeTFla3pVcjhKbVhYQml4N003dzFueUJJVkdrdWNjczdjblBEQ0NMaHBDVzEtT0ctV1U5RkRuajZGMnBObUxR?oc=5",
+      "title": "China NMPA Approves Locally Developed Ophthalmic Injectable for Fundus Diseases",
+      "region": "CN",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "国产治疗眼底疾病针剂获批上市",
+      "summary": "Regulators in China granted marketing approval for a domestically manufactured injectable treatment targeting retinal and fundus diseases. The approval broadens patient access to advanced chronic eye care therapies within the domestic market.",
+      "story_key": "NMPA | Ophthalmic Injectable | China Approval"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSllKRVRRTllucE50a1drVXhLQlFGSkZYdVJvZVNDb0tuV21LMmFhSndQWWY4S2RfaUpwOHZGUFVKOEF5TnBjWVJULWVxcVJ2N2h1RHhabXJjaWdKTm85aVc1MGhYYmt4MGtuUEl4Y1Z6cVNjSElOdWJHWjBpQkgxWDZOa1R4d1YzV21YY0tVdzd1S05kVHQzM0ZrTUQ1YlFkc0tRaHA0NjhiaV95S1V6STk2bWkxbE5JRjZLM0o4cnJGTWpfbWxWV3Y4dmdqY1pZbU84VHBQSFlOcEV3MHVGbXNsOTNBQQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSllKRVRRTllucE50a1drVXhLQlFGSkZYdVJvZVNDb0tuV21LMmFhSndQWWY4S2RfaUpwOHZGUFVKOEF5TnBjWVJULWVxcVJ2N2h1RHhabXJjaWdKTm85aVc1MGhYYmt4MGtuUEl4Y1Z6cVNjSElOdWJHWjBpQkgxWDZOa1R4d1YzV21YY0tVdzd1S05kVHQzM0ZrTUQ1YlFkc0tRaHA0NjhiaV95S1V6STk2bWkxbE5JRjZLM0o4cnJGTWpfbWxWV3Y4dmdqY1pZbU84VHBQSFlOcEV3MHVGbXNsOTNBQQ?oc=5",
+      "title": "Moderna Advances Cancer Pipeline Following Positive EU Committee Recommendation on Influenza Vaccine",
+      "region": "EU",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Moderna's Cancer Pipeline Nears a Decision Point as EU Panel Backs Its Flu Shot",
+      "summary": "Moderna reached a critical decision point for its oncology pipeline as European regulators issued a favorable panel opinion for its seasonal influenza vaccine. The momentum supports the company's broader mRNA platform expansion across the EU.",
+      "story_key": "Moderna | mRNA Pipeline | EU Regulatory Panel"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0NXNE1tM2FLNF9sNFBPd2c1RU9lb3R5enJsV3Z4dEVCX04xTV90VHZ3a0hSODlRWnlCNGlFVHVWb04tdVhyOU5lWjZrUVF4U0tGTjZHbG1rUTRCS1FodDBIek1JejNrNVVidGVNYmFJREpvaUhxTF9ObnVVeWJlYmI4Q2NKQ05rdU9BQ2dybEdPMW5tejZjSWNIT0M4V0RqRllncWJoM2w3M0I3TllIMWU0NWdLeTNSMklKLVJ1NWdhQXQxOEprLUVodWVhZw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0NXNE1tM2FLNF9sNFBPd2c1RU9lb3R5enJsV3Z4dEVCX04xTV90VHZ3a0hSODlRWnlCNGlFVHVWb04tdVhyOU5lWjZrUVF4U0tGTjZHbG1rUTRCS1FodDBIek1JejNrNVVidGVNYmFJREpvaUhxTF9ObnVVeWJlYmI4Q2NKQ05rdU9BQ2dybEdPMW5tejZjSWNIT0M4V0RqRllncWJoM2w3M0I3TllIMWU0NWdLeTNSMklKLVJ1NWdhQXQxOEprLUVodWVhZw?oc=5",
+      "title": "Nurix Therapeutics Reports 83% CLL Response Rate and Outlines 2028 Filing Strategy",
+      "region": "EU",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Nurix Therapeutics Reports 83% CLL Response Rate, Eyes 2028 Approval Filing",
+      "summary": "Nurix Therapeutics announced clinical findings showing an 83% response rate in chronic lymphocytic leukemia (CLL) patients treated with its targeted protein degrader. The company aims to complete pivotal studies to support a regulatory filing by 2028.",
+      "story_key": "Nurix Therapeutics | Targeted Protein Degrader | Clinical Data"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pQ01lZzNRd0xucjRFeklwXzVoSDY0WjdOc3VFTUNzZEphZHVRTTVaYXZ4MEw3bzhtNVVRQVZXLXVEM2hUMXp4Y3ZkbTRfbTZ1R05aRGNpQXlKY3lLdUo2dTRCSWZReDVRUUo3c285andjWEE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pQ01lZzNRd0xucjRFeklwXzVoSDY0WjdOc3VFTUNzZEphZHVRTTVaYXZ4MEw3bzhtNVVRQVZXLXVEM2hUMXp4Y3ZkbTRfbTZ1R05aRGNpQXlKY3lLdUo2dTRCSWZReDVRUUo3c285andjWEE?oc=5",
+      "title": "South Korea and European Union Detail Bilateral Joint Assessment Procedures for Biopharmaceuticals",
+      "region": "EU",
+      "sent_at": "2026-12-20T23:48:50.108167+00:00",
+      "original_title": "Biopharmaceuticals: 'Korea-EU Joint Assessment' Procedures Detailed; Participation Response Within 30 Days",
+      "summary": "Authorities detailed standard operating procedures for Korea-EU joint biopharmaceutical assessments, requiring stakeholder participation responses within 30 days. The framework aims to streamline cross-regional regulatory evaluations.",
+      "story_key": "South Korea-EU | Biopharmaceutical Assessment | Regulatory Framework"
     }
   ]
 }

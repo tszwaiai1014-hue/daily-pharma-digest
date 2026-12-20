@@ -12,7 +12,14 @@ from google import genai
 
 from src.config import AppConfig
 from src.fetcher import balance_candidates_by_region, deduplicate_candidates, match_watchlist
-from src.history import HistoryStore, normalize_story_key
+from src.history import (
+    HistoryStore,
+    distinctive_tokens,
+    find_matching_item,
+    headlines_match,
+    normalize_story_key,
+    share_any_entity,
+)
 from src.models import (
     CandidateArticle,
     DigestLLMResponse,
@@ -319,13 +326,11 @@ class GeminiDigestService:
         # Stories already sent in the recent dedup window (for same-story review)
         lookback_h = self.config.digest.dedup_lookback_hours
         previously_reported: list[dict[str, Any]] = []
+        recent_items_full: list[dict[str, Any]] = []
         recent_keys: set[str] = set()
         if history is not None:
-            previously_reported = history.get_recent_items(
-                hours=lookback_h,
-                now=now,
-                max_items=self.config.digest.dedup_prompt_max_items,
-            )
+            recent_items_full = history.get_recent_items(hours=lookback_h, now=now)
+            previously_reported = recent_items_full[: self.config.digest.dedup_prompt_max_items]
             recent_keys = history.recent_story_keys(hours=lookback_h, now=now)
             logger.info(
                 "Same-story review: %d stories sent in the last %dh passed to Gemini.",
@@ -362,6 +367,7 @@ class GeminiDigestService:
             model_used=model_used,
             grounding_used=grounding_used,
             recent_story_keys=recent_keys,
+            recent_history_items=recent_items_full,
         )
 
     def _build_system_instruction(self) -> str:
@@ -383,17 +389,20 @@ class GeminiDigestService:
             "3. SAME-STORY MERGE: Multiple candidates often report the SAME real-world event from different "
             "sources or in different languages (English/Japanese/Chinese). Treat them as ONE story: pick the most "
             "authoritative source (official press release or regulatory notice > major pharma trade media > aggregator) "
-            "as `article_id`, and list every other candidate ID covering that event in `merged_article_ids`. "
+            "as `article_id`, and list ONLY other candidate IDs covering that EXACT SAME event in `merged_article_ids` "
+            "(NEVER put unrelated stories in `merged_article_ids`). "
             "Give every story a `story_key` in the form 'Company | Drug/Asset | Event' in English "
             "(e.g., 'Otsuka | sibeprenlimab | FDA priority review').\n"
             "3b. ONE APPEARANCE PER EMAIL: A story chosen for Executive Highlights MUST NOT appear again in any "
             "Regional Section, and no story may appear in two regions.\n"
-            "3c. NO REPEATS FROM RECENT DIGESTS: The user prompt lists PREVIOUSLY REPORTED STORIES already sent in "
-            "the last 1-2 days. Do NOT select any candidate about the same event, even if the source, wording, or "
-            "language differs. EXCEPTION: if the candidate reports a MATERIAL NEW DEVELOPMENT (e.g., priority review -> "
-            "approval, topline -> full data, deal announced -> deal closed, new indication/region), you MAY include it "
-            "with `is_follow_up=true`, reuse the same `story_key` stem with the new event, and state clearly what is new. "
-            "Minor rewrites, commentary, or analyst reactions are NOT material.\n"
+            "3c. NO REPEATS FROM RECENT DIGESTS (CRITICAL): Carefully check every candidate against PREVIOUSLY "
+            "REPORTED STORIES in the user prompt. Do NOT select any candidate about an event already listed there — "
+            "even if the headline is reworded, from another outlet, in another language, or is follow-on analyst/market "
+            "commentary on an already-reported approval/readout/CEO change. "
+            "EXCEPTION: ONLY if a candidate reports a CONCRETE NEW MILESTONE (e.g., priority review -> full approval, "
+            "topline -> full dataset at congress, deal announced -> deal closed, approval in a NEW country/indication), "
+            "include it with `is_follow_up=true` and state clearly what changed. If quiet, return fewer stories (0-2 is fine) "
+            "— NEVER pad with repeats, analyst Buy/Hold ratings, or generic market CAGR forecasts.\n"
             "4. INCLUDE topics:\n"
             f"{included}\n"
             "5. EXCLUDE noise:\n"
@@ -473,20 +482,38 @@ class GeminiDigestService:
         model_used: str,
         grounding_used: bool,
         recent_story_keys: set[str] | None = None,
+        recent_history_items: list[dict[str, Any]] | None = None,
     ) -> VerifiedDigest:
         """Resolve every LLM-selected article_id strictly against real verified candidates.
 
         Also enforces same-story dedup deterministically:
-        - each candidate (incl. merged duplicates) and each story_key appears at most once per email
+        - each candidate (incl. merged duplicates), story_key, and headline appears at most once per email
           (Executive Highlights and Regional Sections share one seen-set);
-        - non-follow-up stories whose story_key was already sent in the recent window are dropped.
+        - non-follow-up stories matching recent 48h story_keys or recent English headlines are dropped;
+        - LLM-reported merged_article_ids are sanity-checked so unrelated stories are not silently absorbed.
         """
         recent_keys = recent_story_keys or set()
+        recent_items = recent_history_items or []
         used_ids: set[int] = set()
         used_keys: set[str] = set()
+        used_headlines: list[str] = []
+
+        def _is_related_merge(primary: CandidateArticle, draft_headline: str, other: CandidateArticle) -> bool:
+            """Allow merge if titles share an entity/watchlist hit, or if one is non-ASCII (cross-language)."""
+            if primary.watchlist_hits and other.watchlist_hits:
+                if set(primary.watchlist_hits) & set(other.watchlist_hits):
+                    return True
+            if share_any_entity(primary.title, other.title) or share_any_entity(draft_headline, other.title):
+                return True
+            # Cross-language (e.g. Japanese/Chinese title merged into English primary) may share 0 Latin tokens
+            other_ascii_tokens = {t for t in distinctive_tokens(other.title) if t.isascii()}
+            if not other_ascii_tokens and any(ord(ch) > 127 for ch in other.title):
+                return True
+            return False
 
         def accept(
             article_id: int,
+            draft_headline: str,
             story_key: str,
             merged_ids: list[int],
             is_follow_up: bool,
@@ -496,28 +523,69 @@ class GeminiDigestService:
             if not cand:
                 logger.warning("Dropping unverified %s article_id=%s", label, article_id)
                 return None
+
+            valid_merged_ids: list[int] = []
+            for m in merged_ids:
+                if m == article_id:
+                    continue
+                mc = candidate_map.get(m)
+                if not mc:
+                    continue
+                if _is_related_merge(cand, draft_headline, mc):
+                    valid_merged_ids.append(m)
+                else:
+                    logger.warning(
+                        "Ignoring unrelated LLM merge [%s] '%s' into [%s] '%s'",
+                        m,
+                        mc.title,
+                        article_id,
+                        cand.title,
+                    )
+
             nkey = normalize_story_key(story_key)
-            if article_id in used_ids or any(m in used_ids for m in merged_ids):
+            if article_id in used_ids or any(m in used_ids for m in valid_merged_ids):
                 logger.info("Dedup drop (%s, same story already in this email): [%s] %s", label, article_id, cand.title)
                 return None
             if nkey and nkey in used_keys:
                 logger.info("Dedup drop (%s, duplicate story_key '%s'): [%s] %s", label, nkey, article_id, cand.title)
                 return None
-            if nkey and nkey in recent_keys and not is_follow_up:
-                logger.info(
-                    "Dedup drop (%s, previously reported story_key '%s'): [%s] %s", label, nkey, article_id, cand.title
-                )
+            if any(headlines_match(draft_headline, prev_h) or headlines_match(cand.title, prev_h) for prev_h in used_headlines):
+                logger.info("Dedup drop (%s, duplicate headline in this email): [%s] %s", label, article_id, draft_headline)
                 return None
+            if not is_follow_up:
+                if nkey and nkey in recent_keys:
+                    logger.info(
+                        "Dedup drop (%s, previously reported story_key '%s'): [%s] %s",
+                        label,
+                        nkey,
+                        article_id,
+                        cand.title,
+                    )
+                    return None
+                matched_hist = find_matching_item([draft_headline, cand.title, story_key], recent_items)
+                if matched_hist is not None:
+                    logger.info(
+                        "Dedup drop (%s, matches recent digest '%s'): [%s] %s",
+                        label,
+                        matched_hist.get("title", ""),
+                        article_id,
+                        draft_headline,
+                    )
+                    return None
+
             used_ids.add(article_id)
             merged_urls: list[str] = []
-            for m in merged_ids:
-                merged_cand = candidate_map.get(m)
-                if merged_cand and m != article_id:
-                    used_ids.add(m)
-                    merged_urls.append(merged_cand.url)
-                    logger.info("Same-story merge: [%s] %s -> kept [%s]", m, merged_cand.title, article_id)
+            for m in valid_merged_ids:
+                merged_cand = candidate_map[m]
+                used_ids.add(m)
+                merged_urls.append(merged_cand.url)
+                logger.info("Same-story merge: [%s] %s -> kept [%s]", m, merged_cand.title, article_id)
             if nkey:
                 used_keys.add(nkey)
+            if draft_headline:
+                used_headlines.append(draft_headline)
+            if cand.title:
+                used_headlines.append(cand.title)
             return cand, merged_urls
 
         def otsuka_first(draft_article_id: int, draft_flag: bool) -> int:
@@ -533,7 +601,9 @@ class GeminiDigestService:
         for hl in hl_drafts:
             if len(verified_highlights) >= self.config.digest.max_executive_highlights:
                 break
-            accepted = accept(hl.article_id, hl.story_key, hl.merged_article_ids, hl.is_follow_up, "highlight")
+            accepted = accept(
+                hl.article_id, hl.headline, hl.story_key, hl.merged_article_ids, hl.is_follow_up, "highlight"
+            )
             if not accepted:
                 continue
             cand, merged_urls = accepted
@@ -567,7 +637,14 @@ class GeminiDigestService:
             for st in draft_list:
                 if len(stories) >= self.config.digest.max_items_per_region:
                     break
-                accepted = accept(st.article_id, st.story_key, st.merged_article_ids, st.is_follow_up, f"region {code}")
+                accepted = accept(
+                    st.article_id,
+                    st.headline,
+                    st.story_key,
+                    st.merged_article_ids,
+                    st.is_follow_up,
+                    f"region {code}",
+                )
                 if not accepted:
                     continue
                 cand, merged_urls = accepted

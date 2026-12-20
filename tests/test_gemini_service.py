@@ -202,3 +202,74 @@ def test_same_story_merge_and_cross_day_dedup(tmp_path):
     assert [s.article_id for s in digest.regions["US"]] == [5]
     assert [s.article_id for s in digest.regions["EU"]] == [6]
     assert digest.regions["EU"][0].is_follow_up is True
+
+
+def test_legacy_history_headline_dedup_and_unrelated_merge_guard(tmp_path):
+    """Regression test for 2026-12-20 dry-run: legacy history without story_key + flash-lite false merge."""
+    now = datetime(2026, 12, 20, 8, 0, tzinfo=timezone.utc)
+    history = HistoryStore(tmp_path / "legacy.json", retention_days=14)
+    # Legacy records with NO story_key (as in sent_history.json before rollout)
+    history.record_sent(
+        [
+            ("https://old.com/1", "Japan Approves Padcev-Keytruda Combination for Muscle-Invasive Bladder Cancer", "JP"),
+            ("https://old.com/2", "Eisai Appoints 38-Year-Old Keisuke Naito as Next CEO", "JP"),
+            ("https://old.com/3", "Chugai Wins Japan Approval for Tecentriq in Bladder Cancer", "JP"),
+        ],
+        now=now - timedelta(hours=24),
+    )
+
+    # Post-dedup sort places primary_company first: [1]=Otsuka, [2]=Novo, [3]=Padcev, [4]=Eisai
+    payload = DigestLLMResponse(
+        overview_note="Note.",
+        executive_highlights=[
+            # Flash-lite ignored prompt rule AND falsely merged unrelated Otsuka story [1] into Novo [2]
+            ExecutiveHighlightDraft(
+                article_id=2,
+                headline="Novo Nordisk Secures FDA Approval for CagriSema",
+                takeaway="Approved.",
+                region="US",
+                category="Regulatory",
+                merged_article_ids=[1],
+            ),
+            # Reworded repeat of legacy Padcev story [3] -> must be dropped deterministically
+            ExecutiveHighlightDraft(
+                article_id=3,
+                headline="MSD Wins Japan Approval for Padcev Combination in Bladder Cancer",
+                takeaway="Repeat.",
+                region="JP",
+                category="Regulatory",
+            ),
+        ],
+        regions=RegionalSectionsDraft(
+            JP=[
+                # Reworded repeat of legacy Eisai CEO story [4] -> must be dropped
+                RegionalStoryDraft(
+                    article_id=4,
+                    headline="Eisai Elevates 38-Year-Old Keisuke Naito to Next CEO",
+                    summary="Repeat.",
+                    category="Corporate",
+                ),
+                # Otsuka story [1] that was falsely merged into [2] must NOT be blocked!
+                RegionalStoryDraft(
+                    article_id=1,
+                    headline="Otsuka Announces Phase 3 Readout in IgA Nephropathy",
+                    summary="Fresh Otsuka news.",
+                    category="Clinical Trial",
+                    is_otsuka_priority=True,
+                ),
+            ],
+        ),
+    )
+    service = _service_with_payload(payload)
+    cands = [
+        _cand("Novo Nordisk CagriSema FDA approval", "https://new.com/1"),
+        _cand("Padcev combo approved in Japan for bladder cancer", "https://new.com/2", region="JP"),
+        _cand("エーザイ、３９年ぶり代替わり", "https://new.com/3", region="JP"),
+        _cand("Otsuka Phase 3 IgA nephropathy positive results", "https://new.com/4", region="JP", primary=True),
+    ]
+    digest = service.build_digest(rss_candidates=cands, history=history, skip_search=True, now_utc=now)
+
+    # Padcev & Eisai repeats dropped; unrelated Otsuka [1] rescued from false merge into [2]
+    assert [h.article_id for h in digest.executive_highlights] == [2]
+    assert digest.executive_highlights[0].merged_urls == []
+    assert [s.article_id for s in digest.regions["JP"]] == [1]

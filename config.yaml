@@ -76,6 +76,7 @@ topics:
   excluded:
     - "Pre-clinical or Phase 1 early-stage discovery news"
     - "Small-cap / penny-stock biotech financing, stock alerts, or investor class-action lawsuits"
+    - "Brokerage / analyst stock ratings (Buy/Hold/Sell, price targets) or generic market-size / CAGR forecast reports without concrete regulatory, clinical, or BD events"
     - "Routine conference attendance notices without material clinical or business news"
     - "Consumer wellness, supplements, or retail pharmacy promotions"
 

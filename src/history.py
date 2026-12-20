@@ -35,12 +35,24 @@ def normalize_url(url: str) -> str:
         return url.strip().lower()
 
 
+SOURCE_SUFFIX_RE = re.compile(r"\s+[-|—–]\s+[^-|—–]{2,50}$")
+
+
+def strip_source_suffix(title: str) -> str:
+    """Strip trailing publisher suffix like ' - Reuters' or ' | Fierce Pharma'."""
+    if not title:
+        return ""
+    stripped = title.strip()
+    if re.match(r"^[-|—–]\s+\S+", stripped):
+        return ""
+    return SOURCE_SUFFIX_RE.sub("", stripped).strip()
+
+
 def tokenize_title(title: str) -> set[str]:
     """Tokenize title into normalized words/CJK sequences for similarity matching."""
     if not title:
         return set()
-    # Remove common trailing source suffix like " - Reuters" or " | Fierce Pharma"
-    cleaned = re.split(r"\s+[-|—–]\s+[^-|—–]{2,40}$", title.strip())[0]
+    cleaned = strip_source_suffix(title)
     tokens = set(TOKEN_RE.findall(cleaned.lower()))
     # Drop ultra-short English stopwords that skew Jaccard similarity
     stopwords = {"the", "a", "an", "in", "on", "of", "to", "for", "and", "or", "with", "by", "at", "from", "as", "is"}
@@ -63,6 +75,62 @@ def titles_are_similar(title_a: str, title_b: str, threshold: float = 0.72) -> b
     intersection = len(tokens_a & tokens_b)
     union = len(tokens_a | tokens_b)
     return (intersection / union) >= threshold
+
+
+# Generic headline words that carry no story identity (verbs, agencies, regions, boilerplate)
+GENERIC_HEADLINE_WORDS = {
+    "the", "a", "an", "in", "on", "of", "to", "for", "and", "or", "with", "by", "at", "from", "as", "is",
+    "its", "after", "amid", "over", "into", "new", "next", "generation", "first", "s",
+    "approval", "approvals", "approves", "approved", "approve", "nod", "clearance", "clears", "cleared",
+    "wins", "win", "won", "gains", "gain", "secures", "secure", "receives", "receive", "gets", "get",
+    "grants", "granted", "lands", "announces", "announced", "reports", "reported", "says", "plans",
+    "fda", "ema", "pmda", "nmpa", "mhra", "us", "u", "eu", "uk", "japan", "japanese", "china", "chinese",
+    "europe", "european", "commission", "hong", "kong", "global",
+    "drug", "drugs", "medicine", "therapy", "treatment", "patients", "pharma", "pharmaceutical",
+    "pharmaceuticals", "company", "inc", "co", "ltd", "stock", "shares",
+}
+ENTITY_OVERLAP_MIN_SHARED = 3
+ENTITY_OVERLAP_MIN_RATIO = 0.5
+
+
+def distinctive_tokens(text: str) -> set[str]:
+    """Identity-bearing tokens of a headline (companies, assets, indications, events)."""
+    if not text:
+        return set()
+    cleaned = strip_source_suffix(text)
+    return {t for t in TOKEN_RE.findall(cleaned.lower()) if len(t) > 1 and t not in GENERIC_HEADLINE_WORDS}
+
+
+def headlines_match(title_a: str, title_b: str) -> bool:
+    """Return True if two headlines very likely describe the same story.
+
+    Matches either near-identical wording (Jaccard) or a strong overlap of distinctive
+    entity tokens (e.g., company + drug + indication) despite different phrasing.
+    """
+    if titles_are_similar(title_a, title_b):
+        return True
+    tokens_a = distinctive_tokens(title_a)
+    tokens_b = distinctive_tokens(title_b)
+    if not tokens_a or not tokens_b:
+        return False
+    shared = len(tokens_a & tokens_b)
+    return shared >= ENTITY_OVERLAP_MIN_SHARED and shared / min(len(tokens_a), len(tokens_b)) >= ENTITY_OVERLAP_MIN_RATIO
+
+
+def share_any_entity(text_a: str, text_b: str) -> bool:
+    """Weak relatedness check used to sanity-check LLM same-story merges."""
+    return bool(distinctive_tokens(text_a) & distinctive_tokens(text_b))
+
+
+def find_matching_item(texts: list[str], items: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """Return the first history item whose title/original_title matches any of `texts`."""
+    for item in items:
+        for prev in (item.get("title"), item.get("original_title")):
+            if not prev:
+                continue
+            if any(t and headlines_match(t, prev) for t in texts):
+                return item
+    return None
 
 
 def normalize_story_key(key: str) -> str:

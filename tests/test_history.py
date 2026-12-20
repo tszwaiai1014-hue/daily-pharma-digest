@@ -78,3 +78,22 @@ def test_history_rich_records_recent_window_and_merged_urls(tmp_path):
     assert reloaded.is_duplicate("https://b.com/2", "Unrelated wording") is True
     # Original (non-English) title is also compared
     assert reloaded.is_duplicate("https://c.jp/3", "大塚製薬、シベプレンリマブがFDA優先審査に指定") is True
+
+
+def test_headlines_match_and_strip_source_suffix():
+    from src.history import headlines_match, strip_source_suffix
+
+    assert strip_source_suffix("- GlobeNewswire") == ""
+    assert strip_source_suffix("Otsuka wins approval - Reuters") == "Otsuka wins approval"
+    assert headlines_match(
+        "MSD Wins Japan Approval for Padcev Combination in Bladder Cancer",
+        "Japan Approves Padcev-Keytruda Combination for Muscle-Invasive Bladder Cancer",
+    ) is True
+    assert headlines_match(
+        "Eisai Elevates 38-Year-Old Keisuke Naito to Next CEO",
+        "Eisai Appoints 38-Year-Old Keisuke Naito as Next CEO",
+    ) is True
+    assert headlines_match(
+        "Pfizer Wins FDA Approval for Litfulo",
+        "FDA Approves Pfizer and BioNTech XFG-Adapted COVID-19 Vaccine",
+    ) is False

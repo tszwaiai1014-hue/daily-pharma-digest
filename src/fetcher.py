@@ -15,7 +15,7 @@ import feedparser
 import requests
 
 from src.config import AppConfig, FeedConfig, WatchlistConfig
-from src.history import HistoryStore, normalize_url, titles_are_similar
+from src.history import HistoryStore, headlines_match, normalize_url, strip_source_suffix, titles_are_similar
 from src.models import CandidateArticle
 
 logger = logging.getLogger(__name__)
@@ -139,9 +139,11 @@ def fetch_single_feed(
     articles: list[CandidateArticle] = []
 
     for entry in parsed.entries:
-        title = clean_html_text(str(entry.get("title", "")), max_len=240)
+        raw_title = clean_html_text(str(entry.get("title", "")), max_len=240)
+        title = strip_source_suffix(raw_title) if feed.category == "aggregator" else raw_title
+        title = title.lstrip("-|—–: ").strip()
         url = str(entry.get("link", "")).strip()
-        if not title or not url:
+        if not title or len(title) < 8 or not url:
             continue
 
         pub_dt = parse_entry_datetime(entry)
@@ -209,7 +211,7 @@ def deduplicate_candidates(
         norm_url = normalize_url(article.url)
         if norm_url in seen_urls:
             continue
-        if any(titles_are_similar(article.title, existing.title) for existing in kept):
+        if any(headlines_match(article.title, existing.title) for existing in kept):
             continue
         seen_urls.add(norm_url)
         kept.append(article)

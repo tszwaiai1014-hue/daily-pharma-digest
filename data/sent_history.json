@@ -1,146 +1,6 @@
 {
-  "updated_at": "2026-12-27T23:42:28.707580+00:00",
+  "updated_at": "2026-12-28T23:58:42.035412+00:00",
   "sent_items": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5URHRmZkNaTG9qV1FIS0xWaDVIZnRiTVZobUtXaHpwRy1zeEYtd2ctdjhBQkRsWjJlck16ODRpWEdxR25OVjkwdFBDVDRjTEV3eUZ0VW5jMFlKME5fLXotVF91ekRldw?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5URHRmZkNaTG9qV1FIS0xWaDVIZnRiTVZobUtXaHpwRy1zeEYtd2ctdjhBQkRsWjJlck16ODRpWEdxR25OVjkwdFBDVDRjTEV3eUZ0VW5jMFlKME5fLXotVF91ekRldw?oc=5",
-      "title": "Otsuka's Schizophrenia Candidate Ulotaront Misses Phase 3 Primary Endpoints",
-      "region": "JP",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5",
-      "title": "AstraZeneca Nears Acquisition of Rhythm Pharmaceuticals Topping $10.5 Billion",
-      "region": "EU",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMzdLX0ZFRGZRV3o3eFFyNEdiYktmSm5SaXR2ZG1LY2RUSjM5SkJ0T2hjVk9vN1AzRUVyT3hsREF2cTE5cXRkSm1lSC1Fd2Y2eVlVVU1rR1hmMGdWNDlhOFNJRTVaTnRuTDJsam9iWXFvbEt2Zm1UTlRfNE4xeWw4bW1WMDRZTGZ6OEtIMlY4TGZpaFNJQ1d4XzdRMWlqVVAzczFQRXk2VVg0cnhqWUFjeHo5ai01dzI5SndRVldFSFV3b1EtUWo0SWZqZ1F3UG9KN0FYdk0zZGEwdEYwTFJDMXhycllvTnhuVWpuSjJtRkJOaWJuZ2tScVdQSmxfQQ?oc=5",
-      "title": "FDA Approves Eli Lilly's Oral GLP-1 Pill Foundayo for Type 2 Diabetes",
-      "region": "US",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzdENBaDhLVWhTZ0luVXdSS09BRlVZMzNVdzd2V0dfUHB5eDZjWVJaellIeGZlRFlES2ZlenBDaldvYUpGZExoWVU2YTNocHp0SmZNMExsUVFLZ296SXc?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzdENBaDhLVWhTZ0luVXdSS09BRlVZMzNVdzd2V0dfUHB5eDZjWVJaellIeGZlRFlES2ZlenBDaldvYUpGZExoWVU2YTNocHp0SmZNMExsUVFLZ296SXc?oc=5",
-      "title": "Takeda Targets Six New Product Launches and Industry-Leading Growth Through 2032",
-      "region": "JP",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5",
-      "title": "BeOne Presents Unprecedented Phase 3 MANGROVE PFS Data for Brukinsa at ASH",
-      "region": "CN",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
-      "normalized_url": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma",
-      "title": "Pfizer Posts Phase 3 Elrexfio Wins in Earlier-Line Multiple Myeloma at ASH 2026",
-      "region": "US",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNeXU0WC1PU014bVkxa1RfZ3dHdzIzMDBHN3hDRkFkQ1VxUDRETnU0X1hLVEJTaWNWVTVjVFgyaUdmMzZnTTNueDFneUU4QTRBLUc4Nm9pWlJZSW9KRVFHeENVYkxlVUpjVzlKTG5VUHJWX3ZkM3ZsUHR2QmdLeks4X2pPa3lYbklFazRyZGJtdFlsVU9DSDlQMUdDUXpfall6bUh2T3JiNlM4bVZiSm8tSGpKcWhXN1lEWkxyakdpbnVxa21wc1M2TWtQOFB2UTcyQzBSdVU5RVBVMVhFM0xyWWRlbDFTTzN4d3FvLTdZT3UwVnRUXzdrd21RNlI1M3hYSldDTVJmRWVyRlJHTjZPYlVtd1pmdVlhN2dkYnhEeTZBZmc1YXNzNEpaRkFGZlFmOUg0eFdEa2FqZjdJajVkVWhYV21pbkRNNnlOWk1ieG9wT0tOZ0xfZ01GQndtME1pS1NOMjJySGYyZ0VpMU0zLUFudHd2Um1jTVgtbUpPdjFxdng5RF83ZWlHZDlINFlZ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNeXU0WC1PU014bVkxa1RfZ3dHdzIzMDBHN3hDRkFkQ1VxUDRETnU0X1hLVEJTaWNWVTVjVFgyaUdmMzZnTTNueDFneUU4QTRBLUc4Nm9pWlJZSW9KRVFHeENVYkxlVUpjVzlKTG5VUHJWX3ZkM3ZsUHR2QmdLeks4X2pPa3lYbklFazRyZGJtdFlsVU9DSDlQMUdDUXpfall6bUh2T3JiNlM4bVZiSm8tSGpKcWhXN1lEWkxyakdpbnVxa21wc1M2TWtQOFB2UTcyQzBSdVU5RVBVMVhFM0xyWWRlbDFTTzN4d3FvLTdZT3UwVnRUXzdrd21RNlI1M3hYSldDTVJmRWVyRlJHTjZPYlVtd1pmdVlhN2dkYnhEeTZBZmc1YXNzNEpaRkFGZlFmOUg0eFdEa2FqZjdJajVkVWhYV21pbkRNNnlOWk1ieG9wT0tOZ0xfZ01GQndtME1pS1NOMjJySGYyZ0VpMU0zLUFudHd2Um1jTVgtbUpPdjFxdng5RF83ZWlHZDlINFlZ?oc=5",
-      "title": "Bristol Myers Squibb Reports Five-Year Survival Data for Breyanzi in 2L LBCL",
-      "region": "US",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVVZQeTB1SG9JNExwSF9FVDNYSVZOWnh5YVp6d0RjV1JuVWVCb0FwU0s1aF9mdHFsUHRyemNjYUxoZW9hLUhtVmkxaVE2U1BmcjNkSmZjU1BkRXkwV3lMcTNkeTA1YVpZSTIxcFdSWUNlejdzUTZyTS15eEFKRXZ2NlhKMUJCbHlCQXUtT09FTQ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVVZQeTB1SG9JNExwSF9FVDNYSVZOWnh5YVp6d0RjV1JuVWVCb0FwU0s1aF9mdHFsUHRyemNjYUxoZW9hLUhtVmkxaVE2U1BmcjNkSmZjU1BkRXkwV3lMcTNkeTA1YVpZSTIxcFdSWUNlejdzUTZyTS15eEFKRXZ2NlhKMUJCbHlCQXUtT09FTQ?oc=5",
-      "title": "Novartis Pelabresib Shows Sustained Benefit at Nearly Three Years in Phase 3 MANIFEST-2",
-      "region": "US",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPTGtRZm1ISGx3Z1hXVGs2R3YtYzkwLTFBX2NCR2Vsek82VDdFblNlc2ZyTHo4OFI2VllwaVo1cF9rUmRPcjlyV1E3eGtPVzBGZkVjaUdTdG5YWktmYnVtMFNUQVVwRVVpTVF5cS14X3MwTzRyb3pyS1RhODVQSXptM3BGc2VFbVNybGlybjJiYTdMbUVnX21LTkNWN29BTmY2S0ZCaS1lR1FRWGlsNDdkUXVTUExhd2QtVVhPdWs5clU5b3FUejZVZkxRM0g4QkpFX1ZQUVFvN0czZHVWZVhzZ1NTcUdDaFhWR2RSTDJUdncwWUJDdXBRRkQwdHVfQS1MTTNpZXgwMUNfUzE3XzZQU3BIdnJSTnJnS2ZESENBbENZLV9MU1R2cmRyckY3OVdmazN3N280WVpuUlM5dFR5LTExLUxTRHhZUU1ZVnVlY3BQbkVZTFZmZFBvUEpPNlNEWFZoVHR0YU9SRW40cTZha3FBSHV0aHZVOG9ibVMza0gzRTZoX1NnRmZ2aWdtc2FoWGZSb3ZlQWx2QXBEMU54SkdYMnBicHpQYmc?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPTGtRZm1ISGx3Z1hXVGs2R3YtYzkwLTFBX2NCR2Vsek82VDdFblNlc2ZyTHo4OFI2VllwaVo1cF9rUmRPcjlyV1E3eGtPVzBGZkVjaUdTdG5YWktmYnVtMFNUQVVwRVVpTVF5cS14X3MwTzRyb3pyS1RhODVQSXptM3BGc2VFbVNybGlybjJiYTdMbUVnX21LTkNWN29BTmY2S0ZCaS1lR1FRWGlsNDdkUXVTUExhd2QtVVhPdWs5clU5b3FUejZVZkxRM0g4QkpFX1ZQUVFvN0czZHVWZVhzZ1NTcUdDaFhWR2RSTDJUdncwWUJDdXBRRkQwdHVfQS1MTTNpZXgwMUNfUzE3XzZQU3BIdnJSTnJnS2ZESENBbENZLV9MU1R2cmRyckY3OVdmazN3N280WVpuUlM5dFR5LTExLUxTRHhZUU1ZVnVlY3BQbkVZTFZmZFBvUEpPNlNEWFZoVHR0YU9SRW40cTZha3FBSHV0aHZVOG9ibVMza0gzRTZoX1NnRmZ2aWdtc2FoWGZSb3ZlQWx2QXBEMU54SkdYMnBicHpQYmc?oc=5",
-      "title": "Sumitomo Pharma America Reports Positive Interim Registrational Data for Enzomenib in AML",
-      "region": "US",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Nd0FlLUNtRnl0eHRrenJfSU1HcmZFZ2F5bTVXUGFVTXlzSkNhWlhLQVZFenRoNnpDRkRjZ3FKYTFObm1HSjRtVGphYTNqTWNMRHdZ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Nd0FlLUNtRnl0eHRrenJfSU1HcmZFZ2F5bTVXUGFVTXlzSkNhWlhLQVZFenRoNnpDRkRjZ3FKYTFObm1HSjRtVGphYTNqTWNMRHdZ?oc=5",
-      "title": "Chugai Pharmaceutical Submits Record-High 13 Drug Applications",
-      "region": "JP",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVlBhdWF1UWoxNGgxMkRrVVN1WnUzbEhLZC1Pd1N0ZmE5NzB3elRvWFQ3bzBFSnFVMVExenVQblU1NWJteHlCaW8zaU9OLVUtZzd2UjJSenB0Y3NoaFlaenVJb25QTnhhNWo0bQ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVlBhdWF1UWoxNGgxMkRrVVN1WnUzbEhLZC1Pd1N0ZmE5NzB3elRvWFQ3bzBFSnFVMVExenVQblU1NWJteHlCaW8zaU9OLVUtZzd2UjJSenB0Y3NoaFlaenVJb25QTnhhNWo0bQ?oc=5",
-      "title": "Shionogi Issues Corporate Bonds for First Time in 17 Years to Stabilize M&A Financing",
-      "region": "JP",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yQjJUNnQ5RGtPd0RoaF9iSnJrcE81WXVHSWFCazN1Y3ZFWVplWkRsQl9MS3dZTTRIcXM2bEFuSUZLcUprZmtCeFF1dG9CeGVVRHEwbjhrUmlrWGZGeEFNdml0aUJyVFo0TUZjYjJKS056SDRDZmFtc1RDMVhPVlE?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yQjJUNnQ5RGtPd0RoaF9iSnJrcE81WXVHSWFCazN1Y3ZFWVplWkRsQl9MS3dZTTRIcXM2bEFuSUZLcUprZmtCeFF1dG9CeGVVRHEwbjhrUmlrWGZGeEFNdml0aUJyVFo0TUZjYjJKS056SDRDZmFtc1RDMVhPVlE?oc=5",
-      "title": "Imprisoned Astellas Pharma Employee Released in China and Scheduled to Return to Japan",
-      "region": "JP",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR1NBeHNOT0g1V1FkWXVkRmxBSWcwaWtlM25aTlBXMUxzSFpRNE16WThyUWJuWEpCWGhXRU8zWlpwRFIwdUhUVjlpVGs4ekZRblNNY0RPUDZFR1Vqb3AxNHkyVjV3ejRoS0lSYzVobGh3andadkduLXhKX2pKME1EblFuVzNiVWdybXBGNnRPQWk3SjB5eUk2dFdpQ08xYTJXZExGVXNmV2VxN2xQanpNMy1yaWhxWV9OdC1Rbl8wS1c?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR1NBeHNOT0g1V1FkWXVkRmxBSWcwaWtlM25aTlBXMUxzSFpRNE16WThyUWJuWEpCWGhXRU8zWlpwRFIwdUhUVjlpVGs4ekZRblNNY0RPUDZFR1Vqb3AxNHkyVjV3ejRoS0lSYzVobGh3andadkduLXhKX2pKME1EblFuVzNiVWdybXBGNnRPQWk3SjB5eUk2dFdpQ08xYTJXZExGVXNmV2VxN2xQanpNMy1yaWhxWV9OdC1Rbl8wS1c?oc=5",
-      "title": "Hengrui Pharma Unit Receives Chinese Clinical Trial Approval for Two Oncology Drugs",
-      "region": "CN",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9wSC1tLXJWdXNhZlA3WDBTby1IY3lCOThYc0JsNVRWSmJyZzRFRlFYOTZRN2pkeTRNYUxDVzZSOA?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9wSC1tLXJWdXNhZlA3WDBTby1IY3lCOThYc0JsNVRWSmJyZzRFRlFYOTZRN2pkeTRNYUxDVzZSOA?oc=5",
-      "title": "AI Biotech Angxin Bio Signs Collaboration Worth Up to RMB 317M With Hansoh Pharma",
-      "region": "CN",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kWmtPRWFKM3pxa0VqYmZBM25NY2dLLUVnUjFsaHgxeEdqS1pSRExmSU1sSm5JVmtETlY2aHNpOTZnb1Vrc240Vi04c1h1VWd3cnZzb2ZjSi1QTG9E?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kWmtPRWFKM3pxa0VqYmZBM25NY2dLLUVnUjFsaHgxeEdqS1pSRExmSU1sSm5JVmtETlY2aHNpOTZnb1Vrc240Vi04c1h1VWd3cnZzb2ZjSi1QTG9E?oc=5",
-      "title": "GenFleet Therapeutics Initiates Global Phase 3 Trial for In-Licensed Pipeline Asset",
-      "region": "CN",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsbnY5TWgzc0t3Y1FzQmlSY2ZPdTBPSE1FQTY0d25INkxPMGMtakIyUThJQ0FSVGg2b2w3LWpLbVR5TkNMUThNNlpwN2o5QVJaSWZsWXdsLXd2R1Q0LUZYSEc4R0hPaDR0YVpvZExlMjU?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsbnY5TWgzc0t3Y1FzQmlSY2ZPdTBPSE1FQTY0d25INkxPMGMtakIyUThJQ0FSVGg2b2w3LWpLbVR5TkNMUThNNlpwN2o5QVJaSWZsWXdsLXd2R1Q0LUZYSEc4R0hPaDR0YVpvZExlMjU?oc=5",
-      "title": "Hutchmed Announces Change in Chief Executive Officer",
-      "region": "CN",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2RqRWw2aEFVZzBMUXVEb2UxS0d4SVhIVzFLYzFNVzZsZTB1ZlVCTlpGSlI3ODZ2ZUh6S0pqdVVQU3g0MW8wSGFnamxpTXVsa3FYRmthc3BHb3FaVTRBdERUU01OMnZURFdySXR2WFlxOW5vSTJkT3BxN2ZfY3pCaUJUX2VGa3pGS0JQYno3ckM?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2RqRWw2aEFVZzBMUXVEb2UxS0d4SVhIVzFLYzFNVzZsZTB1ZlVCTlpGSlI3ODZ2ZUh6S0pqdVVQU3g0MW8wSGFnamxpTXVsa3FYRmthc3BHb3FaVTRBdERUU01OMnZURFdySXR2WFlxOW5vSTJkT3BxN2ZfY3pCaUJUX2VGa3pGS0JQYno3ckM?oc=5",
-      "title": "Novartis Achieves Two Phase III Trial Wins for Rhapsido in Skin Disease",
-      "region": "EU",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jQlY0dm5yV1NVS0h6RkN2TGk0TXFfbUFDdC1YRENJZVY4Z3FLTDh0NHNSdjFudTdleldtLVFuN1M3akJQeTN1MVdpZ1V5ZXY0TzE5SVVETXhUbkVMOEtGNWlyVnc?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jQlY0dm5yV1NVS0h6RkN2TGk0TXFfbUFDdC1YRENJZVY4Z3FLTDh0NHNSdjFudTdleldtLVFuN1M3akJQeTN1MVdpZ1V5ZXY0TzE5SVVETXhUbkVMOEtGNWlyVnc?oc=5",
-      "title": "Celltrion's Subcutaneous Herzuma SC Recommended for European Approval",
-      "region": "EU",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUdiVUFVUmJUYkQxWG43allBNk1ZZjBtQjU3R3ZueVVTVXRoaWlxeDJWZlBPSE1SRnRvamRkRW9WU1JxdnE1WWhJVUdMM3FJNHNRWFFMNTVHRnhYMWdlVEFtSUtSLTc1aDgzd1lxeVY3cnFTVHJ4XzhubFpmYy1zSVotYVdpdGMzRlEyUlNybUt0Rjctd25tTXpRZ1E4Z3FpSnlhenpCblRZY0R4SjBXcWJZQdIBswFBVV95cUxQWlM1VmZrQnBjNE02LVNmSFRLdUJNOUN5LUdrSFg1TGxDTU9sV3lpcTZSZjd3NXd1R3RIVU5ZZHJpa3FBWG00QWRoMXBPUlZuRXNQWDd3eWJkcF83dUNqaUFsS0Z2VGo0b1NfQXRYRUpBck1ZX2hlTUpLNnFmYWNjWEZYZzVyeVFreU8xQVNVVi1oTlg5X0kxcTFYM0RCYTdIWmlFUkloU1pGZkFYX1FKblNKQQ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUdiVUFVUmJUYkQxWG43allBNk1ZZjBtQjU3R3ZueVVTVXRoaWlxeDJWZlBPSE1SRnRvamRkRW9WU1JxdnE1WWhJVUdMM3FJNHNRWFFMNTVHRnhYMWdlVEFtSUtSLTc1aDgzd1lxeVY3cnFTVHJ4XzhubFpmYy1zSVotYVdpdGMzRlEyUlNybUt0Rjctd25tTXpRZ1E4Z3FpSnlhenpCblRZY0R4SjBXcWJZQdIBswFBVV95cUxQWlM1VmZrQnBjNE02LVNmSFRLdUJNOUN5LUdrSFg1TGxDTU9sV3lpcTZSZjd3NXd1R3RIVU5ZZHJpa3FBWG00QWRoMXBPUlZuRXNQWDd3eWJkcF83dUNqaUFsS0Z2VGo0b1NfQXRYRUpBck1ZX2hlTUpLNnFmYWNjWEZYZzVyeVFreU8xQVNVVi1oTlg5X0kxcTFYM0RCYTdIWmlFUkloU1pGZkFYX1FKblNKQQ?oc=5",
-      "title": "Drug Regulation Milestone Highlighted as Catalyst for Hong Kong's Biomedical Growth",
-      "region": "HK",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGtvdFd3bzlCQ2YtR2VENlh6M0R5NnIxY3hQXzlINDNoRjVkYWFuS0lyTmZ0OTJIU3E2dlFwUzdtaUdFM05CQm5NRUwxVEdieldLZ1V1TElCWHZDX1dIbVJNaEEtazVfakFWUmktdUtjcGQ0MzJBdjI0d2Q1Z3ljdXhuRFN3blQxVXphTEtYT01PdEZvRW5yRTRYc0JUWGF3TGhIcFR5c3BBWDB5ZWViUkpKRlB6cTltRERHREFQbXdsclVE?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGtvdFd3bzlCQ2YtR2VENlh6M0R5NnIxY3hQXzlINDNoRjVkYWFuS0lyTmZ0OTJIU3E2dlFwUzdtaUdFM05CQm5NRUwxVEdieldLZ1V1TElCWHZDX1dIbVJNaEEtazVfakFWUmktdUtjcGQ0MzJBdjI0d2Q1Z3ljdXhuRFN3blQxVXphTEtYT01PdEZvRW5yRTRYc0JUWGF3TGhIcFR5c3BBWDB5ZWViUkpKRlB6cTltRERHREFQbXdsclVE?oc=5",
-      "title": "Ascentage Pharma Reports 62.5% Objective Response Rate With APG-5918 in 600 mg Cohort",
-      "region": "HK",
-      "sent_at": "2026-12-14T03:07:27.457345+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmtpQW9ub3FxckJPQTgxckVIdWFCaU5zb0NLLVhSYjhjTWlWdk5nQ1ZFVzR2R1llRkFkQWNtQUlfSHNjRXZxWTVUdDZJNTFKeGlkZmdpWmhXNm1PMUtXMHVKUC02Zl9UelRDaTQ1ZGpjM3VJYnktS1p0RWhHckFkUEpISVlxRW1acGdJUC1FdV9GQXJEYXNabk1ZNVJfSHd0Rmc2SjJ0STlJQXQ4YTZ1STB1U1IwUHR2Y0pOS3lFZjQ?oc=5",
       "normalized_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmtpQW9ub3FxckJPQTgxckVIdWFCaU5zb0NLLVhSYjhjTWlWdk5nQ1ZFVzR2R1llRkFkQWNtQUlfSHNjRXZxWTVUdDZJNTFKeGlkZmdpWmhXNm1PMUtXMHVKUC02Zl9UelRDaTQ1ZGpjM3VJYnktS1p0RWhHckFkUEpISVlxRW1acGdJUC1FdV9GQXJEYXNabk1ZNVJfSHd0Rmc2SjJ0STlJQXQ4YTZ1STB1U1IwUHR2Y0pOS3lFZjQ?oc=5",
@@ -1957,6 +1817,193 @@
       "original_title": "A New Pancreatic Cancer Drug Puts The Swiss Healthcare System To The Test",
       "summary": "The introduction of a new pancreatic cancer therapy is placing financial and reimbursement pressure on the Swiss healthcare system. Health authorities and payers face complex cost-effectiveness evaluations to balance rapid oncology access with budget sustainability.",
       "story_key": "Swiss Healthcare System | Pancreatic Cancer Drug | Cost and Access Assessment"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVmJyMkZ1Unk0NndINWp2YXhqMGVEa0xSSi1hbXRiT0p6NVdtZnlvTUFTQjc4RWdGNzJhLVNDRmRrWWpLX2piRlQ0dnh0M1JsVVRIZ3lCZUpqRHpadXNmOENOcnV2cko5ZW1vM0ZwOG5TaHI1TEQ5Y21fQVBXdU5relluaTk1SEt0SXZZSHhaeVlrRnpIN3BkVkRXZEVDYzRSTTF1WWNTVFZKUkhHQzAyZUN4RGZlb3ZwRV9YUVdCcFRIc1pmLWJ0QUN0eVVnS3RxT29XUVJsMlg2NTRPVDhsQVBFXzN3elk?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVmJyMkZ1Unk0NndINWp2YXhqMGVEa0xSSi1hbXRiT0p6NVdtZnlvTUFTQjc4RWdGNzJhLVNDRmRrWWpLX2piRlQ0dnh0M1JsVVRIZ3lCZUpqRHpadXNmOENOcnV2cko5ZW1vM0ZwOG5TaHI1TEQ5Y21fQVBXdU5relluaTk1SEt0SXZZSHhaeVlrRnpIN3BkVkRXZEVDYzRSTTF1WWNTVFZKUkhHQzAyZUN4RGZlb3ZwRV9YUVdCcFRIc1pmLWJ0QUN0eVVnS3RxT29XUVJsMlg2NTRPVDhsQVBFXzN3elk?oc=5",
+      "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences to Expand Ophthalmology Pipeline",
+      "region": "US",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline - Business Wire",
+      "summary": "Johnson & Johnson has closed its acquisition of Ollin Biosciences, adding new clinical assets to bolster its ophthalmology portfolio. The deal reinforces big pharma's strategic focus on specialty eye care.",
+      "story_key": "Johnson & Johnson | Ollin Biosciences | Acquisition Completed"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbV9FY3VNdW5jNEZtU2paTTl5NkRiaU56cUlldkZITmlURHZnVldUQ2JReUpCNG1jNzUxRmhBdExYVVIxNmdobnFUQ3NIRnktNWt1M0Y0eXFSVkZNWWlZcXI1UE12NkVvbEs5eWNONXB2Y2NHdGhrR3JDSDA0QThhSlV1aklKQ2ZxdmFfcU1HSnFScjVlbUY0WnFTaUJiRXQ1OXExaDVaMEZETUVKVjktSVYteDJpUQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbV9FY3VNdW5jNEZtU2paTTl5NkRiaU56cUlldkZITmlURHZnVldUQ2JReUpCNG1jNzUxRmhBdExYVVIxNmdobnFUQ3NIRnktNWt1M0Y0eXFSVkZNWWlZcXI1UE12NkVvbEs5eWNONXB2Y2NHdGhrR3JDSDA0QThhSlV1aklKQ2ZxdmFfcU1HSnFScjVlbUY0WnFTaUJiRXQ1OXExaDVaMEZETUVKVjktSVYteDJpUQ?oc=5",
+      "title": "AstraZeneca Commits $10.1 Billion to Rare Obesity While Ending Volrustomig Cancer Program",
+      "region": "EU",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "AstraZeneca Bets US$10.1 Billion on Rare Obesity While Ending Volrustomig Cancer Program",
+      "summary": "AstraZeneca is investing up to $10.1 billion in a rare obesity initiative while discontinuing its volrustomig oncology program. The dual move signals a decisive capital reallocation toward metabolic diseases.",
+      "story_key": "AstraZeneca | Rare Obesity & Volrustomig | Portfolio Reprioritization"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU3J6bWRsUXZGVkJpdlBQWnN6S2lrTGhLMDhMTEYyV0hpdS1lWlFpbFAxNDNLcnBiVzJsWXE4OEpLd3BzR0FNMktlS0E2Z2E4UzVXTFh3X2RuQWxSWm9sNEpCaDVpbllpY0tiR09fZGNYWXMwWmhkTHhkMHNid2oxTGRPUVdTZGhJcnpHOFNtLW45Y1dnN21Sd25meDV4VW9LZl85ZG9mRUpJMVFEcFhtME80T2ZwX1FaTUdOLWRVZ2d1ZnlRYUo3VjNmWHpvY0p1TG9nRjZCdTZRWEg5Y2FidEJidW5NNFpLM2c?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU3J6bWRsUXZGVkJpdlBQWnN6S2lrTGhLMDhMTEYyV0hpdS1lWlFpbFAxNDNLcnBiVzJsWXE4OEpLd3BzR0FNMktlS0E2Z2E4UzVXTFh3X2RuQWxSWm9sNEpCaDVpbllpY0tiR09fZGNYWXMwWmhkTHhkMHNid2oxTGRPUVdTZGhJcnpHOFNtLW45Y1dnN21Sd25meDV4VW9LZl85ZG9mRUpJMVFEcFhtME80T2ZwX1FaTUdOLWRVZ2d1ZnlRYUo3VjNmWHpvY0p1TG9nRjZCdTZRWEg5Y2FidEJidW5NNFpLM2c?oc=5",
+      "title": "Gilead Wins Accelerated FDA Approval for Zenddmya and Agrees to Acquire Arcellx",
+      "region": "US",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Weekly Recap: Gilead wins accelerated FDA approval for Zenddmya and agrees to acquire Arcellx",
+      "summary": "Gilead Sciences secured accelerated U.S. FDA approval for Zenddmya while simultaneously reaching an agreement to acquire Arcellx. Together, the milestones strengthen Gilead's commercial and late-stage pipeline positioning.",
+      "story_key": "Gilead | Zenddmya & Arcellx | FDA Approval and Acquisition"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDl1ZTJkUFloLW5XdkFDVXhlUzJPZ3UyRTZEN0FaTHV0dGdrQTVndXpNYmRIY3hGc05naFZYVGduZTAzLURKU3p2ZWhoSVY1RlpWQ1BjR3dOMGlmb19UT1czUGxEUGZJbncxQ1F3aXBNS0QwVlFxZlBlLVBWc2pUV29rVFV6RWFHMDAzVVlyc0R3ci04RDA3QU1OWm5teGpFMjM2U3JTYTV5Y3F1by0yRlZtZG5PSkVPTEJITDAxVG5EcWN2WWlYR2k2U0txWFJKbExlRnRR?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDl1ZTJkUFloLW5XdkFDVXhlUzJPZ3UyRTZEN0FaTHV0dGdrQTVndXpNYmRIY3hGc05naFZYVGduZTAzLURKU3p2ZWhoSVY1RlpWQ1BjR3dOMGlmb19UT1czUGxEUGZJbncxQ1F3aXBNS0QwVlFxZlBlLVBWc2pUV29rVFV6RWFHMDAzVVlyc0R3ci04RDA3QU1OWm5teGpFMjM2U3JTYTV5Y3F1by0yRlZtZG5PSkVPTEJITDAxVG5EcWN2WWlYR2k2U0txWFJKbExlRnRR?oc=5",
+      "title": "Everest Medicines Signs RMB 4.38 Billion Autoimmune Licensing Deal With SinoCelltech",
+      "region": "CN",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Everest Medicines Inks RMB 4.38 Billion Licensing Deal With SinoCelltech for Autoimmune Therapy",
+      "summary": "Everest Medicines entered into a licensing agreement worth up to RMB 4.38 billion with SinoCelltech for an autoimmune therapy. The transaction highlights sustained domestic business development activity in China's immunology sector.",
+      "story_key": "Everest Medicines & SinoCelltech | Autoimmune Therapy | Licensing Deal"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pVE5VTWVRYVAwN25BTTg5Szk3MzRhMUpyc2xvVmt6QUkxZnYwbkpWcUJCS1ozb2RoSGR5WVF6Z09KMExWbnNxdGZHWWF4NU44TW5GZUx1RnRERFhsZUVvUDljTDFEZHNrZEE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pVE5VTWVRYVAwN25BTTg5Szk3MzRhMUpyc2xvVmt6QUkxZnYwbkpWcUJCS1ozb2RoSGR5WVF6Z09KMExWbnNxdGZHWWF4NU44TW5GZUx1RnRERFhsZUVvUDljTDFEZHNrZEE?oc=5",
+      "title": "Veritas In Silico Acquires Global Rights to Eisai's Oncology Candidate E7766",
+      "region": "JP",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Ｖｅｒｉｔａｓ Ｉｎ Ｓｉｌｉｃｏ[130A]：エーザイ株式会社のがん治療薬候補E7766に関する全世界独占ライセンス権の取得および当社での事業化開始に関するお知らせ 2026年12月28日(適時開示) ：日経会社情報DIGITAL",
+      "summary": "Veritas In Silico has licensed exclusive worldwide rights to Eisai's investigational cancer drug E7766 and will advance its commercialization. The agreement enables Eisai to out-license a non-core oncology asset while generating external development momentum in Japan.",
+      "story_key": "Eisai & Veritas In Silico | E7766 | Global Licensing Deal",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lTFMtME9VN2RHdVZEN2xSdGRpbTBXQWplNEtzYUZvZlFSbHNCMUdmTHVJTld0dVc0QURoQjRBSjFGenBPX3NLMg?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNWpQY2txeW5FdERvV2ZLUm1iYVUxTTk1bTVzMW54ZHFFdmNQWVFubkJKaVZWbVZkRDRib3Y4NkF1SnNNTFktVi1KcU04Wkk5dVR5blNPdkFIczBQT3ItSHgwUzJkVnE1cVk3UWwyczN3NWpDMFpDbXM4NDdoSXFDV3Iza3UzUFk?oc=5"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmVlU0F2OTluVWJEaXRyVU5RemFLaHRsZGlheEFHRGZVVW5nVkt3MGdoZ3QwWGZ5Qk95T3NsMDZ2OEhPQkVpUUg0RmVNYU14WGNmLUVWbF9HNG52bHZVcl95UWR6Z1ZQTVJDaFVMcnl4alBKSEhDMTlkS0ZUMGNCc0JOQ1ZIT2lxTDBSeF9zRUdncTgzaWh2aVppZUNzSkVQbzlncExBeWY?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmVlU0F2OTluVWJEaXRyVU5RemFLaHRsZGlheEFHRGZVVW5nVkt3MGdoZ3QwWGZ5Qk95T3NsMDZ2OEhPQkVpUUg0RmVNYU14WGNmLUVWbF9HNG52bHZVcl95UWR6Z1ZQTVJDaFVMcnl4alBKSEhDMTlkS0ZUMGNCc0JOQ1ZIT2lxTDBSeF9zRUdncTgzaWh2aVppZUNzSkVQbzlncExBeWY?oc=5",
+      "title": "Novo Nordisk Requests U.S. ITC Ban on Semaglutide Imports From 32 Companies",
+      "region": "US",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Novo Nordisk asks U.S. ITC to block semaglutide imports, names 32 firms",
+      "summary": "Novo Nordisk has petitioned the U.S. International Trade Commission to block imports of semaglutide products, naming 32 firms in its complaint. The enforcement push aims to curb unauthorized supply of GLP-1 compounds in the U.S. market.",
+      "story_key": "Novo Nordisk | Semaglutide | US ITC Import Ban Request"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3FnTHhHN0ctOHMxS2Z3cWRZRHk2V1FVSHhId3J5TTB2bDkyZlIzNE1Tdk1fZzhsdXo1anRDZmVjZzNRM2IxRkxzNWs3a3dmelVmZmlyTEg1VWdKTm10Q1lSVlh4U0dzUEZBZ0c4TlJsRjBGV2V5N3lkZjcwZlpraUdEOE4zWFBUQ0hTR2ZqZDFpMTc3bHZpSTZDLUNEQXBISzgta3lMRkJydE9EdWp1MmNVZkNjN2JpQU9tcldB?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3FnTHhHN0ctOHMxS2Z3cWRZRHk2V1FVSHhId3J5TTB2bDkyZlIzNE1Tdk1fZzhsdXo1anRDZmVjZzNRM2IxRkxzNWs3a3dmelVmZmlyTEg1VWdKTm10Q1lSVlh4U0dzUEZBZ0c4TlJsRjBGV2V5N3lkZjcwZlpraUdEOE4zWFBUQ0hTR2ZqZDFpMTc3bHZpSTZDLUNEQXBISzgta3lMRkJydE9EdWp1MmNVZkNjN2JpQU9tcldB?oc=5",
+      "title": "AbbVie Resubmits FDA Approval Application After Resolving Manufacturing Issues",
+      "region": "US",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "AbbVie (NYSE:ABBV) Refiles For FDA Approval After Clearing Its Factory Questions",
+      "summary": "AbbVie has refiled its application for U.S. FDA approval after addressing prior manufacturing facility questions. The resubmission puts the company's regulatory review back on track following earlier CMC-related delays.",
+      "story_key": "AbbVie | NDA/BLA Resubmission | FDA Refiling"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMk9wNlBCVmQ5bnhBU2drOG9sM3pLcW5jeTh0Ulhnb2RRdW5yOHpjbVEtZFNQX1VSNndVUlpfTzZNd1ZzMjB0Nnd0T21xZngtclItTGMzOGlVNXJBV0FPNjNhdEdJS0Z5aHhER1FjenVRdWMySnRZLWluSjEyVmlOalo0Nng5WHpianp4SVdrSFItSFhvOXV5MFEtTlREem5WVjBvNk9tcmp6dzQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMk9wNlBCVmQ5bnhBU2drOG9sM3pLcW5jeTh0Ulhnb2RRdW5yOHpjbVEtZFNQX1VSNndVUlpfTzZNd1ZzMjB0Nnd0T21xZngtclItTGMzOGlVNXJBV0FPNjNhdEdJS0Z5aHhER1FjenVRdWMySnRZLWluSjEyVmlOalo0Nng5WHpianp4SVdrSFItSFhvOXV5MFEtTlREem5WVjBvNk9tcmp6dzQ?oc=5",
+      "title": "Moderna's mRNA-3927 Cuts Metabolic Crises by 54% in Propionic Acidemia Study",
+      "region": "US",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Moderna's mRNA-3927 cuts metabolic crises 54% in propionic acidemia trial",
+      "summary": "Moderna reported clinical trial results showing its investigational mRNA-3927 therapy reduced metabolic crises by 54% in patients with propionic acidemia. The readout reinforces the potential of mRNA therapeutics in rare inherited metabolic disorders.",
+      "story_key": "Moderna | mRNA-3927 | Propionic Acidemia Readout"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSG9sYVNmckxQRVdhWUFMNlo4alNUMS1lVnlyWHBIMXRMaGQzQ3g5Y1J1akFuRTl2Z0hQVlNNeHZlRXdENTU1STV5RUt6SWdPYXFjLV9QUGpmTzEzRUZFMEEzZmtxVE5CVWFZbjlHVHZFOW1GZW1BVjc4bW9DclF1X09ISzdYck5YeXlYSG5XR2JxSnBfdEFVVDBBc1U4eU8zdEtDVnQ4b3M2ZGVDMHlGM2lDbjBpVWQ2SU90RmcyeER2eHlFLUF1aW5YWDZ4XzQtSmVFRDJzM0dKY3ZEd19hZXNiVHF1MXBUa1ltMXB6UWZ1MG5NRGE1NzI3Ni10blZ6alVXQWk5cUFkUlpaQXlkcUhrbW5VTzg1eUpvTTdqVV9GdWNRTW81SWQ1Q2lTZmNKbUlUQ0VEUDduT0lWMEE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSG9sYVNmckxQRVdhWUFMNlo4alNUMS1lVnlyWHBIMXRMaGQzQ3g5Y1J1akFuRTl2Z0hQVlNNeHZlRXdENTU1STV5RUt6SWdPYXFjLV9QUGpmTzEzRUZFMEEzZmtxVE5CVWFZbjlHVHZFOW1GZW1BVjc4bW9DclF1X09ISzdYck5YeXlYSG5XR2JxSnBfdEFVVDBBc1U4eU8zdEtDVnQ4b3M2ZGVDMHlGM2lDbjBpVWQ2SU90RmcyeER2eHlFLUF1aW5YWDZ4XzQtSmVFRDJzM0dKY3ZEd19hZXNiVHF1MXBUa1ltMXB6UWZ1MG5NRGE1NzI3Ni10blZ6alVXQWk5cUFkUlpaQXlkcUhrbW5VTzg1eUpvTTdqVV9GdWNRTW81SWQ1Q2lTZmNKbUlUQ0VEUDduT0lWMEE?oc=5",
+      "title": "JAMA Neurology Study Validates C2N Diagnostics' PrecivityAD2 Alzheimer's Blood Test",
+      "region": "US",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "International Study Published in JAMA Neurology Demonstrates Consistent Performance of C2N Diagnostics’ PrecivityAD2® Blood Test Across Primary and Specialty Care - Business Wire",
+      "summary": "An international study published in JAMA Neurology demonstrated consistent diagnostic performance for C2N Diagnostics' PrecivityAD2 blood test across both primary and specialty care settings. The findings support broader clinical utility of blood-based biomarkers in Alzheimer's disease evaluation.",
+      "story_key": "C2N Diagnostics | PrecivityAD2 | JAMA Neurology Study"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzAtcFlXcEtDaG00S2VyQV9PbVdoRE82T1F5Z2hQR3ZkckxKLS0yNjkwc0VubUljb1J5V0NtNlJkSkMtM0RhbGVGMVVTZWxtd0RIblRNeVcxZlVSUG1pRjFhdmJOMXFDU1o2SU9WTTM1RC15Q2ZYczYyYmd6XzM5bVhkZjRINWNRVF8wTjNKbThUcDJLOFJvelI4RklldWc?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzAtcFlXcEtDaG00S2VyQV9PbVdoRE82T1F5Z2hQR3ZkckxKLS0yNjkwc0VubUljb1J5V0NtNlJkSkMtM0RhbGVGMVVTZWxtd0RIblRNeVcxZlVSUG1pRjFhdmJOMXFDU1o2SU9WTTM1RC15Q2ZYczYyYmd6XzM5bVhkZjRINWNRVF8wTjNKbThUcDJLOFJvelI4RklldWc?oc=5",
+      "title": "Japan Issues Year-End Approvals for Obesity, Sjögren's Disease, and Other Therapies",
+      "region": "JP",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Japan’s year-end approvals: drugs for obesity, Sjögren’s, more",
+      "summary": "Japanese regulators granted a wave of year-end marketing approvals spanning treatments for obesity, Sjögren's disease, and additional indications. The clearances expand commercial options across metabolic and autoimmune care in Japan.",
+      "story_key": "Japan MHLW | Year-End Drug Approvals | Obesity and Sjogren's"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5",
+      "title": "Celltrion Wins Japanese Regulatory Approval for Oncology Therapy Truxima",
+      "region": "JP",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup",
+      "summary": "Celltrion has received approval in Japan for its blood cancer therapy Truxima. The regulatory clearance broadens the South Korean drugmaker's oncology presence in the Japanese market.",
+      "story_key": "Celltrion | Truxima | Japan Regulatory Approval",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE95dzNkMDZ1RGx5bFZla0NDeDdLa0hGRVEyNkdKUUVacnkwVndFVUxKZ0NVdzY1b2paX0FUZWlEMlZWdUwwN2JDOXA3RzJrZm5UOUtfZGNVeGhZRFhua1BGakRuTEJ4cmU4QmFJdA?oc=5"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oMnV6X1Rmb0JyVFhXOC1TUFJ3cE1WYThmczZiZ3B2dVJ5VTl1UlU4SHBGUjFyWUJDTUJHNWpZa2tWTHltdGVTUE82Nl8?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oMnV6X1Rmb0JyVFhXOC1TUFJ3cE1WYThmczZiZ3B2dVJ5VTl1UlU4SHBGUjFyWUJDTUJHNWpZa2tWTHltdGVTUE82Nl8?oc=5",
+      "title": "Chugai, Astellas, and Daiichi Sankyo Post Double-Digit Revenue Growth as Takeda Trails",
+      "region": "JP",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "製薬4社の増収率に明暗…2ケタの中外製薬・アステラス・第一三共に対し、武田薬品が1ケタにとどまった理由",
+      "summary": "A comparative review of Japan's top four pharmaceutical companies shows Chugai Pharmaceutical, Astellas Pharma, and Daiichi Sankyo achieving double-digit revenue growth, whereas Takeda Pharmaceutical remained in single digits. The divergence reflects differences in specialty product momentum and patent exposure across their portfolios.",
+      "story_key": "Japanese Big Pharma | Revenue Growth | Peer Comparison"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejlhVG9FemF4bENQbDctOEVyTmFCenpxbmE0Y2J1UjlhM3JZNGJjaV93eDhoak5KeVlvTXdDenNkUmlvWUFrZkhGVnkxZlVZU3hwUnFtU2haeXZXby1CQVQyR3Q3dFJyWkcwTS1vV2dxN19xVG52cHFuSEZhMi1wV1dkTXFRY2dqNVVGc1c4elJCMDN5a3BiZTVkVjAwNlppTkFv?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejlhVG9FemF4bENQbDctOEVyTmFCenpxbmE0Y2J1UjlhM3JZNGJjaV93eDhoak5KeVlvTXdDenNkUmlvWUFrZkhGVnkxZlVZU3hwUnFtU2haeXZXby1CQVQyR3Q3dFJyWkcwTS1vV2dxN19xVG52cHFuSEZhMi1wV1dkTXFRY2dqNVVGc1c4elJCMDN5a3BiZTVkVjAwNlppTkFv?oc=5",
+      "title": "Fudan-Zhangjiang Licenses China Rights for DLL3 ADC to Guangzhou Pharma Unit",
+      "region": "CN",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Fudan-Zhangjiang strikes CNY 120M deal with Guangzhou Pharma unit for China rights to DLL3 ADC",
+      "summary": "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical entered into a CNY 120 million agreement granting a Guangzhou Pharma subsidiary China rights to its DLL3-targeted antibody-drug conjugate. The partnership supports domestic clinical advancement and commercialization of the oncology asset.",
+      "story_key": "Fudan-Zhangjiang & Guangzhou Pharma | DLL3 ADC | China Licensing Deal"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wdllxUGxpUFBtT0FLRlFveGhESDNwTkRKSFlHZmJtYW9ZREpaZHRCcHdQMzFidW5rZndmcVZ5cy1rRlNYcTRUakJOY2ZWUkgyQ2pjM2hLWVUwUEkyQmtaQnlCZ0ZCZ2hzMVV0aGlHWnE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wdllxUGxpUFBtT0FLRlFveGhESDNwTkRKSFlHZmJtYW9ZREpaZHRCcHdQMzFidW5rZndmcVZ5cy1rRlNYcTRUakJOY2ZWUkgyQ2pjM2hLWVUwUEkyQmtaQnlCZ0ZCZ2hzMVV0aGlHWnE?oc=5",
+      "title": "Micot Pharma Enrolls First Patient in China Phase II Obesity Trial of XTL6001",
+      "region": "CN",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "MICOT PHARMA-B (02335.HK) XTL6001 China Obesity-Related Phase II Clinical Trial Completes First Patient Enrollment",
+      "summary": "Micot Pharma announced first patient enrollment in a Phase II clinical trial in China evaluating XTL6001 for obesity-related indications. The milestone advances clinical development of the domestic metabolic candidate.",
+      "story_key": "Micot Pharma | XTL6001 | China Phase II Obesity Trial"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQzAtNGhrbUtHWUdjdkF4TVhuV0w3Wlo1MHlyVU1UV3lhU3FreVN5bkc2WG55TkpVbnBieXo4NVJtR2U0VUVDVjhvUVBXbk94VTlJLWx3MU8ybm9wU09IejRqUFU0d0gtUk1WQTBCelNBdjJlY0hmVXYzcGpDMkVwaVctYjRFSmxtMkVqSHNDTGlTLXNlVTQ1VVhZWnBrNEtvUDFNNVNmRTUwR2t2a0hVUnBtbjd6SzlkZ2NFcTFhYzduSExFQzlWc0NvOXRuTXBJUGtCeVhxZDdBQQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQzAtNGhrbUtHWUdjdkF4TVhuV0w3Wlo1MHlyVU1UV3lhU3FreVN5bkc2WG55TkpVbnBieXo4NVJtR2U0VUVDVjhvUVBXbk94VTlJLWx3MU8ybm9wU09IejRqUFU0d0gtUk1WQTBCelNBdjJlY0hmVXYzcGpDMkVwaVctYjRFSmxtMkVqSHNDTGlTLXNlVTQ1VVhZWnBrNEtvUDFNNVNmRTUwR2t2a0hVUnBtbjd6SzlkZ2NFcTFhYzduSExFQzlWc0NvOXRuTXBJUGtCeVhxZDdBQQ?oc=5",
+      "title": "Roche Wins EU Approval for Gazyva and Ends German Investment Freeze",
+      "region": "EU",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Weekly Recap: Roche ends German investment freeze and wins EU approval for Gazyva",
+      "summary": "Roche obtained European Union regulatory approval for Gazyva while lifting its prior investment freeze in Germany. The developments mark both a clinical label milestone and an easing of European capital allocation concerns for the Swiss drugmaker.",
+      "story_key": "Roche | Gazyva & German Investment | EU Approval and Policy Update"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTlRZeGJXdG00WkNKS3VNb0FvYy1Ya1ZDTkd5Z1ZHcU9hZllPS1pOOGNueVRXU2drTG9LM2d2OWNIYXZ4a2drZW1QWDRzRjY4OUQtTTRZTVdRS25ZaUhkX3I1eDlaVG9Gb1cyV1lYb1oxclZ4cmRKcFZja0hRZmY3WnRpMkE2SUR4SzBNUjhER1NsMm05emFZNzI2cFN3c2YwX01KYjJTYzJnWkRzV25tVHphY0tDT3pnVGprbE41ZXNtWTFVU0NZbkJCeFBHWmFCMHNmcjJDT1NTTk4tWDhablUxcW5jZ3hiSVE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTlRZeGJXdG00WkNKS3VNb0FvYy1Ya1ZDTkd5Z1ZHcU9hZllPS1pOOGNueVRXU2drTG9LM2d2OWNIYXZ4a2drZW1QWDRzRjY4OUQtTTRZTVdRS25ZaUhkX3I1eDlaVG9Gb1cyV1lYb1oxclZ4cmRKcFZja0hRZmY3WnRpMkE2SUR4SzBNUjhER1NsMm05emFZNzI2cFN3c2YwX01KYjJTYzJnWkRzV25tVHphY0tDT3pnVGprbE41ZXNtWTFVU0NZbkJCeFBHWmFCMHNmcjJDT1NTTk4tWDhablUxcW5jZ3hiSVE?oc=5",
+      "title": "GSK Secures EU Approval for Bexsero Booster and Names New China Shingrix Partner",
+      "region": "EU",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "Weekly Recap: GSK's Bexsero booster gains EU approval and new Shingrix partner named in China",
+      "summary": "GSK received European Union approval for a booster regimen of its meningococcal vaccine Bexsero. Separately, the company designated a new commercial partner in China for its shingles vaccine Shingrix.",
+      "story_key": "GSK | Bexsero & Shingrix | EU Booster Approval and China Partner"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3FFNXNLRjgwU2NNc0wyM0lpX0d0S0x0OVJVU29idktZVF9qay1SVlFkUGV1eHk4eU15MVNwZXpnRVc3QVlkUVFPZkRmLXdjYWgzWXNMUFNrV09kQmR2azlIdjdfX1NGdXVvNXB4MzQyU3hOYTlRM2Q1NjlyYTBTT2hxYXU1dw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3FFNXNLRjgwU2NNc0wyM0lpX0d0S0x0OVJVU29idktZVF9qay1SVlFkUGV1eHk4eU15MVNwZXpnRVc3QVlkUVFPZkRmLXdjYWgzWXNMUFNrV09kQmR2azlIdjdfX1NGdXVvNXB4MzQyU3hOYTlRM2Q1NjlyYTBTT2hxYXU1dw?oc=5",
+      "title": "AstraZeneca to Assume Sole Control of Wainua Development and Commercialization",
+      "region": "EU",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "AstraZeneca to take sole control of Wainua development and sales",
+      "summary": "AstraZeneca is taking sole control over the ongoing development and sales of Wainua. Consolidating rights streamlines commercial execution for the rare disease therapy.",
+      "story_key": "AstraZeneca | Wainua | Sole Development and Sales Control"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkp1RnJyRWtNYU1fbTlDdXg3U3hkNXZ0bTI3MkF1QmJ4M3pEN1RHRXQwOTFLVnU4bXRybFlnMWZmWjgyem1HQUUtV0c4V1dyVjBxWjBJTVZHVjgtNWhoWHd6dEc5SDE3Uy1nMU5ObXFneVctUTJNTUw4cmNmU21rMjJ2QUNyS0R3M1c5NTFFeEVseHhqNFVwUDZYcGY0SDNtTjU1cUQ2djFTRmxmeDVrWkE3TmtwLVdOaVl1dG5ab0NzSTJnSFRkTXVR?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkp1RnJyRWtNYU1fbTlDdXg3U3hkNXZ0bTI3MkF1QmJ4M3pEN1RHRXQwOTFLVnU4bXRybFlnMWZmWjgyem1HQUUtV0c4V1dyVjBxWjBJTVZHVjgtNWhoWHd6dEc5SDE3Uy1nMU5ObXFneVctUTJNTUw4cmNmU21rMjJ2QUNyS0R3M1c5NTFFeEVseHhqNFVwUDZYcGY0SDNtTjU1cUQ2djFTRmxmeDVrWkE3TmtwLVdOaVl1dG5ab0NzSTJnSFRkTXVR?oc=5",
+      "title": "Egyptian Competition Authority Clears Cheplapharm's Transaction With Sanofi",
+      "region": "EU",
+      "sent_at": "2026-12-28T23:58:42.034992+00:00",
+      "original_title": "ECA clears McCormick's Unilever food business acquisition, Cheplapharm's Sanofi deal",
+      "summary": "The Egyptian Competition Authority has granted antitrust clearance for Cheplapharm's acquisition deal involving Sanofi products. The regulatory sign-off removes a procedural hurdle for closing the divestment transaction.",
+      "story_key": "Sanofi & Cheplapharm | Portfolio Deal | ECA Antitrust Clearance"
     }
   ]
 }

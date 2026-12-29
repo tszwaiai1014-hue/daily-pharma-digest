@@ -1,83 +1,6 @@
 {
-  "updated_at": "2026-12-28T23:58:42.035412+00:00",
+  "updated_at": "2026-12-29T23:43:28.345546+00:00",
   "sent_items": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmtpQW9ub3FxckJPQTgxckVIdWFCaU5zb0NLLVhSYjhjTWlWdk5nQ1ZFVzR2R1llRkFkQWNtQUlfSHNjRXZxWTVUdDZJNTFKeGlkZmdpWmhXNm1PMUtXMHVKUC02Zl9UelRDaTQ1ZGpjM3VJYnktS1p0RWhHckFkUEpISVlxRW1acGdJUC1FdV9GQXJEYXNabk1ZNVJfSHd0Rmc2SjJ0STlJQXQ4YTZ1STB1U1IwUHR2Y0pOS3lFZjQ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmtpQW9ub3FxckJPQTgxckVIdWFCaU5zb0NLLVhSYjhjTWlWdk5nQ1ZFVzR2R1llRkFkQWNtQUlfSHNjRXZxWTVUdDZJNTFKeGlkZmdpWmhXNm1PMUtXMHVKUC02Zl9UelRDaTQ1ZGpjM3VJYnktS1p0RWhHckFkUEpISVlxRW1acGdJUC1FdV9GQXJEYXNabk1ZNVJfSHd0Rmc2SjJ0STlJQXQ4YTZ1STB1U1IwUHR2Y0pOS3lFZjQ?oc=5",
-      "title": "Otsuka Secures FDA Breakthrough Therapy Designation for Ulefnersen in FUS-ALS",
-      "region": "JP",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHhMOXlYLWVBUkdrYjJ5aVdWQlk1c2M4ZGV3NHBTQTFZYVNJbmJ3azc3eUFzWEFHLWVLNlJhdEhzVkljWUNzcWJWTGcwSm1pR3lUYkd1OVphdXRFck9RU1RIVlJuODk1aWhLSGljOUtTU2UzQ05Jb1lCUktvc2piODdR?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHhMOXlYLWVBUkdrYjJ5aVdWQlk1c2M4ZGV3NHBTQTFZYVNJbmJ3azc3eUFzWEFHLWVLNlJhdEhzVkljWUNzcWJWTGcwSm1pR3lUYkd1OVphdXRFck9RU1RIVlJuODk1aWhLSGljOUtTU2UzQ05Jb1lCUktvc2piODdR?oc=5",
-      "title": "AstraZeneca Nears $10.5 Billion Acquisition of Rhythm Pharmaceuticals",
-      "region": "EU",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
-      "normalized_url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval",
-      "title": "FDA Approves Eli Lilly’s GLP-1 Pill Foundayo for Type 2 Diabetes",
-      "region": "US",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXZROF9va0EtMjVXOVNHeGttbm5MeHIxeVQ0bUwzZVV0ZE5CV2NYWnI0cGstUGVpaGNQYU1qVlViR0VEOU40bHJrOXZ6U0cyZUV1cFB5VXEyQ2RPamJtTGtwNnpQR0lVMXVnTXA2QThnZnlpLUdDMDEwckJqeThudFNFenVwOEZyUGttZmh1cUx2bnpKN0Rob1ZTN19DQzJaTUY3TDRwc21jY2I2OWFMLW5JdzBzcTlvMzNVdzZHM2JINmExWWpYTVNNeUwtTExDX21QRUpoaHM3M2V4amZpM2ltZEYwX2hV?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXZROF9va0EtMjVXOVNHeGttbm5MeHIxeVQ0bUwzZVV0ZE5CV2NYWnI0cGstUGVpaGNQYU1qVlViR0VEOU40bHJrOXZ6U0cyZUV1cFB5VXEyQ2RPamJtTGtwNnpQR0lVMXVnTXA2QThnZnlpLUdDMDEwckJqeThudFNFenVwOEZyUGttZmh1cUx2bnpKN0Rob1ZTN19DQzJaTUY3TDRwc21jY2I2OWFMLW5JdzBzcTlvMzNVdzZHM2JINmExWWpYTVNNeUwtTExDX21QRUpoaHM3M2V4amZpM2ltZEYwX2hV?oc=5",
-      "title": "Chugai Pharma and Frontier Medicines Ink $1B+ Covalent Oncology Deal",
-      "region": "JP",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
-      "normalized_url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
-      "title": "AbbVie's Rinvoq Achieves Primary Endpoint in Phase 3 Hidradenitis Suppurativa Study",
-      "region": "US",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-promising-first-data-for-novel-investigational-calrmutOcd3-t-cell-engaging-antibody-in-essential-thrombocythemia-302966988.html",
-      "normalized_url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-promising-first-data-for-novel-investigational-calrmutOcd3-t-cell-engaging-antibody-in-essential-thrombocythemia-302966988.html",
-      "title": "Johnson & Johnson Unveils Phase 1 Data for CALRmut×CD3 T-Cell Engager in ET",
-      "region": "US",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyellFWVhnckNvUF9Qa0lvWFZWU3RXY1VjVDhyNkdBMTJnSXotQzFFSml1S0dENDFYOVpiTUI0Z1kwQl9KR1NtNTl2REtLejFvUzVGcEV3MENzU2JHSHF6RmRWRjBHdw?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyellFWVhnckNvUF9Qa0lvWFZWU3RXY1VjVDhyNkdBMTJnSXotQzFFSml1S0dENDFYOVpiTUI0Z1kwQl9KR1NtNTl2REtLejFvUzVGcEV3MENzU2JHSHF6RmRWRjBHdw?oc=5",
-      "title": "Takeda Highlights Horizon2 Pipeline Progress at Investor Strategy Briefing",
-      "region": "JP",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFV4VUhNSXVQelNmcXBYXzlfOUJXLXJGcjJ2NFhDdU00MEdrN0dDemEzVFNNSnVYekFYVGYyVGpCR2lpNDZxMm82NHFETnlpRUMydUtlcTJtLWV5Z0dpMHZGazVTQ3d5d0tVb1ZfV2ZHNzd2bTFjUGZKTF9PczBOd0RnbWt3NURYYWJKOVZNSE1BWmJSOUE?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFV4VUhNSXVQelNmcXBYXzlfOUJXLXJGcjJ2NFhDdU00MEdrN0dDemEzVFNNSnVYekFYVGYyVGpCR2lpNDZxMm82NHFETnlpRUMydUtlcTJtLWV5Z0dpMHZGazVTQ3d5d0tVb1ZfV2ZHNzd2bTFjUGZKTF9PczBOd0RnbWt3NURYYWJKOVZNSE1BWmJSOUE?oc=5",
-      "title": "Bayer Invests €500 Million to Expand Pharmaceutical Manufacturing Plant in Beijing",
-      "region": "CN",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuVWpTQXdKS3NMMWdVUkt0OHgxWnA4TGV2REpUWDBTdGtKOF9xNVRhZTVJb2lOOVRuT29GaklHaWpJMVprb09TYmVGN0N0ZjAydTUzMlhhdzh2ZXE3anIxTm5kVnlnU0V5QlFMdk1zWFJNODB2Q1B0a09B?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuVWpTQXdKS3NMMWdVUkt0OHgxWnA4TGV2REpUWDBTdGtKOF9xNVRhZTVJb2lOOVRuT29GaklHaWpJMVprb09TYmVGN0N0ZjAydTUzMlhhdzh2ZXE3anIxTm5kVnlnU0V5QlFMdk1zWFJNODB2Q1B0a09B?oc=5",
-      "title": "Hengrui Pharma Initiates First Overseas Phase III Clinical Trial for Heavyweight ADC",
-      "region": "CN",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFYdFRSaGNkREpoTjZ1LUxHaTJkYmR3OHM1WlZ2dXhXWU5zaFduU1pLSVdLanpqWWwwNXJlZG5DZWsyMmY1NkZ0WWJ0akNnaml3WER0c1NGY3lxQzROUHdadGlwWjhXVl9FeDlCcFBGRDUwMUp5Tm83SXg0NVFtNWJxc2Zia01EaU93elJaNmJLbmRiUFBnUmhFc0dYYjZ4?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFYdFRSaGNkREpoTjZ1LUxHaTJkYmR3OHM1WlZ2dXhXWU5zaFduU1pLSVdLanpqWWwwNXJlZG5DZWsyMmY1NkZ0WWJ0akNnaml3WER0c1NGY3lxQzROUHdadGlwWjhXVl9FeDlCcFBGRDUwMUp5Tm83SXg0NVFtNWJxc2Zia01EaU93elJaNmJLbmRiUFBnUmhFc0dYYjZ4?oc=5",
-      "title": "Merck Wins Positive CHMP Opinion in Europe for Cholesterol Drug Lipfendra",
-      "region": "EU",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN2k0b0JveG1DZ2FBaGNfMHZRU0VSTExkZTFJTXMxVkEyc21lU0xaQ1pHdmVURm5yTEN1WTBqcWVvcWtxdUVGQnhDNVJ6ZmdpX3RhLTV0ellrWjl2TE4tSlJJc21EWDBHaFp6Q0pvUmlDRkcyOEN6RjJ2eGkxVmNQSTlkdExKa19IbmctREcyYmtkMEgxQXpwZ0xvaWtfUEk4NnFWeW5FcTVmZy1jSm95bTRIcEhVLU0yRWp2aU1RelRsUWJYVXNkS0tiRm9XMWNGckZ1RUFzcFNDQi0taW9qYlBIVDdiUQ?oc=5",
-      "normalized_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN2k0b0JveG1DZ2FBaGNfMHZRU0VSTExkZTFJTXMxVkEyc21lU0xaQ1pHdmVURm5yTEN1WTBqcWVvcWtxdUVGQnhDNVJ6ZmdpX3RhLTV0ellrWjl2TE4tSlJJc21EWDBHaFp6Q0pvUmlDRkcyOEN6RjJ2eGkxVmNQSTlkdExKa19IbmctREcyYmtkMEgxQXpwZ0xvaWtfUEk4NnFWeW5FcTVmZy1jSm95bTRIcEhVLU0yRWp2aU1RelRsUWJYVXNkS0tiRm9XMWNGckZ1RUFzcFNDQi0taW9qYlBIVDdiUQ?oc=5",
-      "title": "Novartis Highlights Phase 3 Clinical Benefits for Pelabresib in Myelofibrosis",
-      "region": "EU",
-      "sent_at": "2026-12-15T00:19:18.486965+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MNWw1dnNsd2NsYmJCRDhUVGFMRWRYVUZ3X1QtWUl0Z1lOVGpBRWotamN2a3Q3UmNyR0ZSdXNUSXdaVkpEeHRHSg?oc=5",
       "normalized_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MNWw1dnNsd2NsYmJCRDhUVGFMRWRYVUZ3X1QtWUl0Z1lOVGpBRWotamN2a3Q3UmNyR0ZSdXNUSXdaVkpEeHRHSg?oc=5",
@@ -2004,6 +1927,152 @@
       "original_title": "ECA clears McCormick's Unilever food business acquisition, Cheplapharm's Sanofi deal",
       "summary": "The Egyptian Competition Authority has granted antitrust clearance for Cheplapharm's acquisition deal involving Sanofi products. The regulatory sign-off removes a procedural hurdle for closing the divestment transaction.",
       "story_key": "Sanofi & Cheplapharm | Portfolio Deal | ECA Antitrust Clearance"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdk5IOGxsR0R3WnZTU3FtSlprTnM5aERSZE8wZXg5cnE1Y05BbWxzTEVYTVBxZUEtaTZzVklfcElqWFhaRXNOb0dTa1ZleUt1bkwwbVdSVTAyYmVLZkI1QWhlTF9YRkN3Ni1YOEZFRk1HRjktTDRLZDVUZGFjRDFKX3EyYzZXalE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdk5IOGxsR0R3WnZTU3FtSlprTnM5aERSZE8wZXg5cnE1Y05BbWxzTEVYTVBxZUEtaTZzVklfcElqWFhaRXNOb0dTa1ZleUt1bkwwbVdSVTAyYmVLZkI1QWhlTF9YRkN3Ni1YOEZFRk1HRjktTDRLZDVUZGFjRDFKX3EyYzZXalE?oc=5",
+      "title": "Otsuka Holdings Dividend and Strategic Financial Position Reviewed",
+      "region": "JP",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Otsuka Holdings Co Ltd's Dividend Analysis - GuruFocus",
+      "summary": "Otsuka Holdings' recent financial metrics and dividend profile highlight sustained capital return strategies amidst broader healthcare sector dynamics.",
+      "story_key": "Otsuka Holdings | Corporate Financials | Dividend Analysis"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjJUYTQwbm5ndkhycFFLVFNjN2F3bE5URHUwc0tDLTI3eXpCVVZJMWp3N2xmVVdTTXZ6SEpBRmszMlJhR0NFdDZneEVEMjN5OU5SVk5CNk1ES0RsVlRxLThQVkh1OUZ0YnBnTXF0eHRwWGM4NV9IVVNuREQyNnN6VGxHLUVLTHg5cWZaYURHaHVZRFp6dzl4TGZDaU0tUTQySVhRNU1GMmhzOTJXdDdwbkJabEE?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjJUYTQwbm5ndkhycFFLVFNjN2F3bE5URHUwc0tDLTI3eXpCVVZJMWp3N2xmVVdTTXZ6SEpBRmszMlJhR0NFdDZneEVEMjN5OU5SVk5CNk1ES0RsVlRxLThQVkh1OUZ0YnBnTXF0eHRwWGM4NV9IVVNuREQyNnN6VGxHLUVLTHg5cWZaYURHaHVZRFp6dzl4TGZDaU0tUTQySVhRNU1GMmhzOTJXdDdwbkJabEE?oc=5",
+      "title": "Eisai Debuts At-Home Subcutaneous Leqembi in China for Early Alzheimer's",
+      "region": "HK",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Japan's Eisai debuts at-home injectable Alzheimer's drug in China",
+      "summary": "Eisai has launched its subcutaneous Leqembi formulation in China, providing an accessible at-home treatment option for patients with early Alzheimer's disease.",
+      "story_key": "Eisai | Leqembi Subcutaneous | China Launch",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHZEb0ZRUllCNFdJM2p1ejZWamZRd0dyRXZ5bG9BT0ZoclVfZ0xWS1VlLUhqRzZvQkEwTTM2b2xWSUxVbURZdzVtSm1XU3ZOZ2lJZXMyV3NNb1NvWGN5T2d5TUZPVEYtMVQ0dFRUTjVHX2I4T2RITmVNaWRfZHhMdndLUUlqMzBVdWtqaWhZYUJXNVI4bmJtSHRwUQ?oc=5"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFdYQ29VZzRFY1hqWEJqMVpZYWJjemtuSFRDRmdIeTVsUU9lbXZ4bFBCd0JmNHhGNXA3LV9fS1lrQnZkajJGOGxLNXhxaDY3TE1UMkNiZXFfeldNNmxsa1FVN0hzd2s4NFNMQU1YZ2dSYldjUUJxYnByOHlBWmU1SFdKZ2FqZERRUUV4aGdJR1lxWjdCQW5FWlBBOWF4WkhCTnVzaVpnVk8?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFdYQ29VZzRFY1hqWEJqMVpZYWJjemtuSFRDRmdIeTVsUU9lbXZ4bFBCd0JmNHhGNXA3LV9fS1lrQnZkajJGOGxLNXhxaDY3TE1UMkNiZXFfeldNNmxsa1FVN0hzd2s4NFNMQU1YZ2dSYldjUUJxYnByOHlBWmU1SFdKZ2FqZERRUUV4aGdJR1lxWjdCQW5FWlBBOWF4WkhCTnVzaVpnVk8?oc=5",
+      "title": "Takeda Secures U.S. FDA Approval for Entyvio in Paediatric Ulcerative Colitis",
+      "region": "US",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Takeda’s ENTYVIO Receives FDA Approval for Paediatric Ulcerative Colitis",
+      "summary": "Takeda's Entyvio has received U.S. FDA approval for treating pediatric ulcerative colitis, expanding the biologic's indication to younger patient populations.",
+      "story_key": "Takeda | Entyvio | FDA Paediatric Approval",
+      "merged_urls": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2pyaEFxTFlpck90bk10NFUxS0d0clJoUmxweEV3RTNMaG9MejdZRFdLVnZBQzBNdzRzU1R6SndTT3M4QjB4Y0NnLWUzOGNwblhwaDVYOXBKWURYUmc1TjMyd0p6Y2hnZTJpQ2FZV0NFMzl6UlB0MVQtRmZCeHRySmtLRXJwcHU2MFNMRWxnUjM5Z0ZKTDZtZl9LRURWRUxyN1dWaTQ0ZlNBLU14ZFBCdDE5VTFNMHlPcThZMFpPcHZEazJPZEVj?oc=5"
+      ]
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXFETWtzdE9tQm9XZWJPM2JQNVVOeFRiWUxlRVY5NmVEWHZicmFYOXU0aXlOUTBEOEh3a2RtSHRYV3YwTnVwb0dHZlZGYmVqelNNQWZqZzVxZUM2aG85bEY3RURYUThJSmY5NTJCdXdrejVMd3J2TzhpTmoxR2lFTE9MX285SHhSWU01enllS29SRE11YzYxc3RqRG9SeUJCWEs0ZkRXZWIyRmNlZnBsNmlVUGNiZw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXFETWtzdE9tQm9XZWJPM2JQNVVOeFRiWUxlRVY5NmVEWHZicmFYOXU0aXlOUTBEOEh3a2RtSHRYV3YwTnVwb0dHZlZGYmVqelNNQWZqZzVxZUM2aG85bEY3RURYUThJSmY5NTJCdXdrejVMd3J2TzhpTmoxR2lFTE9MX285SHhSWU01enllS29SRE11YzYxc3RqRG9SeUJCWEs0ZkRXZWIyRmNlZnBsNmlVUGNiZw?oc=5",
+      "title": "AstraZeneca Pays $374M Following Ionis Partnership Restructuring on Wainua",
+      "region": "US",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "AstraZeneca pays $374M as Ionis parts ways on Wainua after cardiomyopathy stumble - Fierce Pharma",
+      "summary": "AstraZeneca is paying $374 million as Ionis parts ways on Wainua following a cardiomyopathy clinical stumble. The financial adjustment reflects altered developmental milestones for the rare disease alliance.",
+      "story_key": "AstraZeneca & Ionis | Wainua | Partnership Restructuring"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkRuS25UR0lGdjhhRzBvT2FtTmZKbmxrRElsUklHMHRLNDlTdEltUFZuUnZRWnJYQm9GZy1LaHdZV05ic3F3dTljdFYxVlFjanFIZ0VZdDNoLWtNa2FCZFY0VjVFTGU1WnY4Q09sN1BIQ0VSZ1Y0ZHNtcmtaaTF3SnUxOERNOW5MMzZZVlZ2NVg5enJlSXlLUDZBM2hKVS12ZDVIdXoyM1RRUFI0ZmR2cGpjbmU3akJxRnNrcEtFM3pXbHdvUm5ud05IWGFtZEtGMlJIT19XZmNiXzJhazFv0gHmAUFVX3lxTE9DMEJYRWowRGdSd3ZrZV9ZMVZKbTdvbWNPSFR3bFB1OUlOQ05YVEhMRUdOT09aMmctWkExTGF5RENjSDNPOEdfV2oweVBRQmh0dXh1SDRTODRvaXZJZDdTT0M4eU10ZVFidzV1RW94WlFKbDl6MnBGZHJic2c0NGZibGxobzRyWFBsVGZQYUY1UWVtb080ZTBPS2NmV1ZrWVlfRjg5aVpTdHY5RTB1dUJPSjZLXzd6MTZKR1NpbThwN05wczJfb05oOHNTVmRHSTJlcExxUHhLMEJpRDZfNEU2OUlzMmVB?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkRuS25UR0lGdjhhRzBvT2FtTmZKbmxrRElsUklHMHRLNDlTdEltUFZuUnZRWnJYQm9GZy1LaHdZV05ic3F3dTljdFYxVlFjanFIZ0VZdDNoLWtNa2FCZFY0VjVFTGU1WnY4Q09sN1BIQ0VSZ1Y0ZHNtcmtaaTF3SnUxOERNOW5MMzZZVlZ2NVg5enJlSXlLUDZBM2hKVS12ZDVIdXoyM1RRUFI0ZmR2cGpjbmU3akJxRnNrcEtFM3pXbHdvUm5ud05IWGFtZEtGMlJIT19XZmNiXzJhazFv0gHmAUFVX3lxTE9DMEJYRWowRGdSd3ZrZV9ZMVZKbTdvbWNPSFR3bFB1OUlOQ05YVEhMRUdOT09aMmctWkExTGF5RENjSDNPOEdfV2oweVBRQmh0dXh1SDRTODRvaXZJZDdTT0M4eU10ZVFidzV1RW94WlFKbDl6MnBGZHJic2c0NGZibGxobzRyWFBsVGZQYUY1UWVtb080ZTBPS2NmV1ZrWVlfRjg5aVpTdHY5RTB1dUJPSjZLXzd6MTZKR1NpbThwN05wczJfb05oOHNTVmRHSTJlcExxUHhLMEJpRDZfNEU2OUlzMmVB?oc=5",
+      "title": "Compass Pathways Wins FDA Acceptance and Priority Review for Psychedelic Depression Drug",
+      "region": "US",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Compass Pathways wins FDA acceptance for psychedelic depression drug and secures priority review",
+      "summary": "Compass Pathways has secured U.S. FDA acceptance and priority review status for its investigational psychedelic therapy targeting depression. The designation accelerates the regulatory timeline toward a potential commercial decision.",
+      "story_key": "Compass Pathways | Psychedelic Depression Drug | FDA Priority Review"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NM1RINmdyS2d4LXVXNlV0NXBseW9YOGRncFRmOFBGN2xXWXBMUGNaX2p2Mno5THdTRWxBelktVlNYUXlINzh0UFkwbHU?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NM1RINmdyS2d4LXVXNlV0NXBseW9YOGRncFRmOFBGN2xXWXBMUGNaX2p2Mno5THdTRWxBelktVlNYUXlINzh0UFkwbHU?oc=5",
+      "title": "Shionogi Posts 65% Revenue Surge in Latest Japanese Pharma Earnings Comparison",
+      "region": "JP",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "製薬5社の決算、塩野義が65％増収で突出！唯一の減収、小野薬品が「増益を確保できた」要因は？",
+      "summary": "A financial review of major Japanese pharmaceutical companies highlights Shionogi leading with a 65% revenue increase, while Ono Pharmaceutical maintains profit growth despite a revenue dip.",
+      "story_key": "Japanese Big Pharma | Earnings | Financial Performance Review"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGczNko3ZUl5RUV6Qk5tN3REVmRQb3hoc2JrLVdMbXNMZ2RFU05JUEtsNHV1a0hXVnBtWUR2TUJPRnlEYTFnb216UVNUdzVFd0w0Rmw4dHBwU0VzTHFPM0FvZzZnb2ozdS1sR1FTejE5Nk9lUTlNbklLVElzVENXRTBPQmpkYmw1TFc1dXFHSEtEVDBiSm93WGZVX0xHa2hRV3RwSG9uaHRSdFNx0gGzAUFVX3lxTE11RTRlOGxZWjRCNUtpNXF4NmRvcTJYY0hvYXdDLUlVcUd3REI2d1c3X3hReDVsVzBtbURnMTJuVnVjbTFCN1ZZRnUwYUhkUHdyVUhXOWJLMUJsOEY1R1NRUXpqd2taMEpFSjVKLVpLYUc5dDh5T21ocGd5Z05ITzEwZF9rbWZPWm93Y25zSHh6bURWRnd1Y3ptWGFyU0pXUDhiTEVMMmpFNlVRREYtZ21tUEhj?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGczNko3ZUl5RUV6Qk5tN3REVmRQb3hoc2JrLVdMbXNMZ2RFU05JUEtsNHV1a0hXVnBtWUR2TUJPRnlEYTFnb216UVNUdzVFd0w0Rmw4dHBwU0VzTHFPM0FvZzZnb2ozdS1sR1FTejE5Nk9lUTlNbklLVElzVENXRTBPQmpkYmw1TFc1dXFHSEtEVDBiSm93WGZVX0xHa2hRV3RwSG9uaHRSdFNx0gGzAUFVX3lxTE11RTRlOGxZWjRCNUtpNXF4NmRvcTJYY0hvYXdDLUlVcUd3REI2d1c3X3hReDVsVzBtbURnMTJuVnVjbTFCN1ZZRnUwYUhkUHdyVUhXOWJLMUJsOEY1R1NRUXpqd2taMEpFSjVKLVpLYUc5dDh5T21ocGd5Z05ITzEwZF9rbWZPWm93Y25zSHh6bURWRnd1Y3ptWGFyU0pXUDhiTEVMMmpFNlVRREYtZ21tUEhj?oc=5",
+      "title": "Eisai Receives Japan Orphan Drug Designation for Lupus Candidate E6742",
+      "region": "JP",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Eisai wins Japan orphan drug designation for lupus candidate E6742",
+      "summary": "Eisai has been granted orphan drug designation in Japan for its investigational lupus candidate E6742. The status provides regulatory incentives to expedite development for severe autoimmune conditions.",
+      "story_key": "Eisai | E6742 | Japan Orphan Drug Designation"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnczNDJNTUNxNHZwTF91dEFiWjdjRHFadkRJY195N190dmRjTGh6YjJuR0taWTRkZzBOVUdWY3FBaThtTWpscFB2OFRORDRsVE1wNXI1N2JlcmVPd0YzNFdTRk1uSGl4N3FDVjlGOExlSjBXNk1Dc2RKZy1CajhYVFpHT3JuLUh3eEpRak5OQUtXQklRRldCMkV0M2J1aEZoNEUwR1VZNkw?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnczNDJNTUNxNHZwTF91dEFiWjdjRHFadkRJY195N190dmRjTGh6YjJuR0taWTRkZzBOVUdWY3FBaThtTWpscFB2OFRORDRsVE1wNXI1N2JlcmVPd0YzNFdTRk1uSGl4N3FDVjlGOExlSjBXNk1Dc2RKZy1CajhYVFpHT3JuLUh3eEpRak5OQUtXQklRRldCMkV0M2J1aEZoNEUwR1VZNkw?oc=5",
+      "title": "Innovent Seeks China Approval for First-in-Class VEGF/Complement Inhibitor in Wet AMD",
+      "region": "CN",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Innovent seeking China approval for potential first-in-class dual VEGF and complement inhibitor in wet AMD",
+      "summary": "Innovent Biologics is pursuing Chinese regulatory approval for a potential first-in-class dual VEGF and complement inhibitor. The candidate targets wet age-related macular degeneration to improve clinical outcomes.",
+      "story_key": "Innovent | Dual VEGF/Complement Inhibitor | China Approval Filing"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40LWk4elhJal9mS0ZRNUhCeUhZdVJNUGFoRVA2R2lPLTM0OTdQa05XVWJ3cWZubUNLbnlXdExpcmM0dkVvTS1MSjcxVFlxS1gzbURJeW9mcElzS3VmVy1DUjlhX0tQd25fOF9seVpmV3drUFhURnN5SVM2Y0haQQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40LWk4elhJal9mS0ZRNUhCeUhZdVJNUGFoRVA2R2lPLTM0OTdQa05XVWJ3cWZubUNLbnlXdExpcmM0dkVvTS1MSjcxVFlxS1gzbURJeW9mcElzS3VmVy1DUjlhX0tQd25fOF9seVpmV3drUFhURnN5SVM2Y0haQQ?oc=5",
+      "title": "Beijing Hospital Issues China's First Home Alzheimer's Drug Prescription",
+      "region": "CN",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Beijing hospital issues China's first home Alzheimer's drug prescription",
+      "summary": "A major Beijing hospital has issued China's initial home-administered prescription for an advanced Alzheimer's therapy. This milestone marks the beginning of domestic outpatient and at-home delivery for novel neurology drugs.",
+      "story_key": "Chinese Hospital | Alzheimer Drug | First Home Prescription"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeVk0VVdyMHpxSkZ4ZHBBWGd4UThHZzJMSGNlc1pWM3FJSFpTSHczZnpCUnFrZFptcExHcF9lWEhTR285bXBUQzVRNExGV2kzTFNPR2Izc3BCR3ZkbVlEU2ZEU1VNMzR3QUZ4Q3l0SXpQajBLTEZBd2tLdzhEWDV4NTJFOWIyV0FoVk9UeUk3RHhXOHZMcHY4Yk1kWndVMWctbWI2b3FFLTB5WVFxWXVwUnpsZmZWUlZGZHfSAcABQVVfeXFMUG1rOEFFVFAxbFIzdnVMa0x4OUJOSUc2bV9ULW9RaWw5LUswN0habVhwWE0ycy1WZWlTX0xCbG9BaEZ0QnFBV0t3WUI4MmhqMFprZGkwQklPQ3d4OWVzNk4xWVFDd0M2N3FVUjlON2d3M0NNTEFQeHVkOGN5SmYtRTVJb0FacjFnNVpqR0tKSkwyd1VaZ1M4aDhIMm82WnE0SWUtSzFJM0p0dmJlRDB0MXFZMVBrVmZZVUdNUkZ5WXpL?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeVk0VVdyMHpxSkZ4ZHBBWGd4UThHZzJMSGNlc1pWM3FJSFpTSHczZnpCUnFrZFptcExHcF9lWEhTR285bXBUQzVRNExGV2kzTFNPR2Izc3BCR3ZkbVlEU2ZEU1VNMzR3QUZ4Q3l0SXpQajBLTEZBd2tLdzhEWDV4NTJFOWIyV0FoVk9UeUk3RHhXOHZMcHY4Yk1kWndVMWctbWI2b3FFLTB5WVFxWXVwUnpsZmZWUlZGZHfSAcABQVVfeXFMUG1rOEFFVFAxbFIzdnVMa0x4OUJOSUc2bV9ULW9RaWw5LUswN0habVhwWE0ycy1WZWlTX0xCbG9BaEZ0QnFBV0t3WUI4MmhqMFprZGkwQklPQ3d4OWVzNk4xWVFDd0M2N3FVUjlON2d3M0NNTEFQeHVkOGN5SmYtRTVJb0FacjFnNVpqR0tKSkwyd1VaZ1M4aDhIMm82WnE0SWUtSzFJM0p0dmJlRDB0MXFZMVBrVmZZVUdNUkZ5WXpL?oc=5",
+      "title": "Kelun-Biotech Secures China Approval for Lung Cancer Drug Lunbotinib",
+      "region": "CN",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Kelun-Biotech secures China approval for lung cancer drug Lunbotinib",
+      "summary": "Kelun-Biotech has obtained marketing approval in China for its targeted lung cancer therapy lunbotinib. The regulatory clearance strengthens the company's oncology portfolio in the domestic market.",
+      "story_key": "Kelun-Biotech | Lunbotinib | China Approval"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42ZGJsN05mcTlVbkpiTHNvYnJDTDhtQlY4ZWEwdm1UdGt5WUVLSVVNUzlDMS11T2pEbjJFeXkybkNfZjZNajBydmdMZGNaWmExclNMbWhvMzJuU3B4TEhIMXBPQjBDcXRIaGlLSEZuMA?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42ZGJsN05mcTlVbkpiTHNvYnJDTDhtQlY4ZWEwdm1UdGt5WUVLSVVNUzlDMS11T2pEbjJFeXkybkNfZjZNajBydmdMZGNaWmExclNMbWhvMzJuU3B4TEhIMXBPQjBDcXRIaGlLSEZuMA?oc=5",
+      "title": "AstraZeneca CEO Notes Pipeline Depth Exceeds Current Financial Capacity",
+      "region": "EU",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "AstraZeneca has more drug projects than it can afford, CEO says",
+      "summary": "AstraZeneca's leadership has publicly stated that the company possesses more drug development projects than it can internally fund, pointing to potential future out-licensing or portfolio pruning. The comments underscore strategic prioritization challenges facing large pharmaceutical developers.",
+      "story_key": "AstraZeneca | Pipeline Capacity | Corporate Strategy Update"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSk4wRmdJNzlJcUtrTk9Nck12NWhMc1Z1M09vWjJzc21sNWxYX29LYXRiRzB6dXpWTWRYNF82cjN5S1NkRXdYVnkwQzN2NmJtTW1reDlpcXhKTVVXY05NNDVvZHNmMEN0YW50Z0wzbkF6Z1pLaG1PRF9ERE1DSzJrcg?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSk4wRmdJNzlJcUtrTk9Nck12NWhMc1Z1M09vWjJzc21sNWxYX29LYXRiRzB6dXpWTWRYNF82cjN5S1NkRXdYVnkwQzN2NmJtTW1reDlpcXhKTVVXY05NNDVvZHNmMEN0YW50Z0wzbkF6Z1pLaG1PRF9ERE1DSzJrcg?oc=5",
+      "title": "Hansoh Regains EU Approval for EGFR Inhibitor Following Tagrisso Dispute",
+      "region": "EU",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Hansoh regains EU approval for EGFR inhibitor after Tagrisso data protection dispute",
+      "summary": "Hansoh Pharmaceutical has successfully reinstated its European Union regulatory approval for an EGFR inhibitor after resolving data protection disputes related to AstraZeneca's Tagrisso. The resolution clears the path for European commercialization.",
+      "story_key": "Hansoh Pharmaceutical | EGFR Inhibitor | EU Approval Reinstatement"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdXlIV0dKMDlXTzYzYzlUQzNiOVBmNmUzRnI4UkVmeEFMRjhYMUFvbW56cEJkdmNFZ0VuSHlWU2d6VXlTMFNKZzV0MUV0WGl4bi12VUJXeXNPQVlpS1V0clNwZENXd0g2TkNqRlFIS3JsZVhDOU9GNXpjR0dRV3BDWjd4dF9nVk1VVlhGbG5qMXBXNVhVRW5LMkVJOFd0enZqX3dKajZiZEVvOXJoYUNnM2VSaW0tNmFzVzd2Z1RR?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdXlIV0dKMDlXTzYzYzlUQzNiOVBmNmUzRnI4UkVmeEFMRjhYMUFvbW56cEJkdmNFZ0VuSHlWU2d6VXlTMFNKZzV0MUV0WGl4bi12VUJXeXNPQVlpS1V0clNwZENXd0g2TkNqRlFIS3JsZVhDOU9GNXpjR0dRV3BDWjd4dF9nVk1VVlhGbG5qMXBXNVhVRW5LMkVJOFd0enZqX3dKajZiZEVvOXJoYUNnM2VSaW0tNmFzVzd2Z1RR?oc=5",
+      "title": "Hengrui Pharma Wins Clinical Trial Approvals for Two New Drug Candidates",
+      "region": "HK",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "Hengrui Pharma Wins Clinical Trial Approvals for Two Drug Candidates",
+      "summary": "Jiangsu Hengrui Pharmaceuticals has received regulatory clearances to initiate clinical trials for two distinct pipeline candidates. The approvals advance the company's early-to-mid stage clinical evaluation pipeline.",
+      "story_key": "Hengrui Pharma | Dual Pipeline Candidates | Clinical Trial Approvals"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cd0hJN0VSS3RncFlrN0FINDFaWm1US0twdFI1NVYxeWx1NWo3MHV2VlRMSXZfNUNSejhvY2wyNXNQd1hab2FyNUl3d2JvaUc2MmJGZEpNWUduUQ?oc=5",
+      "normalized_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cd0hJN0VSS3RncFlrN0FINDFaWm1US0twdFI1NVYxeWx1NWo3MHV2VlRMSXZfNUNSejhvY2wyNXNQd1hab2FyNUl3d2JvaUc2MmJGZEpNWUduUQ?oc=5",
+      "title": "Hong Kong New Drug Regulator Explores Strategies to Accelerate Innovation",
+      "region": "HK",
+      "sent_at": "2026-12-29T23:43:28.345146+00:00",
+      "original_title": "How can Hong Kong’s new drug regulator accelerate innovation?",
+      "summary": "Hong Kong's emerging drug regulatory framework is evaluating new pathways to expedite patient access to global innovations. The initiative aims to align regional approvals with international regulatory standards.",
+      "story_key": "Hong Kong DoH | Regulatory Framework | Innovation Acceleration"
     }
   ]
 }
